@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark: ink-blue canvas, light text, gold accent, fixed status colours */
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-gradient: linear-gradient(180deg, #0b1020 0%, #111a38 100%);
+  --surface: #141b34;
+  --surface-strong: #1a2342;
+  --surface-muted: #202a50;
+  --sheet: rgba(20, 27, 52, 0.97);
+  --ink: #f2f4fa;
+  --ink-2: #d3d9ec;
+  --muted: #9aa4c7;
+  --subtle: #8690b6;
+  --border: #25305a;
+  --border-strong: rgba(242, 244, 250, 0.5);
+  --accent: #f7c65a;
+  --accent-hover: #f9d37f;
+  --accent-gradient: linear-gradient(135deg, #f7c65a 0%, #f2a900 100%);
+  --on-accent: #1a1200;
+  --link: #60a5fa;
+  --focus: #60a5fa;
+  /* Status colours. Each one is always shown with an icon as well. */
+  --paid: #34d399;
+  --pending: #f59e0b;
+  --free: #64748b;
+  --today: #60a5fa;
+  --danger: #f87171;
+  --large: #f5b83d;
+  --success: var(--paid);
+  --warn: var(--pending);
+  --orange: var(--pending);
+  --success-bg: rgba(52, 211, 153, 0.15);
+  --warn-bg: rgba(245, 158, 11, 0.16);
+  --danger-bg: rgba(248, 113, 113, 0.15);
+  --card-radius: 18px;
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --overlay: rgba(5, 8, 18, 0.7);
+  --cell-empty: rgba(100, 116, 139, 0.14);
+  --on-status: #0b1020;
+}
+
+[data-theme='light'] {
+  /* Light: mint canvas, white cards, deep navy text, gold accent */
+  color-scheme: light;
+  --bg: #d9f5ea;
+  --bg-gradient: linear-gradient(180deg, #c4f0de 0%, #d9f5ea 55%, #e9faf2 100%);
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-strong: rgba(255, 255, 255, 0.93);
+  --surface-muted: #bfe8d6;
+  --sheet: rgba(255, 255, 255, 0.96);
+  --ink: #0b2545;
+  --ink-2: #1b3a5f;
+  --muted: #3f5f7c;
+  --subtle: #4d6d88;
+  --border: rgba(11, 37, 69, 0.16);
+  --border-strong: rgba(11, 37, 69, 0.5);
+  --accent: #e8a91d;
+  --accent-hover: #f3bd3f;
+  --on-accent: #0b2545;
+  --link: #0b5cad;
+  --focus: #0b5cad;
+  --success: #0f7a4a;
+  --danger: #b3243f;
+  --warn: #8a5a00;
+  --success-bg: rgba(15, 122, 74, 0.12);
+  --warn-bg: rgba(138, 90, 0, 0.14);
+  --card-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 8px 30px rgba(11, 37, 69, 0.08);
+  --overlay: rgba(11, 37, 69, 0.35);
+  --orange: #f08a24;
+  --cell-empty: rgba(255, 255, 255, 0.85);
+  --accent-gradient: linear-gradient(135deg, #f3bd3f 0%, #e8a91d 100%);
+  --paid: #0f7a4a;
+  --pending: #b45309;
+  --free: #64748b;
+  --today: #1d6fd1;
+  --large: #a16207;
+  --danger-bg: rgba(179, 36, 63, 0.12);
+  --card-radius: 18px;
+  --orange: var(--pending);
+  --on-status: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100dvh;
+  color: var(--ink);
+  background: var(--bg);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+}
+
+.display {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', Menlo, monospace;
+}
+
+@layer components {
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+  }
+  .inner {
+    background: var(--surface-strong);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--subtle);
+  }
+  .btn-primary {
+    display: inline-flex;
+    width: 100%;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 16px;
+    background: var(--accent-gradient);
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--on-accent);
+    transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+  }
+  .btn-primary:hover:not(:disabled) {
+    filter: brightness(1.08);
+    transform: scale(1.01);
+  }
+  .btn-primary:active:not(:disabled) {
+    transform: scale(0.99);
+  }
+  .btn-primary:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  .btn-ghost {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface-strong);
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    transition: background 0.15s ease, opacity 0.15s ease;
+  }
+  .btn-ghost:hover:not(:disabled) {
+    background: var(--surface-muted);
+  }
+  .btn-ghost:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes cell-today {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+    border-color: var(--today);
+  }
+  50% {
+    box-shadow: 0 0 0 3px var(--today);
+    border-color: transparent;
+  }
+}
+
+.cell-today {
+  animation: cell-today 1.4s ease-in-out infinite;
+}
+
+@keyframes bill-fall {
+  0% {
+    transform: translateY(-12px);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(18px);
+    opacity: 0;
+  }
+}
+
+.bill-fall {
+  animation: bill-fall 3.5s ease-in infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bill-fall,
+  .cell-today {
+    animation: none !important;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Toast countdown bar: shrinks over the toast's lifetime and pauses with it. */
+@keyframes toast-bar {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.toast-bar {
+  transform-origin: left center;
+  animation-name: toast-bar;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .toast-bar {
+    display: none;
+  }
+}
+
+/* The piggy mascot gives a small wiggle when it appears. Skipped when the person prefers less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .mascot-wiggle {
+    animation: mascot-wiggle 1.2s ease-in-out 1;
+    transform-origin: 50% 90%;
+  }
+  @keyframes mascot-wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-8deg); }
+    55% { transform: rotate(7deg); }
+    80% { transform: rotate(-3deg); }
+  }
+}
