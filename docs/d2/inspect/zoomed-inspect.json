@@ -1,0 +1,1097 @@
+[
+  {
+    "size": "1093x620",
+    "viewport": {
+      "w": 1093,
+      "h": 620,
+      "dpr": 1
+    },
+    "mediaMin1280": false,
+    "mediaMin1024": true,
+    "pageGrid": {
+      "rect": {
+        "x": 287,
+        "y": 142,
+        "w": 768,
+        "h": 774
+      },
+      "cols": "768px",
+      "colCount": 1,
+      "gap": "20px",
+      "alignItems": "start"
+    },
+    "drawCard": {
+      "x": 287,
+      "y": 142,
+      "w": 768,
+      "h": 336
+    },
+    "progressCard": {
+      "x": 287,
+      "y": 498,
+      "w": 768,
+      "h": 418
+    },
+    "sideBySide": false,
+    "drawChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 845,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 781,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-7.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      },
+      {
+        "node": "section.card-hero.draw-shell.scroll-mt-24.p-5.sm:p-6#draw-card",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      }
+    ],
+    "progressChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 845,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 781,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 287,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-5.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 287,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      },
+      {
+        "node": "section.card.progress-shell.flex.h-full.flex-col.p-5",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 287,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      }
+    ],
+    "sidebar": {
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 248,
+        "h": 588
+      },
+      "position": "sticky",
+      "top": "32px",
+      "height": "588px",
+      "innerScroller": {
+        "rect": {
+          "x": 12,
+          "y": 116,
+          "w": 223,
+          "h": 387
+        },
+        "scrollHeight": 422,
+        "clientHeight": 387,
+        "scrolls": true,
+        "scrollbarWidth": 0
+      },
+      "bottomBlock": {
+        "rect": {
+          "x": 12,
+          "y": 503,
+          "w": 223,
+          "h": 105
+        },
+        "buttons": [
+          {
+            "label": "Cài đặt",
+            "x": 12,
+            "y": 516,
+            "w": 223,
+            "h": 44
+          },
+          {
+            "label": "Thu gọn thanh bên",
+            "x": 12,
+            "y": 564,
+            "w": 223,
+            "h": 44
+          }
+        ]
+      },
+      "navContentHeight": 588,
+      "navClientHeight": 588
+    },
+    "docHeight": 5704
+  },
+  {
+    "size": "1229x650",
+    "viewport": {
+      "w": 1229,
+      "h": 650,
+      "dpr": 1
+    },
+    "mediaMin1280": false,
+    "mediaMin1024": true,
+    "pageGrid": {
+      "rect": {
+        "x": 355,
+        "y": 142,
+        "w": 768,
+        "h": 774
+      },
+      "cols": "768px",
+      "colCount": 1,
+      "gap": "20px",
+      "alignItems": "start"
+    },
+    "drawCard": {
+      "x": 355,
+      "y": 142,
+      "w": 768,
+      "h": 336
+    },
+    "progressCard": {
+      "x": 355,
+      "y": 498,
+      "w": 768,
+      "h": 418
+    },
+    "sideBySide": false,
+    "drawChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 981,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 917,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-7.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      },
+      {
+        "node": "section.card-hero.draw-shell.scroll-mt-24.p-5.sm:p-6#draw-card",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      }
+    ],
+    "progressChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 981,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 917,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 355,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-5.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 355,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      },
+      {
+        "node": "section.card.progress-shell.flex.h-full.flex-col.p-5",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 355,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      }
+    ],
+    "sidebar": {
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 248,
+        "h": 618
+      },
+      "position": "sticky",
+      "top": "32px",
+      "height": "618px",
+      "innerScroller": {
+        "rect": {
+          "x": 12,
+          "y": 116,
+          "w": 223,
+          "h": 417
+        },
+        "scrollHeight": 422,
+        "clientHeight": 417,
+        "scrolls": true,
+        "scrollbarWidth": 0
+      },
+      "bottomBlock": {
+        "rect": {
+          "x": 12,
+          "y": 533,
+          "w": 223,
+          "h": 105
+        },
+        "buttons": [
+          {
+            "label": "Cài đặt",
+            "x": 12,
+            "y": 546,
+            "w": 223,
+            "h": 44
+          },
+          {
+            "label": "Thu gọn thanh bên",
+            "x": 12,
+            "y": 594,
+            "w": 223,
+            "h": 44
+          }
+        ]
+      },
+      "navContentHeight": 618,
+      "navClientHeight": 618
+    },
+    "docHeight": 5704
+  },
+  {
+    "size": "1279x700",
+    "viewport": {
+      "w": 1279,
+      "h": 700,
+      "dpr": 1
+    },
+    "mediaMin1280": false,
+    "mediaMin1024": true,
+    "pageGrid": {
+      "rect": {
+        "x": 380,
+        "y": 142,
+        "w": 768,
+        "h": 774
+      },
+      "cols": "768px",
+      "colCount": 1,
+      "gap": "20px",
+      "alignItems": "start"
+    },
+    "drawCard": {
+      "x": 380,
+      "y": 142,
+      "w": 768,
+      "h": 336
+    },
+    "progressCard": {
+      "x": 380,
+      "y": 498,
+      "w": 768,
+      "h": 418
+    },
+    "sideBySide": false,
+    "drawChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1031,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 967,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-7.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      },
+      {
+        "node": "section.card-hero.draw-shell.scroll-mt-24.p-5.sm:p-6#draw-card",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 336
+        }
+      }
+    ],
+    "progressChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1031,
+          "h": 5672
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 967,
+          "h": 5516
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 5434
+        },
+        "maxWidth": "768px"
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "768px",
+        "alignItems": "start",
+        "rect": {
+          "x": 380,
+          "y": 142,
+          "w": 768,
+          "h": 774
+        }
+      },
+      {
+        "node": "div.span-5.[&>section]:h-full",
+        "display": "block",
+        "rect": {
+          "x": 380,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      },
+      {
+        "node": "section.card.progress-shell.flex.h-full.flex-col.p-5",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 380,
+          "y": 498,
+          "w": 768,
+          "h": 418
+        }
+      }
+    ],
+    "sidebar": {
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 248,
+        "h": 668
+      },
+      "position": "sticky",
+      "top": "32px",
+      "height": "668px",
+      "innerScroller": {
+        "rect": {
+          "x": 12,
+          "y": 116,
+          "w": 223,
+          "h": 467
+        },
+        "scrollHeight": 467,
+        "clientHeight": 467,
+        "scrolls": false,
+        "scrollbarWidth": 0
+      },
+      "bottomBlock": {
+        "rect": {
+          "x": 12,
+          "y": 583,
+          "w": 223,
+          "h": 105
+        },
+        "buttons": [
+          {
+            "label": "Cài đặt",
+            "x": 12,
+            "y": 596,
+            "w": 223,
+            "h": 44
+          },
+          {
+            "label": "Thu gọn thanh bên",
+            "x": 12,
+            "y": 644,
+            "w": 223,
+            "h": 44
+          }
+        ]
+      },
+      "navContentHeight": 668,
+      "navClientHeight": 668
+    },
+    "docHeight": 5704
+  },
+  {
+    "size": "1280x720",
+    "viewport": {
+      "w": 1280,
+      "h": 720,
+      "dpr": 1
+    },
+    "mediaMin1280": true,
+    "mediaMin1024": true,
+    "pageGrid": {
+      "rect": {
+        "x": 280,
+        "y": 142,
+        "w": 968,
+        "h": 422
+      },
+      "cols": "62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px",
+      "colCount": 12,
+      "gap": "20px",
+      "alignItems": "stretch"
+    },
+    "drawCard": {
+      "x": 280,
+      "y": 142,
+      "w": 556,
+      "h": 422
+    },
+    "progressCard": {
+      "x": 856,
+      "y": 142,
+      "w": 392,
+      "h": 422
+    },
+    "sideBySide": true,
+    "drawChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1032,
+          "h": 5297
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 968,
+          "h": 5141
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 968,
+          "h": 5059
+        }
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px",
+        "alignItems": "stretch",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 968,
+          "h": 422
+        }
+      },
+      {
+        "node": "div.span-7.[&>section]:h-full",
+        "display": "block",
+        "gridColumn": "span 7 / span 7",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 556,
+          "h": 422
+        }
+      },
+      {
+        "node": "section.card-hero.draw-shell.scroll-mt-24.p-5.sm:p-6#draw-card",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 556,
+          "h": 422
+        }
+      }
+    ],
+    "progressChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1032,
+          "h": 5297
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 968,
+          "h": 5141
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 968,
+          "h": 5059
+        }
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px 62.3281px",
+        "alignItems": "stretch",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 968,
+          "h": 422
+        }
+      },
+      {
+        "node": "div.span-5.[&>section]:h-full",
+        "display": "block",
+        "gridColumn": "span 5 / span 5",
+        "rect": {
+          "x": 856,
+          "y": 142,
+          "w": 392,
+          "h": 422
+        }
+      },
+      {
+        "node": "section.card.progress-shell.flex.h-full.flex-col.p-5",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 856,
+          "y": 142,
+          "w": 392,
+          "h": 422
+        }
+      }
+    ],
+    "sidebar": {
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 248,
+        "h": 688
+      },
+      "position": "sticky",
+      "top": "32px",
+      "height": "688px",
+      "innerScroller": {
+        "rect": {
+          "x": 12,
+          "y": 116,
+          "w": 223,
+          "h": 487
+        },
+        "scrollHeight": 487,
+        "clientHeight": 487,
+        "scrolls": false,
+        "scrollbarWidth": 0
+      },
+      "bottomBlock": {
+        "rect": {
+          "x": 12,
+          "y": 603,
+          "w": 223,
+          "h": 105
+        },
+        "buttons": [
+          {
+            "label": "Cài đặt",
+            "x": 12,
+            "y": 616,
+            "w": 223,
+            "h": 44
+          },
+          {
+            "label": "Thu gọn thanh bên",
+            "x": 12,
+            "y": 664,
+            "w": 223,
+            "h": 44
+          }
+        ]
+      },
+      "navContentHeight": 688,
+      "navClientHeight": 688
+    },
+    "docHeight": 5329
+  },
+  {
+    "size": "1536x730",
+    "viewport": {
+      "w": 1536,
+      "h": 730,
+      "dpr": 1
+    },
+    "mediaMin1280": true,
+    "mediaMin1024": true,
+    "pageGrid": {
+      "rect": {
+        "x": 280,
+        "y": 142,
+        "w": 1224,
+        "h": 418
+      },
+      "cols": "83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px",
+      "colCount": 12,
+      "gap": "20px",
+      "alignItems": "stretch"
+    },
+    "drawCard": {
+      "x": 280,
+      "y": 142,
+      "w": 706,
+      "h": 418
+    },
+    "progressCard": {
+      "x": 1006,
+      "y": 142,
+      "w": 498,
+      "h": 418
+    },
+    "sideBySide": true,
+    "drawChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1288,
+          "h": 3659
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 1224,
+          "h": 3503
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 1224,
+          "h": 3421
+        }
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px",
+        "alignItems": "stretch",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 1224,
+          "h": 418
+        }
+      },
+      {
+        "node": "div.span-7.[&>section]:h-full",
+        "display": "block",
+        "gridColumn": "span 7 / span 7",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 706,
+          "h": 418
+        }
+      },
+      {
+        "node": "section.card-hero.draw-shell.scroll-mt-24.p-5.sm:p-6#draw-card",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 706,
+          "h": 418
+        }
+      }
+    ],
+    "progressChain": [
+      {
+        "node": "main.min-w-0.flex-1.px-4.pb-32.pt-7.sm:px-6",
+        "display": "block",
+        "rect": {
+          "x": 248,
+          "y": 32,
+          "w": 1288,
+          "h": 3659
+        }
+      },
+      {
+        "node": "div.mx-auto.w-full.max-w-[1480px].space-y-6",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 60,
+          "w": 1224,
+          "h": 3503
+        },
+        "maxWidth": "1480px"
+      },
+      {
+        "node": "div.mx-auto.w-full.space-y-5.lg:max-w-3xl.xl:max-w-none",
+        "display": "block",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 1224,
+          "h": 3421
+        }
+      },
+      {
+        "node": "div.page-grid.page-grid-stretch",
+        "display": "grid",
+        "gridCols": "83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px 83.6562px",
+        "alignItems": "stretch",
+        "rect": {
+          "x": 280,
+          "y": 142,
+          "w": 1224,
+          "h": 418
+        }
+      },
+      {
+        "node": "div.span-5.[&>section]:h-full",
+        "display": "block",
+        "gridColumn": "span 5 / span 5",
+        "rect": {
+          "x": 1006,
+          "y": 142,
+          "w": 498,
+          "h": 418
+        }
+      },
+      {
+        "node": "section.card.progress-shell.flex.h-full.flex-col.p-5",
+        "display": "flex",
+        "alignItems": "normal",
+        "rect": {
+          "x": 1006,
+          "y": 142,
+          "w": 498,
+          "h": 418
+        }
+      }
+    ],
+    "sidebar": {
+      "rect": {
+        "x": 0,
+        "y": 32,
+        "w": 248,
+        "h": 698
+      },
+      "position": "sticky",
+      "top": "32px",
+      "height": "698px",
+      "innerScroller": {
+        "rect": {
+          "x": 12,
+          "y": 116,
+          "w": 223,
+          "h": 497
+        },
+        "scrollHeight": 497,
+        "clientHeight": 497,
+        "scrolls": false,
+        "scrollbarWidth": 0
+      },
+      "bottomBlock": {
+        "rect": {
+          "x": 12,
+          "y": 613,
+          "w": 223,
+          "h": 105
+        },
+        "buttons": [
+          {
+            "label": "Cài đặt",
+            "x": 12,
+            "y": 626,
+            "w": 223,
+            "h": 44
+          },
+          {
+            "label": "Thu gọn thanh bên",
+            "x": 12,
+            "y": 674,
+            "w": 223,
+            "h": 44
+          }
+        ]
+      },
+      "navContentHeight": 698,
+      "navClientHeight": 698
+    },
+    "docHeight": 3691
+  }
+]

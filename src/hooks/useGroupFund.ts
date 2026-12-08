@@ -140,11 +140,13 @@ export interface FundParts {
 function usePart<T>(functionName: 'getRule' | 'getCase' | 'getRuleProposal' | 'getSpend', id: bigint, ids: readonly number[], enabled: boolean) {
   const q = useReadContracts({
     contracts: ids.map((n) => ({ ...base, functionName, args: [id, BigInt(n)] })) as unknown as readonly never[],
+    // One failed read fails the whole list, so a hiccup keeps the old list and is tried again (an empty list would look like "no rules").
+    allowFailure: false,
     query: { enabled: enabled && ids.length > 0, refetchInterval: POLL, placeholderData: keepPreviousData },
   })
-  const rows = (q.data ?? []) as readonly { status: string; result?: unknown }[]
-  const items = ids.map((n, i) => ({ id: n, view: rows[i]?.status === 'success' ? (rows[i].result as T) : undefined }))
-  return { items, isLoading: enabled && ids.length > 0 && q.isLoading, isFetching: q.isFetching }
+  const rows = (q.data ?? []) as readonly unknown[]
+  const items = ids.map((n, i) => ({ id: n, view: rows[i] as T | undefined }))
+  return { items, isLoading: enabled && ids.length > 0 && q.isLoading, isFetching: q.isFetching, error: q.error }
 }
 
 /**
@@ -191,6 +193,9 @@ export function useGroupFund(fundId: bigint | null, parts: FundParts = {}) {
     /** The fund itself is loading for the first time. */
     isLoading: enabled && fundQ.isLoading,
     /** One of the requested lists is loading for the first time (a refresh keeps the old list on screen). */
+    partsError: rulesP.error ?? casesP.error ?? proposalsP.error ?? spendsP.error ?? null,
+    /** A list could not be read and there is no older copy to show. */
+    partsFailed: Boolean(rulesP.error ?? casesP.error ?? proposalsP.error ?? spendsP.error) && [rulesP, casesP, proposalsP, spendsP].some((p) => p.error && p.items.length > 0 && p.items.every((x) => x.view === undefined)),
     partsLoading: rulesP.isLoading || casesP.isLoading || proposalsP.isLoading || spendsP.isLoading,
     error: fundQ.error ?? null,
   }

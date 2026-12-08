@@ -1,9 +1,11 @@
+import { CalendarCheck, CheckCircle2, Clock, Flame, Lock, Sparkles, Trophy, type LucideIcon } from 'lucide-react'
 import { ProfileChip } from '@/components/ProfileChip'
 import { useNow } from '@/hooks/useNow'
 import type { SavingsView } from '@/hooks/useSavings'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
 import { DrawState } from '@/lib/savings'
+import { computeSavingsStats } from '@/lib/stats'
 
 function greetingKey(hour: number): MessageKey {
   if (hour >= 5 && hour < 12) return 'greet.morning'
@@ -12,44 +14,64 @@ function greetingKey(hour: number): MessageKey {
   return 'greet.night'
 }
 
-/** A time-of-day greeting with one short line about what to do next. */
-export function Greeting({ view }: { view: SavingsView }) {
-  const { t } = useI18n()
-  const now = useNow(30)
-
-  let line: string | null
-  switch (view.drawState) {
+/** Today's state as a short chip: an icon and words, never colour alone. */
+function describe(state: number): { chip: MessageKey; icon: LucideIcon; tone: 'gold' | 'mint' | 'plain' } {
+  switch (state) {
     case DrawState.ReadyToDraw:
-      line = t('nudge.canDraw')
-      break
+      return { chip: 'hero.state.ready', icon: Sparkles, tone: 'gold' }
     case DrawState.DepositDue:
-      line = t('nudge.due.later')
-      break
+      return { chip: 'hero.state.due', icon: Clock, tone: 'gold' }
     case DrawState.DoneToday:
-      line = t('nudge.done')
-      break
+      return { chip: 'hero.state.done', icon: CheckCircle2, tone: 'mint' }
     case DrawState.Completed:
-      line = t('nudge.completed')
-      break
-    case DrawState.NoPlan:
-      line = t('nudge.noPlan')
-      break
+      return { chip: 'hero.state.completed', icon: Trophy, tone: 'mint' }
     case DrawState.WaitingForBlock:
     case DrawState.NeedsCommit:
-      line = t('nudge.locking')
-      break
+      return { chip: 'hero.state.locking', icon: Lock, tone: 'gold' }
     default:
-      line = null
+      return { chip: 'hero.state.none', icon: CalendarCheck, tone: 'plain' }
   }
+}
+
+/**
+ * The top of the first card on the home page: a time-of-day greeting, who you are, today's state, and one line that says
+ * where you are in the 365 days. It only reads data the page already has; the numbers are in the progress card.
+ */
+export function Greeting({ view, todayDay }: { view: SavingsView; todayDay: number }) {
+  const { t } = useI18n()
+  const now = useNow(30)
+  const { chip, icon: Icon, tone } = describe(view.drawState)
+  const stats = computeSavingsStats({ plan: view.plan, draws: view.draws, remainingSet: view.remainingSet, targetRaw: view.targetRaw, vndPerUsdc: view.vndPerUsdc, todayDay })
 
   return (
-    <div>
-      <h2 className="display text-balance text-2xl font-bold">{t(greetingKey(new Date(now).getHours()))}</h2>
-      {view.address && <ProfileChip address={view.address} size={28} className="mt-2" />}
-      {line && (
-        <p className="mt-1 text-pretty text-sm" style={{ color: 'var(--muted)' }}>
-          {line}
-        </p>
+    <div className="fade-up">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <h2 className="display shrink-0 text-base font-semibold" style={{ color: 'var(--muted)' }}>
+            {t(greetingKey(new Date(now).getHours()))}
+          </h2>
+          {view.address && <ProfileChip address={view.address} size={32} className="min-w-0" />}
+        </div>
+        <span className={`chip shrink-0 ${tone === 'mint' ? 'chip-mint' : tone === 'gold' ? 'chip-gold' : ''}`}>
+          <Icon className="size-3.5" aria-hidden />
+          {t(chip)}
+        </span>
+      </div>
+      {stats.active && (
+        <div className="mt-3">
+          <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm tabular-nums" style={{ color: 'var(--ink-2)' }}>
+          <span className="font-semibold">{t('hero.dayOf', { n: stats.daysElapsed, total: 365 })}</span>
+          <span style={{ color: 'var(--muted)' }}>{t('hero.drawn', { n: view.draws.length })}</span>
+          <span className="inline-flex items-center gap-1" style={{ color: 'var(--muted)' }}>
+            <Flame className="size-3.5" style={{ color: stats.streak > 0 ? 'var(--flame)' : 'var(--subtle)' }} aria-hidden />
+            {t('hero.streak', { n: stats.streak })}
+          </span>
+          </p>
+          {/* How far through the 365 days: a thin bar under the line, so the page opens with where you are. */}
+          <div className="progress-track mt-2 !h-1.5" aria-hidden>
+            <div className="progress-fill" style={{ width: `${Math.min(100, (stats.daysElapsed / 365) * 100)}%`, background: 'var(--sky)' }} />
+          </div>
+        </div>
       )}
     </div>
   )

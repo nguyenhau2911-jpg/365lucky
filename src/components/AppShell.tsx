@@ -9,6 +9,7 @@ import { NotificationBell } from '@/components/NotificationBell'
 import { ProfileChip } from '@/components/ProfileChip'
 import { SideNav, type Page } from '@/components/SideNav'
 import { useI18n } from '@/i18n'
+import { useSidebarCollapsed } from '@/lib/prefs'
 import type { MessageKey } from '@/i18n/en'
 
 const TITLES: Record<Page, { group: MessageKey | null; title: MessageKey }> = {
@@ -33,8 +34,8 @@ interface Props {
 }
 
 /**
- * The frame around every page. Wide screens get a left navigation. Narrow screens get a single column
- * with a menu button that opens the same navigation. Nothing is hidden on narrow screens: the main card,
+ * The frame around every page. Screens 1024px and wider get a fixed left navigation (it can fold to icons). Narrower
+ * screens get a single column with a menu button that opens the same navigation as a drawer. Nothing is hidden on narrow screens: the main card,
  * balance, progress and history all stay on the page.
  */
 export function AppShell({ page, onNavigate, balance, phone, updating, children }: Props) {
@@ -42,7 +43,9 @@ export function AppShell({ page, onNavigate, balance, phone, updating, children 
   const { group, title } = TITLES[page]
   const [menuOpen, setMenuOpen] = useState(false)
   const { address } = useAccount()
-  const profileChip = (pictureOnly: boolean) => (address ? <ProfileChip address={address} size={32} pictureOnly={pictureOnly} onClick={() => onNavigate('settings')} /> : null)
+  const sidebar = useSidebarCollapsed()
+  // The home page already shows your picture and name in its first card, so the header only repeats them on the other pages.
+  const profileChip = (pictureOnly: boolean) => (address && page !== 'savings' ? <ProfileChip address={address} size={32} pictureOnly={pictureOnly} onClick={() => onNavigate('settings')} /> : null)
 
   useEffect(() => {
     if (!menuOpen) return
@@ -142,9 +145,10 @@ export function AppShell({ page, onNavigate, balance, phone, updating, children 
 
   return (
     <div className="flex min-h-dvh w-full">
-      <SideNav page={page} onNavigate={onNavigate} />
+      <SideNav page={page} onNavigate={onNavigate} collapsed={sidebar.collapsed} onToggleCollapsed={sidebar.toggle} />
       <main className="min-w-0 flex-1 px-4 pb-32 pt-7 sm:px-6 lg:px-8">
-        <div className="mx-auto w-full max-w-5xl space-y-6">
+        {/* The content never gets wider than 1480px and sits in the middle of the space beside the sidebar. */}
+        <div className="page-container mx-auto w-full max-w-[1480px] space-y-6">
           <header className="flex flex-wrap items-end justify-between gap-4">
             {heading}
             <div className="flex items-center gap-3">

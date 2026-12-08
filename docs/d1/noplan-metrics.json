@@ -1,0 +1,168 @@
+[
+  {
+    "size": "1366x768",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 248,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "docHeight": 4887,
+    "horizontalOverflow": false,
+    "scrollWidth": 1366,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 248,
+      "h": 736
+    },
+    "main": {
+      "x": 248,
+      "y": 32,
+      "w": 1118,
+      "h": 4855
+    },
+    "contentContainer": {
+      "x": 280,
+      "y": 60,
+      "w": 1054,
+      "h": 4699
+    },
+    "drawCard": {
+      "x": 280,
+      "y": 142,
+      "w": 517,
+      "h": 517
+    },
+    "primaryButton": {
+      "x": 305,
+      "y": 586,
+      "w": 467,
+      "h": 48,
+      "fullyVisibleAboveFold": true
+    },
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      517,
+      517
+    ],
+    "boardCell": {
+      "x": 305,
+      "y": 1688,
+      "w": 53,
+      "h": 53
+    },
+    "textUnder12px": {
+      "count": 8,
+      "samples": [
+        "11px \"Bắt đầu\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "166x40 0x0000••••dEaD",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1920x1080",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 248,
+      "containerLeftGap": 96,
+      "containerRightGap": 96,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1920,
+      "h": 1080
+    },
+    "docHeight": 3475,
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 248,
+      "h": 1048
+    },
+    "main": {
+      "x": 248,
+      "y": 32,
+      "w": 1672,
+      "h": 3443
+    },
+    "contentContainer": {
+      "x": 344,
+      "y": 60,
+      "w": 1480,
+      "h": 3287
+    },
+    "drawCard": {
+      "x": 344,
+      "y": 142,
+      "w": 730,
+      "h": 413
+    },
+    "primaryButton": {
+      "x": 369,
+      "y": 482,
+      "w": 680,
+      "h": 48,
+      "fullyVisibleAboveFold": true
+    },
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      730,
+      730
+    ],
+    "boardCell": {
+      "x": 369,
+      "y": 1256,
+      "w": 51,
+      "h": 51
+    },
+    "textUnder12px": {
+      "count": 8,
+      "samples": [
+        "11px \"Bắt đầu\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "166x40 0x0000••••dEaD",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  }
+]

@@ -1,3 +1,4 @@
+import { effectiveCollapsed, nextAutoCollapsed, parseSidebarChoice, sidebarChoiceValue, type SidebarChoice } from '@/lib/sidebar'
 import { useSyncExternalStore } from 'react'
 import { MASCOT_FREQUENCIES, MASCOT_TONES, type MascotFrequency, type MascotTone } from '@/lib/mascot'
 
@@ -274,6 +275,58 @@ export function setWheelSound(next: boolean): void {
 export function useWheelSound(): { on: boolean; toggle: () => void } {
   const on = useSyncExternalStore(subscribe, () => wheelSound)
   return { on, toggle: () => setWheelSound(!wheelSound) }
+}
+
+/* ---------- sidebar collapsed (desktop) ---------- */
+
+const SIDEBAR_KEY = 'lucky365-sidebar-collapsed'
+
+function readSidebarChoice(): SidebarChoice {
+  try {
+    return parseSidebarChoice(localStorage.getItem(SIDEBAR_KEY))
+  } catch {
+    return 'auto'
+  }
+}
+
+let sidebarChoice = readSidebarChoice()
+// What the window size alone would do. It starts from the width the page opens at, then follows resizes with a small gap
+// between the two limits so it never flickers.
+let sidebarAuto = typeof window !== 'undefined' ? nextAutoCollapsed(false, window.innerWidth) : false
+
+const sidebarEffective = (): boolean => effectiveCollapsed(sidebarChoice, sidebarAuto)
+
+if (typeof window !== 'undefined') {
+  let frame = 0
+  window.addEventListener('resize', () => {
+    if (frame) return
+    frame = window.requestAnimationFrame(() => {
+      frame = 0
+      const next = nextAutoCollapsed(sidebarAuto, window.innerWidth)
+      if (next === sidebarAuto) return
+      sidebarAuto = next
+      for (const listener of listeners) listener()
+    })
+  })
+}
+
+/** Folds or opens the sidebar by hand. Putting it back where the window size would have put it clears your choice (automatic again). */
+export function setSidebarCollapsed(next: boolean): void {
+  sidebarChoice = next === sidebarAuto ? 'auto' : next ? 'collapsed' : 'expanded'
+  try {
+    if (sidebarChoice === 'auto') localStorage.removeItem(SIDEBAR_KEY)
+    else localStorage.setItem(SIDEBAR_KEY, sidebarChoiceValue(sidebarChoice))
+  } catch {
+    /* storage unavailable */
+  }
+  for (const listener of listeners) listener()
+}
+
+/** Whether the desktop sidebar is folded to a column of icons: your choice if you made one, otherwise the window size decides. */
+export function useSidebarCollapsed(): { collapsed: boolean; automatic: boolean; toggle: () => void } {
+  const collapsed = useSyncExternalStore(subscribe, sidebarEffective)
+  const automatic = useSyncExternalStore(subscribe, () => sidebarChoice === 'auto')
+  return { collapsed, automatic, toggle: () => setSidebarCollapsed(!sidebarEffective()) }
 }
 
 /* ---------- piggy-bank mascot ---------- */

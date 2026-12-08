@@ -25,6 +25,7 @@ import { ToastRegion } from '@/components/ToastRegion'
 import { useAchievements } from '@/hooks/useAchievements'
 import { useDrawReminder } from '@/hooks/useDrawReminder'
 import { useIsDesktop } from '@/hooks/useIsDesktop'
+import { SIDEBAR_QUERY, useMediaQuery, WIDE_QUERY } from '@/hooks/useMediaQuery'
 import { useNetworkToast } from '@/hooks/useNetworkToast'
 import { useResumeSync } from '@/hooks/useResumeSync'
 import { useSavings } from '@/hooks/useSavings'
@@ -47,6 +48,9 @@ function AppContent() {
   const { plan, drawState, address } = view
   const achievements = useAchievements({ plan, draws: view.draws, planId: view.planId, user: address })
   const wide = useIsDesktop()
+  const xl = useMediaQuery(WIDE_QUERY)
+  // From 1024px the navigation is a fixed column on the left; below that it is a drawer behind the menu button.
+  const sidebarFits = useMediaQuery(SIDEBAR_QUERY)
   // An invite link (?quy=...) opens the group fund page straight away.
   const [page, setPage] = useState<Page>(() => (new URLSearchParams(window.location.search).has('quy') ? 'group' : 'savings'))
   useDrawReminder({ drawState, nextDayStart: view.nextDayStart, instantDraws: view.instantDraws })
@@ -71,7 +75,7 @@ function AppContent() {
   const turnOpen = drawState === DrawState.ReadyToDraw || drawState === DrawState.DepositDue || drawState === DrawState.WaitingForBlock || drawState === DrawState.NeedsCommit
   const mascotContext = { dayEndsAt: showProgress && turnOpen && view.nextDayStart > 0 ? view.nextDayStart : null, doneToday: showProgress && drawState === DrawState.DoneToday }
 
-  const drawCard = <DrawCard view={view} actions={actions} />
+  const drawCard = <DrawCard view={view} actions={actions} hero={showProgress ? <Greeting view={view} todayDay={todayIndex} /> : undefined} />
   const progressCard = (
     <ProgressCard
       plan={plan}
@@ -115,31 +119,40 @@ function AppContent() {
 
   const pages: Record<Page, ReactNode> = {
     savings: (
-      <div className="space-y-5">
-        {showProgress && <Greeting view={view} />}
-        <div className="grid items-start gap-5 xl:grid-cols-2">
-          {drawCard}
-          {loadingCards ? <CardSkeleton rows={4} tall /> : progressCard}
+      // The first row fits itself to the room the content area really has; the rows below stay one column (capped) until the window is 1280px wide.
+      <div className="w-full space-y-5">
+        {/* The first card holds the greeting, today's state and the main action. */}
+        {/* From 1280px the two cards sit side by side, 7 columns for the draw card and 5 for the progress card, and share one height. */}
+        <div className="page-grid-fit">
+          <div className="fit-7 [&>section]:h-full">{drawCard}</div>
+          <div className="fit-5 [&>section]:h-full">{loadingCards ? <CardSkeleton rows={4} tall /> : progressCard}</div>
         </div>
         {showProgress && (
-          <Accordion
-            title={t('ach.title')}
-            summary={t('ach.summary', { n: achievements.list.filter((a) => a.unlocked).length, total: achievements.list.length })}
-          >
-            <Achievements list={achievements.list} onShare={(id) => void achievements.share(id)} />
-          </Accordion>
+          <div className="page-grid mx-auto w-full lg:max-w-3xl xl:max-w-none">
+            {/* Folded on a phone and a tablet; open by default when there is room for two columns. */}
+            <div className="span-6">
+            <Accordion
+              key={`ach-${xl}`}
+              title={t('ach.title')}
+              summary={t('ach.summary', { n: achievements.list.filter((a) => a.unlocked).length, total: achievements.list.length })}
+              defaultOpen={xl}
+            >
+              <Achievements list={achievements.list} onShare={(id) => void achievements.share(id)} />
+            </Accordion>
+            </div>
+            <div className="span-6">
+            <Accordion key={`chart-${xl}`} title={t('chart.title')} defaultOpen={xl}>
+              <ProgressChart plan={plan} draws={view.draws} todayDay={todayIndex} />
+            </Accordion>
+            </div>
+          </div>
         )}
         {showProgress && (
-          <Accordion title={t('chart.title')} defaultOpen={wide}>
-            <ProgressChart plan={plan} draws={view.draws} todayDay={todayIndex} />
-          </Accordion>
-        )}
-        {showProgress && (
-          <div className="grid items-start gap-5 xl:grid-cols-2">
+          <div className="page-grid mx-auto w-full lg:max-w-3xl xl:max-w-none">
             {/* On a phone the history comes first and the big number board folds away below it. */}
-            {wide ? boardCard : null}
-            {loadingCards ? <CardSkeleton rows={5} /> : historyCard}
-            {wide ? null : boardCard}
+            {wide ? <div className="span-6">{boardCard}</div> : null}
+            <div className="span-6">{loadingCards ? <CardSkeleton rows={5} /> : historyCard}</div>
+            {wide ? null : <div className="span-6">{boardCard}</div>}
           </div>
         )}
       </div>
@@ -173,7 +186,7 @@ function AppContent() {
       <TestnetBanner />
       <ToastRegion />
       <Onboarding />
-      <AppShell page={page} onNavigate={setPage} balance={view.balance} phone={!wide} updating={view.isFetching}>
+      <AppShell page={page} onNavigate={setPage} balance={view.balance} phone={!sidebarFits} updating={view.isFetching}>
         <Mascot context={mascotContext} />
         {pages[page]}
       </AppShell>

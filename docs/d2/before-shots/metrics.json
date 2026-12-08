@@ -1,0 +1,842 @@
+[
+  {
+    "version": "before",
+    "state": "disconnected",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 267,
+    "primaryBottom": 242,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "wrongchain",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 207,
+    "primaryBottom": 182,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Sai mạng\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "loading",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 175,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "noplan",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 517,
+    "primaryBottom": 492,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Bắt đầu\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "ready",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 443,
+    "primaryBottom": 418,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "spinning",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 575,
+    "primaryBottom": 550,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "preparing",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 553,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "recover",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 507,
+    "primaryBottom": 430,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": [
+      "1x1 "
+    ]
+  },
+  {
+    "version": "before",
+    "state": "due-approve",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 681,
+    "primaryBottom": 632,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-approved",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 657,
+    "primaryBottom": 632,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-lowbalance",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 697,
+    "primaryBottom": 672,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "done",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 573,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "completed",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 471,
+    "primaryBottom": 446,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Hoàn thành kế hoạch\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "p-live",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-none",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-completed",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-blocked",
+    "width": 517,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 363,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "disconnected",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 231,
+    "primaryBottom": 206,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "wrongchain",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 207,
+    "primaryBottom": 182,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Sai mạng\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "loading",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 175,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "noplan",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 485,
+    "primaryBottom": 460,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Bắt đầu\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "ready",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 443,
+    "primaryBottom": 418,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "spinning",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 575,
+    "primaryBottom": 550,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "preparing",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 553,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "recover",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 507,
+    "primaryBottom": 430,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": [
+      "1x1 "
+    ]
+  },
+  {
+    "version": "before",
+    "state": "due-approve",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 681,
+    "primaryBottom": 632,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-approved",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 657,
+    "primaryBottom": 632,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-lowbalance",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 681,
+    "primaryBottom": 656,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "done",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 541,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "completed",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 439,
+    "primaryBottom": 414,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Hoàn thành kế hoạch\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "p-live",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-none",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-completed",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-blocked",
+    "width": 554,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 363,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "disconnected",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 231,
+    "primaryBottom": 206,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "wrongchain",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 207,
+    "primaryBottom": 182,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Sai mạng\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "loading",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 175,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "noplan",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 413,
+    "primaryBottom": 388,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Bắt đầu\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "ready",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 443,
+    "primaryBottom": 418,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "spinning",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 555,
+    "primaryBottom": 530,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "preparing",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 553,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "recover",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 507,
+    "primaryBottom": 430,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": [
+      "1x1 "
+    ]
+  },
+  {
+    "version": "before",
+    "state": "due-approve",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 649,
+    "primaryBottom": 600,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-approved",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 625,
+    "primaryBottom": 600,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "due-lowbalance",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 649,
+    "primaryBottom": 624,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Số may mắn của bạn\"",
+      "11px \"Số tiền cần gửi hôm \""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "done",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 541,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Lượt quay hôm nay\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "completed",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 439,
+    "primaryBottom": 414,
+    "primaryHeight": 48,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Hoàn thành kế hoạch\""
+    ],
+    "targetsUnder44px": []
+  },
+  {
+    "version": "before",
+    "state": "p-live",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-none",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-completed",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 319,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  },
+  {
+    "version": "before",
+    "state": "p-blocked",
+    "width": 730,
+    "theme": "dark",
+    "problems": [],
+    "cardHeight": 347,
+    "primaryBottom": null,
+    "primaryHeight": null,
+    "overflowX": false,
+    "textUnder12px": [
+      "11px \"Đã tiết kiệm\"",
+      "11px \"Ngày đã đi\"",
+      "11px \"Lượt còn lại\"",
+      "11px \"Lượt bỏ lỡ\""
+    ],
+    "targetsUnder44px": [
+      "36x36 Ẩn số dư"
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { AbiEvent, PublicClient } from 'viem'
+import { decodeEventLog, type AbiEvent, type Log, type PublicClient } from 'viem'
 import { usePublicClient } from 'wagmi'
 import { groupFundAbi } from '@/abi/groupFund'
 import { blockTimes, LOG_CHUNK, pool, readAdaptive, splitRanges } from '@/lib/chainScan'
@@ -11,8 +11,6 @@ const rawBlock = import.meta.env.VITE_GROUP_FUND_DEPLOY_BLOCK as string | undefi
 const DEPLOY_BLOCK = rawBlock && /^\d+$/.test(rawBlock) ? Number(rawBlock) : null
 const FALLBACK_LOOKBACK = 30_000
 const CACHE_KEY = `lucky365-group-events:${GROUP_ADDRESS.toLowerCase()}`
-/** The node rejects log queries with more than about nine event signatures at once (measured on Arc Testnet), so events are asked for in groups. */
-const GROUP_SIZE = 8
 
 /** One thing that happened in a group fund, read from the contract's event log. Every argument is kept as text. */
 export interface GroupEvent {
@@ -51,8 +49,18 @@ function save(c: Cache): void {
 
 const SKIP = new Set(['Initialized', 'OwnershipTransferStarted', 'OwnershipTransferred', 'Upgraded', 'UpgradeScheduled', 'UpgradeCancelled'])
 const OWN_EVENTS = (groupFundAbi.filter((x) => x.type === 'event') as unknown as AbiEvent[]).filter((e) => !SKIP.has(e.name))
-const GROUPS: AbiEvent[][] = []
-for (let i = 0; i < OWN_EVENTS.length; i += GROUP_SIZE) GROUPS.push(OWN_EVENTS.slice(i, i + GROUP_SIZE))
+const OWN_NAMES = new Set(OWN_EVENTS.map((e) => e.name))
+
+/** Reads a raw log with the contract's ABI. Logs that are not one of the group fund's own events (upgrades, ownership) are dropped. */
+function decode(log: Log): (Log & { eventName: string; args: unknown }) | null {
+  try {
+    const d = decodeEventLog({ abi: groupFundAbi, data: log.data, topics: log.topics })
+    if (!OWN_NAMES.has(d.eventName)) return null
+    return { ...log, eventName: d.eventName, args: d.args }
+  } catch {
+    return null
+  }
+}
 
 interface State {
   events: GroupEvent[]
@@ -77,10 +85,12 @@ async function scan(client: PublicClient, emit: (u: (s: State) => State) => void
 
     const read = async (from: number, to: number): Promise<GroupEvent[]> => {
       const out: GroupEvent[] = []
-      for (const group of GROUPS) {
-        const logs = await client.getLogs({ address: GROUP_ADDRESS, events: group, fromBlock: BigInt(from), toBlock: BigInt(to) })
-        for (const log of logs) {
-          if (log.blockNumber === null || log.logIndex === null || !log.transactionHash) continue
+      {
+        // One request per range: with no event filter the node has no limit on signatures, and the contract's own logs are few.
+        const logs = await client.getLogs({ address: GROUP_ADDRESS, fromBlock: BigInt(from), toBlock: BigInt(to) })
+        for (const raw of logs) {
+          const log = decode(raw)
+          if (!log || log.blockNumber === null || log.logIndex === null || !log.transactionHash) continue
           const a = ((log as { args?: unknown }).args ?? {}) as Record<string, unknown>
           const args: Record<string, string> = {}
           for (const [k, v] of Object.entries(a)) {

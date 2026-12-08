@@ -1,11 +1,12 @@
-import { useMemo, useState, type ReactNode } from 'react'
-import { Check, Circle, Clock, Sparkles, Star, Sun, X } from 'lucide-react'
+import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { Check, Circle, Clock, Search, Sparkles, Sun, X } from 'lucide-react'
 import type { Address } from 'viem'
 import { FriendlyTime } from '@/components/FriendlyTime'
 import { ShortHex } from '@/components/ShortHex'
 import { useMoney } from '@/hooks/useMoney'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
+import { groupByHundreds, parseJump } from '@/lib/board'
 import { CHAIN_ID, PLAN_LENGTH, PlanStatus, requiredDepositRaw, type DrawRecord, type PlanData } from '@/lib/savings'
 import { depositTxFor, loadDepositTxs } from '@/lib/txlog'
 import { buildAddressExplorerUrl } from '@/onchain-facts'
@@ -44,6 +45,8 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
   const money = useMoney()
   const [filter, setFilter] = useState<Filter>('all')
   const [selected, setSelected] = useState<number | null>(null)
+  const [jumpText, setJumpText] = useState('')
+  const [jumpBad, setJumpBad] = useState(false)
   const active = plan && (plan.status === PlanStatus.Active || plan.status === PlanStatus.Completed)
 
   // For each drawn number: its draw (and position in the plan, 1 = first draw).
@@ -77,6 +80,21 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
   const freeCount = PLAN_LENGTH - usedCount
   const visible = cells.filter((c) => (filter === 'all' ? true : filter === 'used' ? c.state !== 'free' : c.state === 'free'))
   const chosen = selected !== null ? cells[selected - 1] : undefined
+  const groups = useMemo(() => groupByHundreds(visible), [visible])
+
+  const jump = (e: FormEvent) => {
+    e.preventDefault()
+    const n = parseJump(jumpText)
+    if (n === null) {
+      setJumpBad(true)
+      return
+    }
+    setJumpBad(false)
+    setFilter('all')
+    setSelected(n)
+    // The cell may not be on screen yet (a filter was on), so wait one frame for the grid to draw.
+    requestAnimationFrame(() => document.getElementById(`board-cell-${n}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }))
+  }
 
   // Rough total still to deposit: every number not yet drawn plus any drawn-but-unpaid amount.
   const remainingTotal = useMemo(() => {
@@ -113,47 +131,92 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
         ))}
       </div>
 
+      {/* Go straight to a number: opens its details and scrolls to it. */}
+      <form className="mt-3 flex items-start gap-2" onSubmit={jump} noValidate>
+        <label className="min-w-0 flex-1">
+          <span className="sr-only">{t('board.jump')}</span>
+          <input
+            value={jumpText}
+            onChange={(e) => {
+              setJumpText(e.target.value)
+              setJumpBad(false)
+            }}
+            inputMode="numeric"
+            autoComplete="off"
+            placeholder={t('board.jumpPh')}
+            aria-invalid={jumpBad}
+            aria-describedby={jumpBad ? 'board-jump-error' : undefined}
+            className="min-h-[44px] w-full rounded-xl px-3 text-sm tabular-nums"
+            style={{ background: 'var(--surface-strong)', border: `1px solid ${jumpBad ? 'var(--danger)' : 'var(--border)'}`, color: 'var(--ink)' }}
+          />
+        </label>
+        <button type="submit" className="btn-ghost shrink-0">
+          <Search className="size-4" aria-hidden /> {t('board.jumpGo')}
+        </button>
+      </form>
+      {jumpBad && (
+        <p id="board-jump-error" role="alert" className="mt-1 text-xs" style={{ color: 'var(--danger)' }}>
+          {t('board.jumpBad', { max: PLAN_LENGTH })}
+        </p>
+      )}
+
       {visible.length === 0 ? (
         <p className="mt-4 text-center text-sm" style={{ color: 'var(--muted)' }}>
           {t('board.noMatch')}
         </p>
       ) : (
-        <div className="mt-3 grid gap-1" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(44px, 1fr))' }} role="group" aria-label={t('progress.boardAria')}>
-          {visible.map((c) => {
-            const paid = c.state === 'paid'
-            const pending = c.state === 'pending'
+        <div className="mt-4 space-y-5" role="group" aria-label={t('progress.boardAria')}>
+          {groups.map((group) => {
+            const used = group.cells.filter((c) => c.state !== 'free').length
             return (
-              <button
-                key={c.n}
-                type="button"
-                aria-pressed={selected === c.n}
-                aria-label={`${c.n}: ${t(STATE_LABEL[c.state])}${c.today ? `, ${t('board.legendToday')}` : ''}${c.latest ? `, ${t('board.legendLatest')}` : ''}${c.large ? `, ${t('board.legendLarge')}` : ''}`}
-                title={c.draw ? t('progress.cellDrawn', { n: c.n, d: c.order ?? 0 }) + (pending ? t('progress.cellDue') : '') : t('progress.cellPool', { n: c.n })}
-                onClick={() => setSelected(selected === c.n ? null : c.n)}
-                className={`relative flex aspect-square items-center justify-center rounded-lg text-[13px] font-semibold tabular-nums ${c.today ? 'cell-today' : ''}`}
-                style={{
-                  background: paid ? 'var(--paid)' : pending ? 'var(--pending)' : 'var(--cell-empty)',
-                  border: c.today ? '2px solid var(--today)' : c.large ? '2px dashed var(--large)' : paid || pending ? '1px solid transparent' : '1px solid var(--free)',
-                  color: paid || pending ? 'var(--on-status)' : 'var(--muted)',
-                  opacity: c.state === 'free' && selected !== c.n ? 0.8 : 1,
-                  outline: selected === c.n ? '2px solid var(--ink)' : c.latest ? '2px solid var(--accent)' : undefined,
-                  outlineOffset: 2,
-                }}
-              >
-                <span className={pending ? '-mt-1' : ''}>{c.n}</span>
-                {c.order !== undefined && <span className="absolute left-[3px] top-[2px] text-[10px] font-medium leading-none opacity-80">D{c.order}</span>}
-                {(c.latest || c.today) && (
-                  <span className="absolute right-[2px] top-[2px]" aria-hidden>
-                    {c.latest ? <Sparkles className="size-2.5" strokeWidth={2.5} /> : <Sun className="size-2.5" strokeWidth={2.5} />}
+              <div key={group.from}>
+                <div className="mb-2 flex items-center justify-between gap-3">
+                  <h3 className="display text-sm font-bold tabular-nums">
+                    {group.from}–{group.to}
+                  </h3>
+                  <span className="text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
+                    {t('board.groupUsed', { n: used, total: group.cells.length })}
                   </span>
-                )}
-                <span className="absolute inset-x-[3px] bottom-[2px] flex items-center justify-between leading-none" aria-hidden>
-                  <span className="flex items-center truncate text-[9px] font-bold leading-none">
-                    {pending ? t('progress.cellPendingLabel') : c.large ? <Star className="size-2.5" style={{ color: 'var(--large)' }} fill="currentColor" /> : ''}
-                  </span>
-                  {paid ? <Check className="size-3" strokeWidth={3.5} /> : pending ? <Clock className="size-3" strokeWidth={3} /> : <Circle className="size-2.5 opacity-60" strokeWidth={2.5} />}
-                </span>
-              </button>
+                </div>
+                <div className="grid gap-1.5" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(48px, 1fr))' }}>
+                  {group.cells.map((c) => {
+                    const paid = c.state === 'paid'
+                    const pending = c.state === 'pending'
+                    return (
+                      <button
+                        key={c.n}
+                        id={`board-cell-${c.n}`}
+                        type="button"
+                        aria-pressed={selected === c.n}
+                        aria-label={`${c.n}: ${t(STATE_LABEL[c.state])}${c.today ? `, ${t('board.legendToday')}` : ''}${c.latest ? `, ${t('board.legendLatest')}` : ''}${c.large ? `, ${t('board.legendLarge')}` : ''}`}
+                        title={c.draw ? t('progress.cellDrawn', { n: c.n, d: c.order ?? 0 }) + (pending ? t('progress.cellDue') : '') : t('progress.cellPool', { n: c.n })}
+                        onClick={() => setSelected(selected === c.n ? null : c.n)}
+                        className={`relative flex aspect-square min-h-[48px] items-center justify-center rounded-xl text-[15px] font-bold tabular-nums transition-transform active:scale-95 ${c.today ? 'cell-today' : ''}`}
+                        style={{
+                          background: paid ? 'var(--paid)' : pending ? 'var(--pending)' : 'var(--cell-empty)',
+                          border: c.today ? '2px solid var(--today)' : c.large ? '2px dashed var(--large)' : paid || pending ? '1px solid transparent' : '1px solid var(--free)',
+                          color: paid || pending ? 'var(--on-status)' : 'var(--ink-2)',
+                          outline: selected === c.n ? '3px solid var(--ink)' : c.latest ? '2px solid var(--accent)' : undefined,
+                          outlineOffset: 2,
+                        }}
+                      >
+                        <span>{c.n}</span>
+                        {/* One small mark per cell, 12px, so the number stays the hero. */}
+                        {(paid || pending) && (
+                          <span className="absolute right-1 top-1" aria-hidden>
+                            {paid ? <Check className="size-3" strokeWidth={3.5} /> : <Clock className="size-3" strokeWidth={3} />}
+                          </span>
+                        )}
+                        {(c.latest || c.today) && (
+                          <span className="absolute left-1 top-1" aria-hidden>
+                            {c.latest ? <Sparkles className="size-3" strokeWidth={2.5} /> : <Sun className="size-3" strokeWidth={2.5} />}
+                          </span>
+                        )}
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
             )
           })}
         </div>
@@ -174,6 +237,7 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
             </div>
             {chosen.draw ? (
               <dl className="space-y-1.5 text-xs" style={{ color: 'var(--muted)' }}>
+                <Detail k={t('history.draw')} v={t('history.drawOf', { i: chosen.order ?? 0 })} />
                 <Detail k={t('board.drawnOn')} v={dayText(Number(chosen.draw.day))} />
                 <Detail k={t('history.drawnAt')} node={<FriendlyTime at={Number(chosen.draw.revealedAt) * 1000} />} />
                 <Detail k={t(chosen.draw.paid ? 'board.amountPaid' : 'board.amountDue')} v={money.both(chosen.draw.amount, true)} />
@@ -216,7 +280,7 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
         <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="1px solid var(--free)" icon={<Circle className="size-2 opacity-70" strokeWidth={2.5} />} muted />} label={t('board.legendFree')} />
         <LegendItem swatch={<Swatch className="cell-today" bg="var(--cell-empty)" border="2px solid var(--today)" icon={<Sun className="size-2.5" strokeWidth={2.5} />} muted />} label={t('board.legendToday')} />
         <LegendItem swatch={<Swatch bg="var(--paid)" border="1px solid transparent" outline="2px solid var(--accent)" icon={<Sparkles className="size-2.5" strokeWidth={2.5} />} />} label={t('board.legendLatest')} />
-        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="2px dashed var(--large)" icon={<Star className="size-2" style={{ color: 'var(--large)' }} fill="currentColor" />} muted />} label={t('board.legendLarge')} />
+        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="2px dashed var(--large)" muted />} label={t('board.legendLarge')} />
       </ul>
     </div>
   )

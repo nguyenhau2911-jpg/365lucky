@@ -32,6 +32,8 @@ export function useSavings() {
       { address: USDC_ADDRESS, abi: erc20Abi, chainId: CHAIN_ID, functionName: 'balanceOf', args: [user] },
       { address: USDC_ADDRESS, abi: erc20Abi, chainId: CHAIN_ID, functionName: 'allowance', args: [user, SAVINGS_ADDRESS] },
     ] as const,
+    // One failed read fails the whole group, so a hiccup keeps the old answer and is tried again, instead of looking like "no plan".
+    allowFailure: false,
     query: { enabled, refetchInterval: LIGHT_POLL_MS },
   })
   const heavyQ = useReadContracts({
@@ -39,6 +41,7 @@ export function useSavings() {
       { ...base, functionName: 'getDraws', args: [user] },
       { ...base, functionName: 'getRemainingNumbers', args: [user] },
     ] as const,
+    allowFailure: false,
     query: { enabled, refetchInterval: HEAVY_POLL_MS },
   })
   // Values that never change are read once and kept.
@@ -47,16 +50,18 @@ export function useSavings() {
       { ...base, functionName: 'vndPerUsdc' },
       { ...base, functionName: 'totalPlanTargetUsdc' },
     ] as const,
+    allowFailure: false,
     query: { staleTime: Infinity, gcTime: Infinity },
   })
   const { data: blockNumber } = useBlockNumber({ chainId: CHAIN_ID, watch: true })
 
-  const light = lightQ.data
-  const heavy = heavyQ.data
-  const planTuple = light?.[0].result
-  const stateTuple = light?.[1].result
-  const drawsData = heavy?.[0].result
-  const remainingData = heavy?.[1].result
+  // A disconnected wallet has no data. (A manual refetch ignores `enabled`, so never trust the query data alone.)
+  const light = enabled ? lightQ.data : undefined
+  const heavy = enabled ? heavyQ.data : undefined
+  const planTuple = light?.[0]
+  const stateTuple = light?.[1]
+  const drawsData = heavy?.[0]
+  const remainingData = heavy?.[1]
   const planId = planTuple ? planTuple[0] : 0n
   const plan = planTuple ? (planTuple[1]) : undefined
   const planLive = plan !== undefined && (plan.status === PlanStatus.Active || plan.status === PlanStatus.Completed)
@@ -72,8 +77,9 @@ export function useSavings() {
   const { refetch: refetchLight } = lightQ
   const { refetch: refetchHeavy } = heavyQ
   const refetchAll = useCallback(async () => {
+    if (!enabled) return
     await Promise.all([refetchLight(), refetchHeavy()])
-  }, [refetchLight, refetchHeavy])
+  }, [enabled, refetchLight, refetchHeavy])
 
   return {
     address,
@@ -81,15 +87,15 @@ export function useSavings() {
     plan,
     draws,
     drawState,
-    instantDraws: light?.[2].result ?? false,
+    instantDraws: light?.[2] ?? false,
     commitBlock,
     nextDayStart,
     remainingList,
     remainingSet,
-    vndPerUsdc: constantsQ.data?.[0].result,
-    targetRaw: constantsQ.data?.[1].result,
-    balance: light?.[3].result,
-    allowance: light?.[4].result,
+    vndPerUsdc: constantsQ.data?.[0],
+    targetRaw: constantsQ.data?.[1],
+    balance: light?.[3],
+    allowance: light?.[4],
     blockNumber,
     isLoading: enabled && lightQ.isLoading,
     isError: lightQ.isError,

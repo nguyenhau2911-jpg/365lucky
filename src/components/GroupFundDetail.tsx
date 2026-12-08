@@ -7,6 +7,7 @@ import { GroupRules } from '@/components/GroupRules'
 import { GroupSpend } from '@/components/GroupSpend'
 import { GroupSpin } from '@/components/GroupSpin'
 import type { GroupEvents } from '@/hooks/useGroupEvents'
+import { useQueryClient } from '@tanstack/react-query'
 import { useGroupFund, type FundParts, type GroupWallet } from '@/hooks/useGroupFund'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
@@ -42,6 +43,7 @@ export function GroupFundDetail({ id, wallet, events, onBack }: Props) {
   const data = useGroupFund(fundId, PARTS[tab])
   const texts = fundTexts(events.events, id, wallet.address)
   const fund = data.fund
+  const queryClient = useQueryClient()
 
   return (
     <div className="space-y-4">
@@ -84,6 +86,13 @@ export function GroupFundDetail({ id, wallet, events, onBack }: Props) {
         {data.isLoading || !fund || data.partsLoading ? (
           <div className="card h-40 animate-pulse" aria-busy="true">
             <span className="sr-only">{t('gf.loading')}</span>
+          </div>
+        ) : data.partsFailed ? (
+          <div className="card p-5 text-sm" role="alert" style={{ color: 'var(--ink-2)' }}>
+            <p>{t('gf.loadError')}</p>
+            <button type="button" className="btn-primary mt-3 min-h-[44px] px-4" onClick={() => void queryClient.invalidateQueries()}>
+              {t('gf.retry')}
+            </button>
           </div>
         ) : (
           <>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D2 lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script>
+      // The lab reads its settings from the address: ?state=ready&version=after&theme=dark&lang=vi&width=600
+      const q = new URLSearchParams(location.search)
+      localStorage.setItem('lucky365-lang', q.get('lang') ?? 'vi')
+      localStorage.setItem('lucky365-tour-seen', '1')
+      localStorage.setItem('lucky365-theme', q.get('theme') ?? 'dark')
+      document.documentElement.dataset.theme = q.get('theme') ?? 'dark'
+    </script>
+  </head>
+  <body>
+    <div id="lab" style="padding: 24px"></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>

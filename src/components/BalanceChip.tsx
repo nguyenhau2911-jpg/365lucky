@@ -22,7 +22,7 @@ export function BalanceChip({ balance, className = '' }: { balance: bigint | und
           </div>
         )}
       </div>
-      <BalanceToggle className="-mr-1.5" />
+      <BalanceToggle className="-mr-1.5 sm:!size-11" />
     </div>
   )
 }

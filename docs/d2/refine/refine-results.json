@@ -1,0 +1,2587 @@
+{
+  "results": [
+    {
+      "name": "1093x620-dark-auto",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 568,
+        "w": 55,
+        "h": 44,
+        "bottom": 612,
+        "right": 63
+      },
+      "contentW": 957,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 550,
+        "h": 446,
+        "bottom": 588,
+        "right": 654
+      },
+      "progress": {
+        "x": 674,
+        "y": 142,
+        "w": 387,
+        "h": 446,
+        "bottom": 588,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-dark-expanded",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 568,
+        "w": 223,
+        "h": 44,
+        "bottom": 612,
+        "right": 235
+      },
+      "contentW": 781,
+      "gridCols": 1,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 781,
+        "h": 376,
+        "bottom": 518,
+        "right": 1061
+      },
+      "progress": {
+        "x": 280,
+        "y": 538,
+        "w": 781,
+        "h": 417,
+        "bottom": 955,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-dark-collapsed",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 568,
+        "w": 55,
+        "h": 44,
+        "bottom": 612,
+        "right": 63
+      },
+      "contentW": 957,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 550,
+        "h": 446,
+        "bottom": 588,
+        "right": 654
+      },
+      "progress": {
+        "x": 674,
+        "y": 142,
+        "w": 387,
+        "h": 446,
+        "bottom": 588,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light-auto",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 568,
+        "w": 55,
+        "h": 44,
+        "bottom": 612,
+        "right": 63
+      },
+      "contentW": 957,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 550,
+        "h": 446,
+        "bottom": 588,
+        "right": 654
+      },
+      "progress": {
+        "x": 674,
+        "y": 142,
+        "w": 387,
+        "h": 446,
+        "bottom": 588,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light-expanded",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 568,
+        "w": 223,
+        "h": 44,
+        "bottom": 612,
+        "right": 235
+      },
+      "contentW": 781,
+      "gridCols": 1,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 781,
+        "h": 376,
+        "bottom": 518,
+        "right": 1061
+      },
+      "progress": {
+        "x": 280,
+        "y": 538,
+        "w": 781,
+        "h": 417,
+        "bottom": 955,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light-collapsed",
+      "innerWidth": 1093,
+      "innerHeight": 620,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 568,
+        "w": 55,
+        "h": 44,
+        "bottom": 612,
+        "right": 63
+      },
+      "contentW": 957,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 550,
+        "h": 446,
+        "bottom": 588,
+        "right": 654
+      },
+      "progress": {
+        "x": 674,
+        "y": 142,
+        "w": 387,
+        "h": 446,
+        "bottom": 588,
+        "right": 1061
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark-auto",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1093,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 629,
+        "h": 417,
+        "bottom": 559,
+        "right": 733
+      },
+      "progress": {
+        "x": 753,
+        "y": 142,
+        "w": 444,
+        "h": 417,
+        "bottom": 559,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark-expanded",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 917,
+      "gridCols": 1,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 917,
+        "h": 376,
+        "bottom": 518,
+        "right": 1197
+      },
+      "progress": {
+        "x": 280,
+        "y": 538,
+        "w": 917,
+        "h": 417,
+        "bottom": 955,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark-collapsed",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1093,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 629,
+        "h": 417,
+        "bottom": 559,
+        "right": 733
+      },
+      "progress": {
+        "x": 753,
+        "y": 142,
+        "w": 444,
+        "h": 417,
+        "bottom": 559,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light-auto",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1093,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 629,
+        "h": 417,
+        "bottom": 559,
+        "right": 733
+      },
+      "progress": {
+        "x": 753,
+        "y": 142,
+        "w": 444,
+        "h": 417,
+        "bottom": 559,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light-expanded",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 917,
+      "gridCols": 1,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 917,
+        "h": 376,
+        "bottom": 518,
+        "right": 1197
+      },
+      "progress": {
+        "x": 280,
+        "y": 538,
+        "w": 917,
+        "h": 417,
+        "bottom": 955,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light-collapsed",
+      "innerWidth": 1229,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1093,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 629,
+        "h": 417,
+        "bottom": 559,
+        "right": 733
+      },
+      "progress": {
+        "x": 753,
+        "y": 142,
+        "w": 444,
+        "h": 417,
+        "bottom": 559,
+        "right": 1197
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark-auto",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 664,
+        "w": 223,
+        "h": 44,
+        "bottom": 708,
+        "right": 235
+      },
+      "contentW": 968,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 556,
+        "h": 446,
+        "bottom": 588,
+        "right": 836
+      },
+      "progress": {
+        "x": 856,
+        "y": 142,
+        "w": 392,
+        "h": 446,
+        "bottom": 588,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark-expanded",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 664,
+        "w": 223,
+        "h": 44,
+        "bottom": 708,
+        "right": 235
+      },
+      "contentW": 968,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 556,
+        "h": 446,
+        "bottom": 588,
+        "right": 836
+      },
+      "progress": {
+        "x": 856,
+        "y": 142,
+        "w": 392,
+        "h": 446,
+        "bottom": 588,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark-collapsed",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 664,
+        "w": 55,
+        "h": 44,
+        "bottom": 708,
+        "right": 63
+      },
+      "contentW": 1144,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 659,
+        "h": 417,
+        "bottom": 559,
+        "right": 763
+      },
+      "progress": {
+        "x": 783,
+        "y": 142,
+        "w": 465,
+        "h": 417,
+        "bottom": 559,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light-auto",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 664,
+        "w": 223,
+        "h": 44,
+        "bottom": 708,
+        "right": 235
+      },
+      "contentW": 968,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 556,
+        "h": 446,
+        "bottom": 588,
+        "right": 836
+      },
+      "progress": {
+        "x": 856,
+        "y": 142,
+        "w": 392,
+        "h": 446,
+        "bottom": 588,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light-expanded",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 664,
+        "w": 223,
+        "h": 44,
+        "bottom": 708,
+        "right": 235
+      },
+      "contentW": 968,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 556,
+        "h": 446,
+        "bottom": 588,
+        "right": 836
+      },
+      "progress": {
+        "x": 856,
+        "y": 142,
+        "w": 392,
+        "h": 446,
+        "bottom": 588,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light-collapsed",
+      "innerWidth": 1280,
+      "innerHeight": 720,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 664,
+        "w": 55,
+        "h": 44,
+        "bottom": 708,
+        "right": 63
+      },
+      "contentW": 1144,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 659,
+        "h": 417,
+        "bottom": 559,
+        "right": 763
+      },
+      "progress": {
+        "x": 783,
+        "y": 142,
+        "w": 465,
+        "h": 417,
+        "bottom": 559,
+        "right": 1248
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-dark-auto",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 1054,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 607,
+        "h": 417,
+        "bottom": 559,
+        "right": 887
+      },
+      "progress": {
+        "x": 907,
+        "y": 142,
+        "w": 428,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-dark-expanded",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 1054,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 607,
+        "h": 417,
+        "bottom": 559,
+        "right": 887
+      },
+      "progress": {
+        "x": 907,
+        "y": 142,
+        "w": 428,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-dark-collapsed",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1230,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 709,
+        "h": 417,
+        "bottom": 559,
+        "right": 813
+      },
+      "progress": {
+        "x": 833,
+        "y": 142,
+        "w": 501,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-light-auto",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 1054,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 607,
+        "h": 417,
+        "bottom": 559,
+        "right": 887
+      },
+      "progress": {
+        "x": 907,
+        "y": 142,
+        "w": 428,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-light-expanded",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 598,
+        "w": 223,
+        "h": 44,
+        "bottom": 642,
+        "right": 235
+      },
+      "contentW": 1054,
+      "gridCols": 12,
+      "draw": {
+        "x": 280,
+        "y": 142,
+        "w": 607,
+        "h": 417,
+        "bottom": 559,
+        "right": 887
+      },
+      "progress": {
+        "x": 907,
+        "y": 142,
+        "w": 428,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x650-light-collapsed",
+      "innerWidth": 1366,
+      "innerHeight": 650,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 42,
+        "w": 44,
+        "h": 44,
+        "bottom": 86,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 598,
+        "w": 55,
+        "h": 44,
+        "bottom": 642,
+        "right": 63
+      },
+      "contentW": 1230,
+      "gridCols": 12,
+      "draw": {
+        "x": 104,
+        "y": 142,
+        "w": 709,
+        "h": 417,
+        "bottom": 559,
+        "right": 813
+      },
+      "progress": {
+        "x": 833,
+        "y": 142,
+        "w": 501,
+        "h": 417,
+        "bottom": 559,
+        "right": 1334
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-dark-auto",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 894,
+        "w": 223,
+        "h": 44,
+        "bottom": 938,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-dark-expanded",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 894,
+        "w": 223,
+        "h": 44,
+        "bottom": 938,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-dark-collapsed",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 894,
+        "w": 55,
+        "h": 44,
+        "bottom": 938,
+        "right": 63
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 256,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1111
+      },
+      "progress": {
+        "x": 1131,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1736
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-light-auto",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 894,
+        "w": 223,
+        "h": 44,
+        "bottom": 938,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-light-expanded",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 894,
+        "w": 223,
+        "h": 44,
+        "bottom": 938,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x950-light-collapsed",
+      "innerWidth": 1920,
+      "innerHeight": 950,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 894,
+        "w": 55,
+        "h": 44,
+        "bottom": 938,
+        "right": 63
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 256,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1111
+      },
+      "progress": {
+        "x": 1131,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1736
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark-auto",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 1024,
+        "w": 223,
+        "h": 44,
+        "bottom": 1068,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark-expanded",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 1024,
+        "w": 223,
+        "h": 44,
+        "bottom": 1068,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark-collapsed",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 1024,
+        "w": 55,
+        "h": 44,
+        "bottom": 1068,
+        "right": 63
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 256,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1111
+      },
+      "progress": {
+        "x": 1131,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1736
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light-auto",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 1024,
+        "w": 223,
+        "h": 44,
+        "bottom": 1068,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light-expanded",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 248,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 225,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 269
+      },
+      "settings": {
+        "x": 12,
+        "y": 1024,
+        "w": 223,
+        "h": 44,
+        "bottom": 1068,
+        "right": 235
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 344,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1199
+      },
+      "progress": {
+        "x": 1219,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1824
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light-collapsed",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "overflowX": false,
+      "truncated": [],
+      "overflowers": [],
+      "sidebarW": 72,
+      "sidebar": {
+        "scrolls": false,
+        "scrollOverflow": 0,
+        "cut": [],
+        "outsideViewport": [],
+        "itemCount": 9
+      },
+      "handle": {
+        "x": 49,
+        "y": 50,
+        "w": 44,
+        "h": 44,
+        "bottom": 94,
+        "right": 93
+      },
+      "settings": {
+        "x": 8,
+        "y": 1024,
+        "w": 55,
+        "h": 44,
+        "bottom": 1068,
+        "right": 63
+      },
+      "contentW": 1480,
+      "gridCols": 12,
+      "draw": {
+        "x": 256,
+        "y": 142,
+        "w": 855,
+        "h": 417,
+        "bottom": 559,
+        "right": 1111
+      },
+      "progress": {
+        "x": 1131,
+        "y": 142,
+        "w": 605,
+        "h": 417,
+        "bottom": 559,
+        "right": 1736
+      },
+      "actions": {
+        "toggled": true,
+        "restored": true,
+        "settingsOpens": true,
+        "backHome": true
+      },
+      "issues": []
+    }
+  ],
+  "sweep": [
+    {
+      "width": 1500,
+      "sidebarW": 248,
+      "contentW": 1188,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1480,
+      "sidebarW": 248,
+      "contentW": 1168,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1460,
+      "sidebarW": 248,
+      "contentW": 1148,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1440,
+      "sidebarW": 248,
+      "contentW": 1128,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1420,
+      "sidebarW": 248,
+      "contentW": 1108,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1400,
+      "sidebarW": 248,
+      "contentW": 1088,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1380,
+      "sidebarW": 248,
+      "contentW": 1068,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1360,
+      "sidebarW": 248,
+      "contentW": 1048,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1340,
+      "sidebarW": 248,
+      "contentW": 1028,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1320,
+      "sidebarW": 248,
+      "contentW": 1008,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1300,
+      "sidebarW": 248,
+      "contentW": 988,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1280,
+      "sidebarW": 248,
+      "contentW": 968,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1260,
+      "sidebarW": 72,
+      "contentW": 1124,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1240,
+      "sidebarW": 72,
+      "contentW": 1104,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1220,
+      "sidebarW": 72,
+      "contentW": 1084,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1200,
+      "sidebarW": 72,
+      "contentW": 1064,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1180,
+      "sidebarW": 72,
+      "contentW": 1044,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1160,
+      "sidebarW": 72,
+      "contentW": 1024,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1140,
+      "sidebarW": 72,
+      "contentW": 1004,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1120,
+      "sidebarW": 72,
+      "contentW": 984,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1100,
+      "sidebarW": 72,
+      "contentW": 964,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1080,
+      "sidebarW": 72,
+      "contentW": 944,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1060,
+      "sidebarW": 72,
+      "contentW": 924,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1040,
+      "sidebarW": 72,
+      "contentW": 904,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1020,
+      "sidebarW": null,
+      "contentW": null,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1000,
+      "sidebarW": null,
+      "contentW": null,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1000,
+      "sidebarW": null,
+      "contentW": null,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1020,
+      "sidebarW": null,
+      "contentW": null,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1040,
+      "sidebarW": 72,
+      "contentW": 904,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1060,
+      "sidebarW": 72,
+      "contentW": 924,
+      "cols": 1,
+      "two": false,
+      "overflowX": false
+    },
+    {
+      "width": 1080,
+      "sidebarW": 72,
+      "contentW": 944,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1100,
+      "sidebarW": 72,
+      "contentW": 964,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1120,
+      "sidebarW": 72,
+      "contentW": 984,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1140,
+      "sidebarW": 72,
+      "contentW": 1004,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1160,
+      "sidebarW": 72,
+      "contentW": 1024,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1180,
+      "sidebarW": 72,
+      "contentW": 1044,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1200,
+      "sidebarW": 72,
+      "contentW": 1064,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1220,
+      "sidebarW": 72,
+      "contentW": 1084,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1240,
+      "sidebarW": 72,
+      "contentW": 1104,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1260,
+      "sidebarW": 72,
+      "contentW": 1124,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1280,
+      "sidebarW": 72,
+      "contentW": 1144,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1300,
+      "sidebarW": 248,
+      "contentW": 988,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1320,
+      "sidebarW": 248,
+      "contentW": 1008,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1340,
+      "sidebarW": 248,
+      "contentW": 1028,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1360,
+      "sidebarW": 248,
+      "contentW": 1048,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1380,
+      "sidebarW": 248,
+      "contentW": 1068,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1400,
+      "sidebarW": 248,
+      "contentW": 1088,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1420,
+      "sidebarW": 248,
+      "contentW": 1108,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1440,
+      "sidebarW": 248,
+      "contentW": 1128,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1460,
+      "sidebarW": 248,
+      "contentW": 1148,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1480,
+      "sidebarW": 248,
+      "contentW": 1168,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1500,
+      "sidebarW": 248,
+      "contentW": 1188,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1296,
+      "sidebarW": 248,
+      "contentW": 984,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1290,
+      "sidebarW": 248,
+      "contentW": 978,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1284,
+      "sidebarW": 248,
+      "contentW": 972,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1280,
+      "sidebarW": 248,
+      "contentW": 968,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1279,
+      "sidebarW": 72,
+      "contentW": 1143,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1284,
+      "sidebarW": 72,
+      "contentW": 1148,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1290,
+      "sidebarW": 72,
+      "contentW": 1154,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1296,
+      "sidebarW": 248,
+      "contentW": 984,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1300,
+      "sidebarW": 248,
+      "contentW": 988,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1296,
+      "sidebarW": 248,
+      "contentW": 984,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1290,
+      "sidebarW": 248,
+      "contentW": 978,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1285,
+      "sidebarW": 248,
+      "contentW": 973,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1281,
+      "sidebarW": 248,
+      "contentW": 969,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    },
+    {
+      "width": 1279,
+      "sidebarW": 72,
+      "contentW": 1143,
+      "cols": 12,
+      "two": true,
+      "overflowX": false
+    }
+  ],
+  "failures": []
+}

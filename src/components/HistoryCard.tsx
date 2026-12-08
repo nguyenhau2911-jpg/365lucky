@@ -4,10 +4,12 @@ import { FriendlyTime } from '@/components/FriendlyTime'
 import { ProfileChip } from '@/components/ProfileChip'
 import { ShortHex } from '@/components/ShortHex'
 import { CsvButton } from '@/components/CsvButton'
+import { useIsDesktop } from '@/hooks/useIsDesktop'
 import { savingsCsv } from '@/lib/csv'
 import { useMoney } from '@/hooks/useMoney'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
+import { nextLimit } from '@/lib/paging'
 import { buildHistoryRows, filterGroups, groupByMonth, type HistoryFilter, type HistoryKind, type HistoryRow } from '@/lib/history'
 import { CHAIN_ID, SAVINGS_ADDRESS, type DrawRecord, type PlanData } from '@/lib/savings'
 import { depositTxFor, loadDepositTxs } from '@/lib/txlog'
@@ -45,6 +47,10 @@ export function HistoryCard({ plan, draws, todayDay, planId, user, cta, onAction
   const [filter, setFilter] = useState<HistoryFilter>('all')
   const [open, setOpen] = useState<string | null>(null)
   const [filtersOpen, setFiltersOpen] = useState(false)
+  // Months are shown a couple at a time: a full year is long, and a list that scrolls inside the page is hard to use on a phone.
+  const wide = useIsDesktop()
+  const firstMonths = wide ? 2 : 1
+  const [months, setMonths] = useState(firstMonths)
 
   const rows = useMemo(() => buildHistoryRows(plan, draws, todayDay), [plan, draws, todayDay])
   const groups = useMemo(() => groupByMonth(rows), [rows])
@@ -120,7 +126,10 @@ export function HistoryCard({ plan, draws, todayDay, planId, user, cta, onAction
                 aria-selected={filter === id}
                 className="min-h-[44px] rounded-xl px-1 text-xs font-semibold transition-colors sm:text-sm"
                 style={{ background: filter === id ? 'var(--accent)' : 'transparent', color: filter === id ? 'var(--on-accent)' : 'var(--ink-2)' }}
-                onClick={() => setFilter(id)}
+                onClick={() => {
+                  setFilter(id)
+                  setMonths(firstMonths)
+                }}
               >
                 {t(label)} <span className="tabular-nums opacity-70">{counts[id]}</span>
               </button>
@@ -133,8 +142,8 @@ export function HistoryCard({ plan, draws, todayDay, planId, user, cta, onAction
               {t('history.filterEmpty')}
             </p>
           ) : (
-            <div className="mt-3 max-h-[36rem] space-y-5 overflow-y-auto pr-1">
-              {visible.map((group) => (
+            <div className="mt-3 space-y-5">
+              {visible.slice(0, months).map((group) => (
                 <div key={group.key}>
                   <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
                     <h3 className="display text-base font-bold capitalize">{monthLabel(group.monthStart)}</h3>
@@ -160,6 +169,11 @@ export function HistoryCard({ plan, draws, todayDay, planId, user, cta, onAction
                   </ul>
                 </div>
               ))}
+              {visible.length > months && (
+                <button type="button" className="btn-ghost w-full" onClick={() => setMonths((m) => nextLimit(m, visible.length, 2))}>
+                  <ChevronDown className="size-4" aria-hidden /> {t('history.earlier', { n: visible.length - months })}
+                </button>
+              )}
             </div>
           )}
         </>

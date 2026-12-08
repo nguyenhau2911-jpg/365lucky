@@ -1,0 +1,476 @@
+[
+  {
+    "size": "1366x768",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "docHeight": 4145,
+    "horizontalOverflow": false,
+    "scrollWidth": 1366,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 736
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1294,
+      "h": 4113
+    },
+    "contentContainer": {
+      "x": 104,
+      "y": 60,
+      "w": 1230,
+      "h": 3957
+    },
+    "drawCard": {
+      "x": 104,
+      "y": 142,
+      "w": 605,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      605,
+      605
+    ],
+    "boardCell": {
+      "x": 129,
+      "y": 1708,
+      "w": 50,
+      "h": 50
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1366x768",
+    "theme": "light",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "docHeight": 4145,
+    "horizontalOverflow": false,
+    "scrollWidth": 1366,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 736
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1294,
+      "h": 4113
+    },
+    "contentContainer": {
+      "x": 104,
+      "y": 60,
+      "w": 1230,
+      "h": 3957
+    },
+    "drawCard": {
+      "x": 104,
+      "y": 142,
+      "w": 605,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      605,
+      605
+    ],
+    "boardCell": {
+      "x": 129,
+      "y": 1708,
+      "w": 50,
+      "h": 50
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1440x900",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "docHeight": 3998,
+    "horizontalOverflow": false,
+    "scrollWidth": 1440,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 868
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1368,
+      "h": 3966
+    },
+    "contentContainer": {
+      "x": 104,
+      "y": 60,
+      "w": 1304,
+      "h": 3810
+    },
+    "drawCard": {
+      "x": 104,
+      "y": 142,
+      "w": 642,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      642,
+      642
+    ],
+    "boardCell": {
+      "x": 129,
+      "y": 1708,
+      "w": 48,
+      "h": 48
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1440x900",
+    "theme": "light",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1440,
+      "h": 900
+    },
+    "docHeight": 3998,
+    "horizontalOverflow": false,
+    "scrollWidth": 1440,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 868
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1368,
+      "h": 3966
+    },
+    "contentContainer": {
+      "x": 104,
+      "y": 60,
+      "w": 1304,
+      "h": 3810
+    },
+    "drawCard": {
+      "x": 104,
+      "y": 142,
+      "w": 642,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      642,
+      642
+    ],
+    "boardCell": {
+      "x": 129,
+      "y": 1708,
+      "w": 48,
+      "h": 48
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1920x1080",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 184,
+      "containerRightGap": 184,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1920,
+      "h": 1080
+    },
+    "docHeight": 3625,
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 1048
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1848,
+      "h": 3593
+    },
+    "contentContainer": {
+      "x": 256,
+      "y": 60,
+      "w": 1480,
+      "h": 3437
+    },
+    "drawCard": {
+      "x": 256,
+      "y": 142,
+      "w": 730,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      730,
+      730
+    ],
+    "boardCell": {
+      "x": 281,
+      "y": 1402,
+      "w": 51,
+      "h": 51
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1920x1080",
+    "theme": "light",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 72,
+      "containerLeftGap": 184,
+      "containerRightGap": 184,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1920,
+      "h": 1080
+    },
+    "docHeight": 3625,
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 72,
+      "h": 1048
+    },
+    "main": {
+      "x": 72,
+      "y": 32,
+      "w": 1848,
+      "h": 3593
+    },
+    "contentContainer": {
+      "x": 256,
+      "y": 60,
+      "w": 1480,
+      "h": 3437
+    },
+    "drawCard": {
+      "x": 256,
+      "y": 142,
+      "w": 730,
+      "h": 541
+    },
+    "primaryButton": null,
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      730,
+      730
+    ],
+    "boardCell": {
+      "x": 281,
+      "y": 1402,
+      "w": 51,
+      "h": 51
+    },
+    "textUnder12px": {
+      "count": 10,
+      "samples": [
+        "11px \"Lượt quay hôm nay\"",
+        "11px \"Đã tiết kiệm\"",
+        "11px \"Ngày đã đi\"",
+        "11px \"Lượt còn lại\"",
+        "11px \"Lượt bỏ lỡ\"",
+        "11px \"Thành tựu\"",
+        "11px \"Tiền đã tiết kiệm theo t\"",
+        "11px \"09-11\"",
+        "11px \"07-12\"",
+        "11px \"Bảng số\""
+      ],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 3,
+      "samples": [
+        "157x40 0xe9Df••••525a",
+        "36x36 Ẩn số dư",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  }
+]

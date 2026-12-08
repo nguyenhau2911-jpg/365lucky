@@ -20,15 +20,29 @@ export async function pool<T>(items: readonly T[], size: number, work: (item: T)
   await Promise.all(runners)
 }
 
-/** Reads one range with `read`, splitting it in half when the node says the range is too wide. */
-export async function readAdaptive<T>(from: number, to: number, read: (from: number, to: number) => Promise<T[]>): Promise<T[]> {
+/** Waits between tries when the node says it is too busy (rate limited). */
+export const RETRY_DELAYS_MS: readonly number[] = [600, 1500, 3500, 7000]
+
+const errorText = (err: unknown): string => String((err as { details?: string; message?: string }).details ?? (err as Error).message ?? '')
+const isBusy = (text: string): boolean => /rate.?limit|too many requests|\b429\b|try again|timed? ?out/i.test(text)
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
+
+/**
+ * Reads one range with `read`. A busy node (rate limit) is waited out and tried again a few times; a range that is too
+ * wide is split in half. Anything else is an error.
+ */
+export async function readAdaptive<T>(from: number, to: number, read: (from: number, to: number) => Promise<T[]>, delays: readonly number[] = RETRY_DELAYS_MS): Promise<T[]> {
   try {
     return await read(from, to)
   } catch (err) {
-    const text = String((err as { details?: string; message?: string }).details ?? (err as Error).message ?? '')
+    const text = errorText(err)
+    if (isBusy(text) && !/range/i.test(text) && delays.length > 0) {
+      await sleep(delays[0])
+      return readAdaptive(from, to, read, delays.slice(1))
+    }
     if (to - from + 1 > MIN_CHUNK && /range|too (large|many|wide)|limit/i.test(text)) {
       const mid = Math.floor((from + to) / 2)
-      return [...(await readAdaptive(from, mid, read)), ...(await readAdaptive(mid + 1, to, read))]
+      return [...(await readAdaptive(from, mid, read, delays)), ...(await readAdaptive(mid + 1, to, read, delays))]
     }
     throw err
   }

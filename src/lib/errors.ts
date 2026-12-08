@@ -94,6 +94,10 @@ export function parseTxError(error: unknown, t: TFunction): ParsedError {
     }
   }
 
+  // The wallet's own RPC endpoint for the network is overloaded or broken (MetaMask: "RPC endpoint returned too many errors"). The app cannot fix it, but it can say so.
+  if (text.includes('too many errors') || text.includes('different rpc endpoint') || text.includes('rpc endpoint returned') || text.includes('-32002') && text.includes('rpc')) {
+    return { cancelled: false, kind: 'network', message: t('err.walletRpc'), hint: t('errhint.walletRpc'), retryable: true }
+  }
   if (text.includes('insufficient funds') || text.includes('exceeds balance') || text.includes('transfer amount exceeds')) {
     return { cancelled: false, kind: 'funds', message: t('err.funds'), hint: t('errhint.funds'), retryable: true }
   }

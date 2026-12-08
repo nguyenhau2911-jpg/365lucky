@@ -1,0 +1,138 @@
+[
+  {
+    "size": "1366x768",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 248,
+      "containerLeftGap": 32,
+      "containerRightGap": 32,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1366,
+      "h": 768
+    },
+    "docHeight": 800,
+    "horizontalOverflow": false,
+    "scrollWidth": 1366,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 248,
+      "h": 736
+    },
+    "main": {
+      "x": 248,
+      "y": 32,
+      "w": 1118,
+      "h": 768
+    },
+    "contentContainer": {
+      "x": 280,
+      "y": 60,
+      "w": 1054,
+      "h": 462
+    },
+    "drawCard": {
+      "x": 280,
+      "y": 136,
+      "w": 607,
+      "h": 386
+    },
+    "primaryButton": {
+      "x": 441,
+      "y": 393,
+      "w": 421,
+      "h": 56,
+      "fullyVisibleAboveFold": true
+    },
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      607,
+      428
+    ],
+    "boardCell": null,
+    "textUnder12px": {
+      "count": 0,
+      "samples": [],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 2,
+      "samples": [
+        "122x40 Connect Wallet",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  },
+  {
+    "size": "1920x1080",
+    "theme": "dark",
+    "problems": [],
+    "shell": {
+      "sidebarWidth": 248,
+      "containerLeftGap": 96,
+      "containerRightGap": 96,
+      "menuButton": false
+    },
+    "viewport": {
+      "w": 1920,
+      "h": 1080
+    },
+    "docHeight": 1112,
+    "horizontalOverflow": false,
+    "scrollWidth": 1920,
+    "sidebar": {
+      "x": 0,
+      "y": 32,
+      "w": 248,
+      "h": 1048
+    },
+    "main": {
+      "x": 248,
+      "y": 32,
+      "w": 1672,
+      "h": 1080
+    },
+    "contentContainer": {
+      "x": 344,
+      "y": 60,
+      "w": 1480,
+      "h": 462
+    },
+    "drawCard": {
+      "x": 344,
+      "y": 136,
+      "w": 855,
+      "h": 386
+    },
+    "primaryButton": {
+      "x": 505,
+      "y": 365,
+      "w": 669,
+      "h": 56,
+      "fullyVisibleAboveFold": true
+    },
+    "cardsInFirstRow": 2,
+    "firstRowWidths": [
+      855,
+      605
+    ],
+    "boardCell": null,
+    "textUnder12px": {
+      "count": 0,
+      "samples": [],
+      "decorativeDollarSigns": 4
+    },
+    "targetsUnder44px": {
+      "count": 2,
+      "samples": [
+        "122x40 Connect Wallet",
+        "191x36 Built with Arc Studio"
+      ]
+    },
+    "overflowingElements": []
+  }
+]

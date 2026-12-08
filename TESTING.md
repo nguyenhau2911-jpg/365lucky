@@ -104,3 +104,42 @@ Use three or more test wallets A (admin), B, C with test USDC (sidebar "Get test
 4. Start without a profile: the default picture is the basic pink piggy. A profile saved before this update that used an old picture (for example "Heo đất đội vương miện" or a "Hồ sơ" colour like Bạc hà) still shows exactly the same picture and colour, and the old picture's tab opens first when you edit.
 5. The new pictures also show in the top corner, under the greeting, in the history card and in the group member lists and use the same colours there.
 
+
+## Home page redesign (phase 1: Savings page only)
+
+Check on a phone (about 390px wide), a tablet (about 900px) and a desktop (1280px or wider), in dark and light mode, in Vietnamese and English:
+
+- The first card holds the greeting, your picture and name, a chip with today's state, one headline line, three quick numbers (streak, goal, draws left) and the main action. It is the first thing you see.
+- Phone and tablet: Achievements, the chart and the number board are folded; the history comes before the board. Desktop 1280px and up: Achievements and the chart are open side by side.
+- Number board: numbers are grouped 1-100, 101-200, 201-300, 301-365 with "x of y used". Type a number (1 to 365) in "Go to a number": the cell is selected and scrolled into view. 0, 366 or letters show an error. Each cell shows one small mark only.
+- History: one month on a phone (two on a larger screen); "Show earlier months" adds two more; changing the filter starts again.
+- The main action still works in every state: start a plan, draw, stop and lock, pay, done for today, recover the secret, completed. Nothing about the transactions changed.
+- Dark and light: text is readable on every card, badges have their own colours and still show an icon and words.
+
+## D1: khung trang và thanh bên (Desktop First)
+
+- 1024px trở lên: thanh bên 248px luôn cố định bên trái; nút "Thu gọn thanh bên" ở dưới cùng đổi thành cột 72px chỉ có biểu tượng (di chuột hoặc dùng đọc màn hình sẽ thấy tên từng mục); tải lại trang vẫn giữ lựa chọn.
+- Dưới 1024px (ví dụ 768px): không có thanh bên; nút menu ở góc trên trái mở ngăn kéo, chọn trang thì ngăn kéo đóng, Escape hoặc bấm nền cũng đóng.
+- Nội dung rộng tối đa 1480px, căn giữa ở màn hình lớn. Không có cuộn ngang ở 390, 768, 1366, 1440 và 1920px.
+- Đầu trang không còn chip hồ sơ ở trang chủ Savings (hồ sơ nằm trong thẻ đầu trang); các trang khác vẫn có chip và bấm vào mở Cài đặt.
+- Chạy lại bằng `docs/baseline/layout-audit.mjs` (đặt `CHECK=1`) và `docs/baseline/shell-smoke.mjs`; cách chạy ở `docs/baseline/README.md`.
+
+## D2: thẻ quay số và thẻ tiến độ
+
+- Từ 1280px hai thẻ nằm cạnh nhau 7:5 và cao bằng nhau; dưới 1280px một cột. Không cuộn ngang ở 390, 768, 1366, 1440, 1920px.
+- Ở 1366×768 nút chính của thẻ quay số (ví chưa có kế hoạch, ví sẵn sàng quay, cần nạp) nằm hẳn trong màn hình mà không phải cuộn.
+- Thẻ quay số: kiểm từng trạng thái (chưa kết nối, sai mạng, đang tải, chưa có kế hoạch, sẵn sàng quay, đang quay, chờ khối, mất bí mật, cần nạp chưa cho phép USDC có hai bước 1/2 và 2/2, cần nạp đã cho phép, thiếu số dư, đã xong hôm nay có đồng hồ đếm ngược, hoàn thành kế hoạch). Mỗi trạng thái có một nút chính cao 56px, và nút chạy đúng như trước.
+- Thẻ tiến độ: số tiền lớn, vòng tiến độ, ba chỉ số, "Còn phải gửi tối đa", "Xem thêm"; dòng "Có thể rút X" khi đủ điều kiện, lời nhắc khi đang chặn rút (có số đang chờ gửi), "Chưa có khoản nào để rút" khi chưa có tiền. Rút tiền vẫn hỏi xác nhận trước khi gửi.
+- Sáng và tối, tiếng Việt và tiếng Anh: chữ đọc rõ, mỗi trạng thái có biểu tượng đi kèm màu.
+- Phòng thử để xem mọi trạng thái mà không ký gì: chạy `bun run dev` rồi mở `/docs/d2/lab/index.html?state=ready&theme=dark&width=607` (xem `docs/d2/lab-shots.mjs` để chụp hàng loạt). Phòng thử không nằm trong bản dựng production.
+
+## Layout refinement (D1/D2): window sizes and the sidebar
+
+Run in a window you can resize. Check dark and light.
+
+- Two columns: at 1366px, 1440px and 1920px the two top cards sit side by side (left wider, about 7 to 5) and have the same height.
+- Narrow window: drag the window from 1500px down to 1000px. The sidebar folds to icons by itself just under 1280px and opens again from about 1296px (it does not flip back and forth while you sit on the edge). The two cards stack into one column when the content area gets narrower than about 944px (with the sidebar folded that is a window of about 1080px).
+- Your choice wins: fold or open the sidebar with the round button on its edge (level with the logo). After a reload it stays as you left it. Pressing the button again to go back to what the window size would do clears your choice (automatic again).
+- Short window: at 650px tall every page, "Nhận USDC thử" and Cài đặt are visible, the list shows no scrollbar, and the fold button is reachable. On very short windows only the page list scrolls; Cài đặt stays at the bottom.
+- Nothing scrolls sideways at 390, 768, 1093, 1229, 1280, 1366, 1920px.
+- Automatic check: `CHECK=1 bun docs/d2/refine-check.mjs` (needs the stand-in browser setup described in `docs/baseline/README.md`) runs all of the above for six sizes, both themes and three sidebar modes, plus a drag test.

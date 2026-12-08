@@ -41,6 +41,17 @@
   --overlay: rgba(5, 8, 18, 0.7);
   --cell-empty: rgba(100, 116, 139, 0.14);
   --on-status: #0b1020;
+  /* Premium accents: mint for success, and a small set of lively hues for badges and other game-like parts. */
+  --mint: #3ddbb4;
+  --mint-bg: rgba(61, 219, 180, 0.14);
+  --mint-gradient: linear-gradient(135deg, #5eead4 0%, #2dd4a8 100%);
+  --violet: #a78bfa;
+  --rose: #fb7185;
+  --sky: #38bdf8;
+  --flame: #fb923c;
+  --hero-bg: radial-gradient(120% 90% at 100% 0%, rgba(247, 198, 90, 0.16) 0%, rgba(247, 198, 90, 0) 55%), linear-gradient(160deg, #1d2750 0%, #141b34 70%);
+  --hero-border: rgba(247, 198, 90, 0.38);
+  --hero-shadow: 0 12px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(247, 198, 90, 0.08) inset;
 }
 
 [data-theme='light'] {
@@ -82,6 +93,16 @@
   --card-radius: 18px;
   --orange: var(--pending);
   --on-status: #ffffff;
+  --mint: #0c8f6f;
+  --mint-bg: rgba(12, 143, 111, 0.12);
+  --mint-gradient: linear-gradient(135deg, #34d3a6 0%, #0c8f6f 100%);
+  --violet: #6d4fd6;
+  --rose: #c42f4f;
+  --sky: #0a6fb8;
+  --flame: #c2570c;
+  --hero-bg: radial-gradient(120% 90% at 100% 0%, rgba(232, 169, 29, 0.22) 0%, rgba(232, 169, 29, 0) 55%), linear-gradient(160deg, #ffffff 0%, #e4f8ee 80%);
+  --hero-border: rgba(180, 120, 0, 0.35);
+  --hero-shadow: 0 12px 36px rgba(11, 37, 69, 0.12), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
 }
 
 * {
@@ -174,6 +195,205 @@ body {
     cursor: not-allowed;
     opacity: 0.45;
   }
+  /*
+   * The page grid: one column below 1280px, twelve columns from there. Children say how many columns they take
+   * (span-6 is half; span-7 and span-5 give the 7:5 split; span-12 is a full row). Cards in one row start at the top.
+   */
+  .page-grid {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 1280px) {
+    .page-grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .page-grid-stretch {
+      align-items: stretch;
+    }
+    .span-12 {
+      grid-column: span 12 / span 12;
+    }
+    .span-7 {
+      grid-column: span 7 / span 7;
+    }
+    .span-6 {
+      grid-column: span 6 / span 6;
+    }
+    .span-5 {
+      grid-column: span 5 / span 5;
+    }
+  }
+  /* The first thing on the page: greeting, today's state and the main action in one card. */
+  .card-hero {
+    background: var(--hero-bg);
+    border: 1px solid var(--hero-border);
+    border-radius: 22px;
+    box-shadow: var(--hero-shadow);
+  }
+  /* A small rounded label with an icon: status, streak, percent. Always paired with an icon or text, never colour alone. */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    background: var(--surface-muted);
+    color: var(--ink-2);
+    border: 1px solid var(--border);
+  }
+  .chip-mint {
+    background: var(--mint-bg);
+    color: var(--mint);
+    border-color: transparent;
+  }
+  .chip-gold {
+    background: rgba(247, 198, 90, 0.16);
+    color: var(--accent);
+    border-color: transparent;
+  }
+  [data-theme='light'] .chip-gold {
+    background: rgba(232, 169, 29, 0.18);
+    color: var(--warn);
+  }
+  /* A number with a small caption, used for the quick stats. */
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface-strong);
+    padding: 10px 12px;
+    min-width: 0;
+  }
+  /*
+   * The first card measures its own width, so it lays out by the room it really has (a 7-column card on a laptop, a
+   * narrower one on a phone), not by the size of the window.
+   */
+  /*
+   * The sidebar's spacing. These are plain classes so they can change with the window HEIGHT: on a short window
+   * (under 700px) the gaps tighten so every page, the settings button and the fold button stay in view without a scrollbar.
+   */
+  .side-nav {
+    padding-top: 20px;
+    padding-bottom: 12px;
+  }
+  .side-nav .side-head {
+    padding-bottom: 20px;
+  }
+  .side-nav .side-handle {
+    top: 18px;
+  }
+  .side-nav .side-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    scrollbar-width: thin;
+  }
+  .side-nav .side-foot {
+    padding-top: 8px;
+    margin-top: 8px;
+  }
+  @media (max-height: 699px) {
+    .side-nav {
+      padding-top: 12px;
+      padding-bottom: 8px;
+    }
+    .side-nav .side-head {
+      padding-bottom: 10px;
+    }
+    .side-nav .side-handle {
+      top: 10px;
+    }
+    .side-nav .side-groups {
+      gap: 10px;
+    }
+    .side-nav .side-foot {
+      padding-top: 6px;
+      margin-top: 6px;
+    }
+  }
+  /* The two cards at the top of the home page. They sit side by side (7 and 5 of 12 columns) once the CONTENT AREA is wide enough, whatever the window or the sidebar looks like. */
+  .page-container {
+    container-type: inline-size;
+    container-name: page;
+  }
+  .page-grid-fit {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @container page (min-width: 944px) {
+    .page-grid-fit {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      align-items: stretch;
+    }
+    .page-grid-fit > .fit-7 {
+      grid-column: span 7 / span 7;
+    }
+    .page-grid-fit > .fit-5 {
+      grid-column: span 5 / span 5;
+    }
+  }
+  .draw-shell {
+    display: flex;
+    flex-direction: column;
+    container-type: inline-size;
+    container-name: draw;
+  }
+  .draw-split {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  /* When the card is taller than its content (it shares a row with the progress card), the content sits in the middle and the action at the bottom. */
+  .draw-shell > .draw-split {
+    margin-block: auto;
+  }
+  @container draw (min-width: 520px) {
+    .draw-split {
+      flex-direction: row;
+      align-items: center;
+      gap: 24px;
+    }
+    .draw-split > :last-child {
+      min-width: 0;
+      flex: 1 1 0%;
+    }
+  }
+  /* The main action: the biggest, brightest button on the page. */
+  .card-hero .btn-primary {
+    min-height: 56px;
+    font-size: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 28px -10px rgba(247, 198, 90, 0.55);
+  }
+  [data-theme='light'] .card-hero .btn-primary {
+    box-shadow: 0 10px 24px -12px rgba(160, 100, 0, 0.55);
+  }
+  .card-hero .btn-primary:focus-visible {
+    outline-offset: 3px;
+  }
+  .progress-track {
+    position: relative;
+    height: 12px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--surface-muted);
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent-gradient);
+    transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
   :focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 2px;
@@ -260,5 +480,42 @@ body {
     25% { transform: rotate(-8deg); }
     55% { transform: rotate(7deg); }
     80% { transform: rotate(-3deg); }
+  }
+}
+
+/* Entrance for the top of the page. Reduced-motion people get the final state at once (see the rule above). */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  70% {
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.pop-in {
+  animation: pop-in 0.4s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .pop-in {
+    animation: none !important;
   }
 }
