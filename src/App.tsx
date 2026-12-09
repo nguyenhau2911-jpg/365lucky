@@ -25,7 +25,7 @@ import { ToastRegion } from '@/components/ToastRegion'
 import { useAchievements } from '@/hooks/useAchievements'
 import { useDrawReminder } from '@/hooks/useDrawReminder'
 import { useIsDesktop } from '@/hooks/useIsDesktop'
-import { SIDEBAR_QUERY, useMediaQuery, WIDE_QUERY } from '@/hooks/useMediaQuery'
+import { SIDEBAR_QUERY, useMediaQuery } from '@/hooks/useMediaQuery'
 import { useNetworkToast } from '@/hooks/useNetworkToast'
 import { useResumeSync } from '@/hooks/useResumeSync'
 import { useSavings } from '@/hooks/useSavings'
@@ -48,7 +48,6 @@ function AppContent() {
   const { plan, drawState, address } = view
   const achievements = useAchievements({ plan, draws: view.draws, planId: view.planId, user: address })
   const wide = useIsDesktop()
-  const xl = useMediaQuery(WIDE_QUERY)
   // From 1024px the navigation is a fixed column on the left; below that it is a drawer behind the menu button.
   const sidebarFits = useMediaQuery(SIDEBAR_QUERY)
   // An invite link (?quy=...) opens the group fund page straight away.
@@ -100,7 +99,7 @@ function AppContent() {
     />
   )
   const boardCard = (
-    <Accordion title={t('progress.board')} summary={t('progress.left', { n: view.remainingSet.size })} defaultOpen={wide}>
+    <Accordion title={t('progress.board')} summary={t('progress.left', { n: view.remainingSet.size })} defaultOpen={wide} titleClassName="!text-xs">
       <NumberBoard plan={plan} draws={view.draws} remainingSet={view.remainingSet} todayIndex={todayIndex} planId={view.planId} user={address} />
     </Accordion>
   )
@@ -128,31 +127,33 @@ function AppContent() {
           <div className="fit-5 [&>section]:h-full">{loadingCards ? <CardSkeleton rows={4} tall /> : progressCard}</div>
         </div>
         {showProgress && (
-          <div className="page-grid mx-auto w-full lg:max-w-3xl xl:max-w-none">
-            {/* Folded on a phone and a tablet; open by default when there is room for two columns. */}
-            <div className="span-6">
-            <Accordion
-              key={`ach-${xl}`}
-              title={t('ach.title')}
-              summary={t('ach.summary', { n: achievements.list.filter((a) => a.unlocked).length, total: achievements.list.length })}
-              defaultOpen={xl}
-            >
-              <Achievements list={achievements.list} onShare={(id) => void achievements.share(id)} />
-            </Accordion>
+          // The chart (7 columns) and the badges (5) sit side by side like the rows above and below, and share one height.
+          // Folded on a phone and a tablet; open by default when there is room.
+          <div className="page-grid-fit">
+            <div className="fit-7 [&>section]:h-full">
+              <Accordion title={t('chart.title')} defaultOpen={wide} titleClassName="!text-xs" fill>
+                <ProgressChart plan={plan} draws={view.draws} todayDay={todayIndex} />
+              </Accordion>
             </div>
-            <div className="span-6">
-            <Accordion key={`chart-${xl}`} title={t('chart.title')} defaultOpen={xl}>
-              <ProgressChart plan={plan} draws={view.draws} todayDay={todayIndex} />
-            </Accordion>
+            <div className="fit-5 [&>section]:h-full">
+              <Accordion
+                title={t('ach.title')}
+                summary={t('ach.summary', { n: achievements.list.filter((a) => a.unlocked).length, total: achievements.list.length })}
+                defaultOpen={wide}
+                titleClassName="!text-xs"
+              >
+                <Achievements list={achievements.list} onShare={(id) => void achievements.share(id)} />
+              </Accordion>
             </div>
           </div>
         )}
         {showProgress && (
-          <div className="page-grid mx-auto w-full lg:max-w-3xl xl:max-w-none">
+          // The number board (7 columns) and the history (5) sit side by side once the content area is wide enough, and share one height.
+          <div className="page-grid-fit">
             {/* On a phone the history comes first and the big number board folds away below it. */}
-            {wide ? <div className="span-6">{boardCard}</div> : null}
-            <div className="span-6">{loadingCards ? <CardSkeleton rows={5} /> : historyCard}</div>
-            {wide ? null : <div className="span-6">{boardCard}</div>}
+            {wide ? <div className="fit-7 [&>section]:h-full">{boardCard}</div> : null}
+            <div className="fit-5 history-fill">{loadingCards ? <CardSkeleton rows={5} /> : historyCard}</div>
+            {wide ? null : <div className="fit-7 [&>section]:h-full">{boardCard}</div>}
           </div>
         )}
       </div>

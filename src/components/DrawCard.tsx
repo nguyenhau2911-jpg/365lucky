@@ -60,7 +60,7 @@ function Countdown({ nextDayStart }: { nextDayStart: number }) {
 
 /** A round badge with an icon: the same shape for every state, so the eye finds the state first. */
 function Badge({ tone, children }: { tone: 'warn' | 'mint' | 'gold' | 'danger'; children: ReactNode }) {
-  const color = tone === 'warn' ? 'var(--warn)' : tone === 'mint' ? 'var(--mint)' : tone === 'danger' ? 'var(--danger)' : 'var(--accent)'
+  const color = tone === 'warn' ? 'var(--warn)' : tone === 'mint' ? 'var(--mint-ink)' : tone === 'danger' ? 'var(--danger)' : 'var(--accent)'
   const bg = tone === 'warn' ? 'var(--warn-bg)' : tone === 'mint' ? 'var(--mint-bg)' : tone === 'danger' ? 'var(--danger-bg)' : 'rgba(247, 198, 90, 0.16)'
   return (
     <span className="flex size-14 shrink-0 items-center justify-center rounded-full" style={{ background: bg, color }} aria-hidden>

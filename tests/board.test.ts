@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test'
-import { BOARD_MAX, groupByHundreds, parseJump } from '@/lib/board'
+import { BOARD_MAX, groupByHundreds, parseJump, zoneOf } from '@/lib/board'
 
 const cells = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => ({ n: from + i }))
 
@@ -40,5 +40,24 @@ describe('number board helpers', () => {
     expect(parseJump('')).toBeNull()
     expect(parseJump('10000')).toBeNull()
     expect(BOARD_MAX).toBe(365)
+  })
+})
+
+describe('zones', () => {
+  test('numbers fall into the four blocks', () => {
+    expect(zoneOf(1)).toBe(0)
+    expect(zoneOf(100)).toBe(0)
+    expect(zoneOf(101)).toBe(1)
+    expect(zoneOf(300)).toBe(2)
+    expect(zoneOf(301)).toBe(3)
+    expect(zoneOf(365)).toBe(3)
+    expect(zoneOf(0)).toBe(0)
+  })
+
+  test('the last block holds exactly 65 numbers', () => {
+    const cells = Array.from({ length: 365 }, (_, i) => ({ n: i + 1 }))
+    const groups = groupByHundreds(cells)
+    expect(groups.map((g) => g.cells.length)).toEqual([100, 100, 100, 65])
+    expect(groups.map((g) => [g.from, g.to])).toEqual([[1, 100], [101, 200], [201, 300], [301, 365]])
   })
 })

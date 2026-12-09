@@ -44,10 +44,10 @@ export function ProgressCard({ plan, draws, remainingSet, todayDay, targetRaw, v
   return (
     <section className="card progress-shell flex h-full flex-col p-5 sm:p-6">
       <div className="flex items-center justify-between gap-3">
-        <div className="label flex items-center gap-1 !text-xs">
+        <h2 className="label m-0 flex items-center gap-1 !text-xs">
           {t('progress.saved')}
           <BalanceToggle className="-my-2 sm:!size-11" />
-        </div>
+        </h2>
         <span className={`chip ${plan?.status === PlanStatus.Completed ? 'chip-mint' : plan?.status === PlanStatus.Active ? 'chip-gold' : ''}`}>{statusLabel(plan?.status, t)}</span>
       </div>
 
@@ -121,7 +121,7 @@ export function ProgressCard({ plan, draws, remainingSet, todayDay, targetRaw, v
       {/* Withdrawing: what you can take out, and the button. The rule did not change. */}
       <div className="mt-auto pt-4">
         <div className="flex items-center justify-between gap-3">
-          <p className="min-w-0 text-pretty text-xs" style={{ color: blocked ? 'var(--warn)' : canWithdraw ? 'var(--mint)' : 'var(--subtle)' }}>
+          <p className="min-w-0 text-pretty text-xs" style={{ color: blocked ? 'var(--warn)' : canWithdraw ? 'var(--mint-ink)' : 'var(--subtle)' }}>
             {blocked ? (
               t('settings.cancelBlocked')
             ) : live && plan !== undefined && plan.totalDeposited > 0n ? (

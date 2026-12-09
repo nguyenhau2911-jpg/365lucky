@@ -47,9 +47,9 @@ export function Greeting({ view, todayDay }: { view: SavingsView; todayDay: numb
     <div className="fade-up">
       <div className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-2.5">
-          <h2 className="display shrink-0 text-base font-semibold" style={{ color: 'var(--muted)' }}>
+          <p className="display shrink-0 text-base font-semibold" style={{ color: 'var(--muted)' }}>
             {t(greetingKey(new Date(now).getHours()))}
-          </h2>
+          </p>
           {view.address && <ProfileChip address={view.address} size={32} className="min-w-0" />}
         </div>
         <span className={`chip shrink-0 ${tone === 'mint' ? 'chip-mint' : tone === 'gold' ? 'chip-gold' : ''}`}>

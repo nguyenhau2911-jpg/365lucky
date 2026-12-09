@@ -78,3 +78,47 @@ export function filterGroups(groups: readonly MonthGroup[], filter: HistoryFilte
     .map((g) => ({ ...g, rows: g.rows.filter((r) => r.kind === filter) }))
     .filter((g) => g.rows.length > 0)
 }
+
+/** One line of the list: a normal day, or several missed days in a row folded into one summary. */
+export type HistoryEntry =
+  | { type: 'row'; row: HistoryRow }
+  | {
+      type: 'missed-run'
+      key: string
+      /** Oldest and newest day of the run (UTC day indexes). */
+      fromDay: number
+      toDay: number
+      /** Every missed day in the run, newest first, so nothing is lost when the run is folded. */
+      rows: HistoryRow[]
+    }
+
+/** From this many missed days in a row they are folded into one summary line. */
+export const MISSED_RUN_MIN = 2
+
+/**
+ * Folds runs of missed days that follow each other (one day apart) into a single entry. Rows are expected newest first,
+ * as buildHistoryRows returns them. Nothing is dropped: every row is either an entry on its own or inside a run.
+ */
+export function collapseMissed(rows: readonly HistoryRow[], min: number = MISSED_RUN_MIN): HistoryEntry[] {
+  const out: HistoryEntry[] = []
+  let run: HistoryRow[] = []
+  const flush = () => {
+    if (run.length >= min) {
+      out.push({ type: 'missed-run', key: `run-${run[run.length - 1].day}-${run[0].day}`, fromDay: run[run.length - 1].day, toDay: run[0].day, rows: run })
+    } else {
+      for (const row of run) out.push({ type: 'row', row })
+    }
+    run = []
+  }
+  for (const row of rows) {
+    if (row.kind === 'missed' && (run.length === 0 || run[run.length - 1].day - row.day === 1)) {
+      run.push(row)
+      continue
+    }
+    flush()
+    if (row.kind === 'missed') run.push(row)
+    else out.push({ type: 'row', row })
+  }
+  flush()
+  return out
+}

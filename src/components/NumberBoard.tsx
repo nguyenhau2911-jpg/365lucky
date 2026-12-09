@@ -1,12 +1,12 @@
-import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
-import { Check, Circle, Clock, Search, Sparkles, Sun, X } from 'lucide-react'
+import { useMemo, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
+import { Check, Circle, Clock, Search, X } from 'lucide-react'
 import type { Address } from 'viem'
 import { FriendlyTime } from '@/components/FriendlyTime'
 import { ShortHex } from '@/components/ShortHex'
 import { useMoney } from '@/hooks/useMoney'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
-import { groupByHundreds, parseJump } from '@/lib/board'
+import { groupByHundreds, parseJump, zoneOf } from '@/lib/board'
 import { CHAIN_ID, PLAN_LENGTH, PlanStatus, requiredDepositRaw, type DrawRecord, type PlanData } from '@/lib/savings'
 import { depositTxFor, loadDepositTxs } from '@/lib/txlog'
 import { buildAddressExplorerUrl } from '@/onchain-facts'
@@ -78,9 +78,15 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
 
   const usedCount = cells.filter((c) => c.state !== 'free').length
   const freeCount = PLAN_LENGTH - usedCount
-  const visible = cells.filter((c) => (filter === 'all' ? true : filter === 'used' ? c.state !== 'free' : c.state === 'free'))
+  const matches = (c: (typeof cells)[number]) => (filter === 'all' ? true : filter === 'used' ? c.state !== 'free' : c.state === 'free')
+  const matchCount = filter === 'all' ? PLAN_LENGTH : filter === 'used' ? usedCount : freeCount
   const chosen = selected !== null ? cells[selected - 1] : undefined
-  const groups = useMemo(() => groupByHundreds(visible), [visible])
+  // Four blocks of one hundred (the last has 65). All of them are always there; the filter only dims the numbers that do not match.
+  const groups = useMemo(() => groupByHundreds(cells), [cells])
+  // The block shown is the one you picked, otherwise the one holding the latest draw.
+  const [zoneChoice, setZoneChoice] = useState<number | null>(null)
+  const zone = Math.min(groups.length - 1, zoneChoice ?? zoneOf(latestNumber ?? 1))
+  const group = groups[zone]
 
   const jump = (e: FormEvent) => {
     e.preventDefault()
@@ -92,8 +98,22 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
     setJumpBad(false)
     setFilter('all')
     setSelected(n)
-    // The cell may not be on screen yet (a filter was on), so wait one frame for the grid to draw.
-    requestAnimationFrame(() => document.getElementById(`board-cell-${n}`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }))
+    setZoneChoice(zoneOf(n))
+    // The cell may be in another block, so wait one frame for it to be drawn, then bring it into view and focus it.
+    requestAnimationFrame(() => {
+      const el = document.getElementById(`board-cell-${n}`)
+      el?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+      el?.focus({ preventScroll: true })
+    })
+  }
+
+  const onTabKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    const last = groups.length - 1
+    const next = e.key === 'ArrowRight' ? Math.min(last, zone + 1) : e.key === 'ArrowLeft' ? Math.max(0, zone - 1) : e.key === 'Home' ? 0 : e.key === 'End' ? last : null
+    if (next === null) return
+    e.preventDefault()
+    setZoneChoice(next)
+    document.getElementById(`board-zone-tab-${next}`)?.focus()
   }
 
   // Rough total still to deposit: every number not yet drawn plus any drawn-but-unpaid amount.
@@ -107,8 +127,10 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
   const dayText = (day: number) => new Date(day * 86_400_000).toLocaleDateString(locale, { dateStyle: 'full', timeZone: 'UTC' })
   const savedTxs = user ? loadDepositTxs(user) : {}
 
+  const zoneUsed = (g: (typeof groups)[number]) => g.cells.filter((c) => c.state !== 'free').length
+
   return (
-    <div>
+    <div className="board-shell">
       <p className="text-pretty text-sm tabular-nums" style={{ color: 'var(--ink-2)' }}>
         {t('board.summary', {
           n: active ? plan.remaining : PLAN_LENGTH,
@@ -116,114 +138,124 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
         })}
       </p>
 
-      <div role="tablist" aria-label={t('board.filterLabel')} className="inner mt-3 grid grid-cols-3 gap-1 p-1">
-        {FILTERS.map(({ id, label }) => (
-          <button
-            key={id}
-            role="tab"
-            aria-selected={filter === id}
-            className="min-h-[44px] rounded-xl px-1 text-xs font-semibold transition-colors sm:text-sm"
-            style={{ background: filter === id ? 'var(--accent)' : 'transparent', color: filter === id ? 'var(--on-accent)' : 'var(--ink-2)' }}
-            onClick={() => setFilter(id)}
-          >
-            {t(label)} <span className="tabular-nums opacity-70">{id === 'all' ? PLAN_LENGTH : id === 'used' ? usedCount : freeCount}</span>
+      {/* Which numbers to show, and a way to go straight to one. */}
+      <div className="mt-3 flex flex-wrap items-start gap-x-3 gap-y-2">
+        <div role="tablist" aria-label={t('board.filterLabel')} className="inner grid min-w-[290px] flex-1 grid-cols-3 gap-1 p-1">
+          {FILTERS.map(({ id, label }) => (
+            <button
+              key={id}
+              role="tab"
+              aria-selected={filter === id}
+              className="min-h-[44px] whitespace-nowrap rounded-xl px-1 text-xs font-semibold transition-colors sm:text-sm"
+              style={{ background: filter === id ? 'var(--accent)' : 'transparent', color: filter === id ? 'var(--on-accent)' : 'var(--ink-2)' }}
+              onClick={() => setFilter(id)}
+            >
+              {t(label)} <span className="tabular-nums opacity-70">{id === 'all' ? PLAN_LENGTH : id === 'used' ? usedCount : freeCount}</span>
+            </button>
+          ))}
+        </div>
+        <form className="flex min-w-[230px] flex-1 items-start gap-2" onSubmit={jump} noValidate>
+          <label className="min-w-0 flex-1">
+            <span className="sr-only">{t('board.jump')}</span>
+            <input
+              value={jumpText}
+              onChange={(e) => {
+                setJumpText(e.target.value)
+                setJumpBad(false)
+              }}
+              inputMode="numeric"
+              autoComplete="off"
+              placeholder={t('board.jumpPhShort')}
+              aria-invalid={jumpBad}
+              aria-describedby={jumpBad ? 'board-jump-error' : undefined}
+              className="min-h-[44px] w-full rounded-xl px-3 text-sm tabular-nums"
+              style={{ background: 'var(--surface-strong)', border: `1px solid ${jumpBad ? 'var(--danger)' : 'var(--border)'}`, color: 'var(--ink)' }}
+            />
+          </label>
+          <button type="submit" className="btn-ghost shrink-0">
+            <Search className="size-4" aria-hidden /> {t('board.jumpGo')}
           </button>
-        ))}
+        </form>
       </div>
-
-      {/* Go straight to a number: opens its details and scrolls to it. */}
-      <form className="mt-3 flex items-start gap-2" onSubmit={jump} noValidate>
-        <label className="min-w-0 flex-1">
-          <span className="sr-only">{t('board.jump')}</span>
-          <input
-            value={jumpText}
-            onChange={(e) => {
-              setJumpText(e.target.value)
-              setJumpBad(false)
-            }}
-            inputMode="numeric"
-            autoComplete="off"
-            placeholder={t('board.jumpPh')}
-            aria-invalid={jumpBad}
-            aria-describedby={jumpBad ? 'board-jump-error' : undefined}
-            className="min-h-[44px] w-full rounded-xl px-3 text-sm tabular-nums"
-            style={{ background: 'var(--surface-strong)', border: `1px solid ${jumpBad ? 'var(--danger)' : 'var(--border)'}`, color: 'var(--ink)' }}
-          />
-        </label>
-        <button type="submit" className="btn-ghost shrink-0">
-          <Search className="size-4" aria-hidden /> {t('board.jumpGo')}
-        </button>
-      </form>
       {jumpBad && (
         <p id="board-jump-error" role="alert" className="mt-1 text-xs" style={{ color: 'var(--danger)' }}>
           {t('board.jumpBad', { max: PLAN_LENGTH })}
         </p>
       )}
 
-      {visible.length === 0 ? (
-        <p className="mt-4 text-center text-sm" style={{ color: 'var(--muted)' }}>
+      {/* The four blocks of one hundred as tabs: each shows how many of its numbers are used. */}
+      <div role="tablist" aria-label={t('progress.boardAria')} className="mt-4 grid grid-cols-4 gap-2" onKeyDown={onTabKey}>
+        {groups.map((g, i) => {
+          const used = zoneUsed(g)
+          const pct = Math.round((used / g.cells.length) * 100)
+          return (
+            <button
+              key={g.from}
+              id={`board-zone-tab-${i}`}
+              role="tab"
+              aria-selected={zone === i}
+              aria-controls="board-zone-panel"
+              tabIndex={zone === i ? 0 : -1}
+              onClick={() => setZoneChoice(i)}
+              className="min-h-[56px] rounded-xl border px-2 py-2 text-left transition-colors"
+              style={{ background: zone === i ? 'var(--surface-strong)' : 'transparent', borderColor: zone === i ? 'var(--accent)' : 'var(--border)', boxShadow: zone === i ? '0 0 0 1px var(--accent)' : undefined }}
+            >
+              <span className="display block text-sm font-bold tabular-nums">
+                {g.from}–{g.to}
+              </span>
+              <span className="mt-0.5 block text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
+                {used}/{g.cells.length}
+              </span>
+              <span className="progress-track mt-1.5 !h-1" aria-hidden>
+                <span className="progress-fill" style={{ width: `${pct}%`, background: 'var(--paid)' }} />
+              </span>
+            </button>
+          )
+        })}
+      </div>
+
+      {matchCount === 0 && (
+        <p className="mt-3 text-center text-sm" style={{ color: 'var(--muted)' }}>
           {t('board.noMatch')}
         </p>
-      ) : (
-        <div className="mt-4 space-y-5" role="group" aria-label={t('progress.boardAria')}>
-          {groups.map((group) => {
-            const used = group.cells.filter((c) => c.state !== 'free').length
+      )}
+
+      <div id="board-zone-panel" role="tabpanel" aria-labelledby={`board-zone-tab-${zone}`} className="mt-4">
+        <div className="board-zone">
+          {group.cells.map((c) => {
+            const paid = c.state === 'paid'
+            const pending = c.state === 'pending'
             return (
-              <div key={group.from}>
-                <div className="mb-2 flex items-center justify-between gap-3">
-                  <h3 className="display text-sm font-bold tabular-nums">
-                    {group.from}–{group.to}
-                  </h3>
-                  <span className="text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
-                    {t('board.groupUsed', { n: used, total: group.cells.length })}
+              <button
+                key={c.n}
+                id={`board-cell-${c.n}`}
+                type="button"
+                aria-pressed={selected === c.n}
+                aria-label={`${c.n}: ${t(STATE_LABEL[c.state])}${c.today ? `, ${t('board.legendToday')}` : ''}${c.latest ? `, ${t('board.legendLatest')}` : ''}${c.large ? `, ${t('board.legendLarge')}` : ''}`}
+                title={c.draw ? t('progress.cellDrawn', { n: c.n, d: c.order ?? 0 }) + (pending ? t('progress.cellDue') : '') : t('progress.cellPool', { n: c.n })}
+                onClick={() => setSelected(selected === c.n ? null : c.n)}
+                className={`board-cell ${c.today ? 'cell-today' : ''}`}
+                data-state={c.state}
+                data-today={c.today ? '1' : undefined}
+                data-latest={c.latest && !c.today ? '1' : undefined}
+                data-large={c.large ? '1' : undefined}
+                data-dim={matches(c) ? undefined : '1'}
+              >
+                <span>{c.n}</span>
+                {/* At most one small mark per cell, and only for the two states that are not told apart by the number alone. */}
+                {(paid || pending) && (
+                  <span className="absolute right-1 top-1 opacity-80" aria-hidden>
+                    {paid ? <Check className="size-3" strokeWidth={3.5} /> : <Clock className="size-3" strokeWidth={3} />}
                   </span>
-                </div>
-                <div className="grid gap-1.5" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(48px, 1fr))' }}>
-                  {group.cells.map((c) => {
-                    const paid = c.state === 'paid'
-                    const pending = c.state === 'pending'
-                    return (
-                      <button
-                        key={c.n}
-                        id={`board-cell-${c.n}`}
-                        type="button"
-                        aria-pressed={selected === c.n}
-                        aria-label={`${c.n}: ${t(STATE_LABEL[c.state])}${c.today ? `, ${t('board.legendToday')}` : ''}${c.latest ? `, ${t('board.legendLatest')}` : ''}${c.large ? `, ${t('board.legendLarge')}` : ''}`}
-                        title={c.draw ? t('progress.cellDrawn', { n: c.n, d: c.order ?? 0 }) + (pending ? t('progress.cellDue') : '') : t('progress.cellPool', { n: c.n })}
-                        onClick={() => setSelected(selected === c.n ? null : c.n)}
-                        className={`relative flex aspect-square min-h-[48px] items-center justify-center rounded-xl text-[15px] font-bold tabular-nums transition-transform active:scale-95 ${c.today ? 'cell-today' : ''}`}
-                        style={{
-                          background: paid ? 'var(--paid)' : pending ? 'var(--pending)' : 'var(--cell-empty)',
-                          border: c.today ? '2px solid var(--today)' : c.large ? '2px dashed var(--large)' : paid || pending ? '1px solid transparent' : '1px solid var(--free)',
-                          color: paid || pending ? 'var(--on-status)' : 'var(--ink-2)',
-                          outline: selected === c.n ? '3px solid var(--ink)' : c.latest ? '2px solid var(--accent)' : undefined,
-                          outlineOffset: 2,
-                        }}
-                      >
-                        <span>{c.n}</span>
-                        {/* One small mark per cell, 12px, so the number stays the hero. */}
-                        {(paid || pending) && (
-                          <span className="absolute right-1 top-1" aria-hidden>
-                            {paid ? <Check className="size-3" strokeWidth={3.5} /> : <Clock className="size-3" strokeWidth={3} />}
-                          </span>
-                        )}
-                        {(c.latest || c.today) && (
-                          <span className="absolute left-1 top-1" aria-hidden>
-                            {c.latest ? <Sparkles className="size-3" strokeWidth={2.5} /> : <Sun className="size-3" strokeWidth={2.5} />}
-                          </span>
-                        )}
-                      </button>
-                    )
-                  })}
-                </div>
-              </div>
+                )}
+              </button>
             )
           })}
         </div>
-      )}
+      </div>
 
       {/* Detail for the tapped cell. */}
-      <div aria-live="polite" className="mt-3">
+      <div aria-live="polite" className="mt-4">
         {chosen ? (
           <div className="inner space-y-2 p-3.5 text-sm">
             <div className="flex items-center justify-between gap-3">
@@ -273,14 +305,14 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
         )}
       </div>
 
-      {/* Fixed legend: every state has a colour and an icon. */}
-      <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs" style={{ color: 'var(--muted)' }}>
+      {/* Fixed legend: the colour or outline of a cell tells its state. */}
+      <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs" style={{ color: 'var(--muted)' }}>
         <LegendItem swatch={<Swatch bg="var(--paid)" border="1px solid transparent" icon={<Check className="size-2.5" strokeWidth={3.5} />} />} label={t('board.legendPaid')} />
         <LegendItem swatch={<Swatch bg="var(--pending)" border="1px solid transparent" icon={<Clock className="size-2.5" strokeWidth={3} />} />} label={t('board.legendPending')} />
-        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="1px solid var(--free)" icon={<Circle className="size-2 opacity-70" strokeWidth={2.5} />} muted />} label={t('board.legendFree')} />
-        <LegendItem swatch={<Swatch className="cell-today" bg="var(--cell-empty)" border="2px solid var(--today)" icon={<Sun className="size-2.5" strokeWidth={2.5} />} muted />} label={t('board.legendToday')} />
-        <LegendItem swatch={<Swatch bg="var(--paid)" border="1px solid transparent" outline="2px solid var(--accent)" icon={<Sparkles className="size-2.5" strokeWidth={2.5} />} />} label={t('board.legendLatest')} />
-        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="2px dashed var(--large)" muted />} label={t('board.legendLarge')} />
+        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="1px solid var(--free)" />} label={t('board.legendFree')} />
+        <LegendItem swatch={<Swatch className="cell-today" bg="var(--cell-empty)" border="2px solid var(--today)" />} label={t('board.legendToday')} />
+        <LegendItem swatch={<Swatch bg="var(--paid)" border="1px solid transparent" outline="2px solid var(--accent)" />} label={t('board.legendLatest')} />
+        <LegendItem swatch={<Swatch bg="var(--cell-empty)" border="2px dashed var(--large)" />} label={t('board.legendLarge')} />
       </ul>
     </div>
   )

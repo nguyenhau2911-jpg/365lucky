@@ -1,0 +1,3125 @@
+{
+  "results": [
+    {
+      "name": "1093x620-dark",
+      "facts": {
+        "contentW": 957,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 550,
+              "h": 432,
+              "right": 654,
+              "bottom": 574
+            },
+            "right": {
+              "x": 674,
+              "y": 142,
+              "w": 387,
+              "h": 432,
+              "right": 1061,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 594,
+              "w": 550,
+              "h": 634,
+              "right": 654,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 674,
+              "y": 594,
+              "w": 387,
+              "h": 634,
+              "right": 1061,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1248,
+              "w": 550,
+              "h": 912,
+              "right": 654,
+              "bottom": 2159
+            },
+            "right": {
+              "x": 674,
+              "y": 1248,
+              "w": 387,
+              "h": 912,
+              "right": 1061,
+              "bottom": 2159
+            }
+          }
+        ],
+        "chart": {
+          "w": 500,
+          "h": 400,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1087,
+                "bottom": 1103
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 922,
+                "bottom": 938
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 199.3000030517578,
+                "right": 294.29998779296875,
+                "y": 1072,
+                "bottom": 1088
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 536.5,
+                "right": 603.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 212,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 285.4666748046875,
+                "right": 309.4666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 384.5,
+                "right": 412.5,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 497.9666748046875,
+                "right": 529.9666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 582,
+                "right": 615,
+                "y": 1105,
+                "bottom": 1121
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light",
+      "facts": {
+        "contentW": 957,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 550,
+              "h": 432,
+              "right": 654,
+              "bottom": 574
+            },
+            "right": {
+              "x": 674,
+              "y": 142,
+              "w": 387,
+              "h": 432,
+              "right": 1061,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 594,
+              "w": 550,
+              "h": 634,
+              "right": 654,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 674,
+              "y": 594,
+              "w": 387,
+              "h": 634,
+              "right": 1061,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1248,
+              "w": 550,
+              "h": 912,
+              "right": 654,
+              "bottom": 2159
+            },
+            "right": {
+              "x": 674,
+              "y": 1248,
+              "w": 387,
+              "h": 912,
+              "right": 1061,
+              "bottom": 2159
+            }
+          }
+        ],
+        "chart": {
+          "w": 500,
+          "h": 400,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1087,
+                "bottom": 1103
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 922,
+                "bottom": 938
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 199.3000030517578,
+                "right": 294.29998779296875,
+                "y": 1072,
+                "bottom": 1088
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 536.5,
+                "right": 603.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 212,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 285.4666748046875,
+                "right": 309.4666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 384.5,
+                "right": 412.5,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 497.9666748046875,
+                "right": 529.9666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 582,
+                "right": 615,
+                "y": 1105,
+                "bottom": 1121
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark",
+      "facts": {
+        "contentW": 1093,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 629,
+              "h": 417,
+              "right": 733,
+              "bottom": 559
+            },
+            "right": {
+              "x": 753,
+              "y": 142,
+              "w": 444,
+              "h": 417,
+              "right": 1197,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 579,
+              "w": 629,
+              "h": 633,
+              "right": 733,
+              "bottom": 1212
+            },
+            "right": {
+              "x": 753,
+              "y": 579,
+              "w": 444,
+              "h": 633,
+              "right": 1197,
+              "bottom": 1212
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1232,
+              "w": 629,
+              "h": 911,
+              "right": 733,
+              "bottom": 2143
+            },
+            "right": {
+              "x": 753,
+              "y": 1232,
+              "w": 444,
+              "h": 911,
+              "right": 1197,
+              "bottom": 2143
+            }
+          }
+        ],
+        "chart": {
+          "w": 579,
+          "h": 453,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1125,
+                "bottom": 1141
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 933.5,
+                "bottom": 949.5
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 199.3000030517578,
+                "right": 294.29998779296875,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 615.5,
+                "right": 682.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 212,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 271.8999938964844,
+                "right": 296.8999938964844,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 374.29998779296875,
+                "right": 399.29998779296875,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 475.70001220703125,
+                "right": 502.70001220703125,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 575.5999755859375,
+                "right": 607.5999755859375,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 661,
+                "right": 694,
+                "y": 1143,
+                "bottom": 1159
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light",
+      "facts": {
+        "contentW": 1093,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 629,
+              "h": 417,
+              "right": 733,
+              "bottom": 559
+            },
+            "right": {
+              "x": 753,
+              "y": 142,
+              "w": 444,
+              "h": 417,
+              "right": 1197,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 579,
+              "w": 629,
+              "h": 633,
+              "right": 733,
+              "bottom": 1212
+            },
+            "right": {
+              "x": 753,
+              "y": 579,
+              "w": 444,
+              "h": 633,
+              "right": 1197,
+              "bottom": 1212
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1232,
+              "w": 629,
+              "h": 911,
+              "right": 733,
+              "bottom": 2143
+            },
+            "right": {
+              "x": 753,
+              "y": 1232,
+              "w": 444,
+              "h": 911,
+              "right": 1197,
+              "bottom": 2143
+            }
+          }
+        ],
+        "chart": {
+          "w": 579,
+          "h": 453,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1125,
+                "bottom": 1141
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 933.5,
+                "bottom": 949.5
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 199.3000030517578,
+                "right": 294.29998779296875,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 615.5,
+                "right": 682.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 212,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 271.8999938964844,
+                "right": 296.8999938964844,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 374.29998779296875,
+                "right": 399.29998779296875,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 475.70001220703125,
+                "right": 502.70001220703125,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 575.5999755859375,
+                "right": 607.5999755859375,
+                "y": 1143,
+                "bottom": 1159
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 661,
+                "right": 694,
+                "y": 1143,
+                "bottom": 1159
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark",
+      "facts": {
+        "contentW": 968,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 556,
+              "h": 432,
+              "right": 836,
+              "bottom": 574
+            },
+            "right": {
+              "x": 856,
+              "y": 142,
+              "w": 392,
+              "h": 432,
+              "right": 1248,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 556,
+              "h": 633,
+              "right": 836,
+              "bottom": 1227
+            },
+            "right": {
+              "x": 856,
+              "y": 594,
+              "w": 392,
+              "h": 633,
+              "right": 1248,
+              "bottom": 1227
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1247,
+              "w": 556,
+              "h": 918,
+              "right": 836,
+              "bottom": 2165
+            },
+            "right": {
+              "x": 856,
+              "y": 1247,
+              "w": 392,
+              "h": 918,
+              "right": 1248,
+              "bottom": 2165
+            }
+          }
+        ],
+        "chart": {
+          "w": 506,
+          "h": 405,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1092,
+                "bottom": 1108
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 924.5,
+                "bottom": 940.5
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1077,
+                "bottom": 1093
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 718.5,
+                "right": 785.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 463.066650390625,
+                "right": 487.066650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 563.5,
+                "right": 591.5,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 678.566650390625,
+                "right": 710.566650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 764,
+                "right": 797,
+                "y": 1110,
+                "bottom": 1126
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light",
+      "facts": {
+        "contentW": 968,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 556,
+              "h": 432,
+              "right": 836,
+              "bottom": 574
+            },
+            "right": {
+              "x": 856,
+              "y": 142,
+              "w": 392,
+              "h": 432,
+              "right": 1248,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 556,
+              "h": 633,
+              "right": 836,
+              "bottom": 1227
+            },
+            "right": {
+              "x": 856,
+              "y": 594,
+              "w": 392,
+              "h": 633,
+              "right": 1248,
+              "bottom": 1227
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1247,
+              "w": 556,
+              "h": 918,
+              "right": 836,
+              "bottom": 2165
+            },
+            "right": {
+              "x": 856,
+              "y": 1247,
+              "w": 392,
+              "h": 918,
+              "right": 1248,
+              "bottom": 2165
+            }
+          }
+        ],
+        "chart": {
+          "w": 506,
+          "h": 405,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1092,
+                "bottom": 1108
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 924.5,
+                "bottom": 940.5
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1077,
+                "bottom": 1093
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 718.5,
+                "right": 785.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 463.066650390625,
+                "right": 487.066650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 563.5,
+                "right": 591.5,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 678.566650390625,
+                "right": 710.566650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 764,
+                "right": 797,
+                "y": 1110,
+                "bottom": 1126
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-dark",
+      "facts": {
+        "contentW": 1054,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 607,
+              "h": 417,
+              "right": 887,
+              "bottom": 559
+            },
+            "right": {
+              "x": 907,
+              "y": 142,
+              "w": 428,
+              "h": 417,
+              "right": 1334,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 607,
+              "h": 633,
+              "right": 887,
+              "bottom": 1212
+            },
+            "right": {
+              "x": 907,
+              "y": 579,
+              "w": 428,
+              "h": 633,
+              "right": 1334,
+              "bottom": 1212
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1232,
+              "w": 607,
+              "h": 917,
+              "right": 887,
+              "bottom": 2149
+            },
+            "right": {
+              "x": 907,
+              "y": 1232,
+              "w": 428,
+              "h": 917,
+              "right": 1334,
+              "bottom": 2149
+            }
+          }
+        ],
+        "chart": {
+          "w": 557,
+          "h": 446,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1118,
+                "bottom": 1134
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 930,
+                "bottom": 946
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1103,
+                "bottom": 1119
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 769.5,
+                "right": 836.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 476.66668701171875,
+                "right": 500.66668701171875,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 589,
+                "right": 617,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 717.6666259765625,
+                "right": 749.6666259765625,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 815,
+                "right": 848,
+                "y": 1136,
+                "bottom": 1152
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-light",
+      "facts": {
+        "contentW": 1054,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 607,
+              "h": 417,
+              "right": 887,
+              "bottom": 559
+            },
+            "right": {
+              "x": 907,
+              "y": 142,
+              "w": 428,
+              "h": 417,
+              "right": 1334,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 607,
+              "h": 633,
+              "right": 887,
+              "bottom": 1212
+            },
+            "right": {
+              "x": 907,
+              "y": 579,
+              "w": 428,
+              "h": 633,
+              "right": 1334,
+              "bottom": 1212
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1232,
+              "w": 607,
+              "h": 917,
+              "right": 887,
+              "bottom": 2149
+            },
+            "right": {
+              "x": 907,
+              "y": 1232,
+              "w": 428,
+              "h": 917,
+              "right": 1334,
+              "bottom": 2149
+            }
+          }
+        ],
+        "chart": {
+          "w": 557,
+          "h": 446,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1118,
+                "bottom": 1134
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 930,
+                "bottom": 946
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1103,
+                "bottom": 1119
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 769.5,
+                "right": 836.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "17-11",
+              "size": 12,
+              "box": {
+                "x": 476.66668701171875,
+                "right": 500.66668701171875,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "24-11",
+              "size": 12,
+              "box": {
+                "x": 589,
+                "right": 617,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "02-12",
+              "size": 12,
+              "box": {
+                "x": 717.6666259765625,
+                "right": 749.6666259765625,
+                "y": 1136,
+                "bottom": 1152
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 815,
+                "right": 848,
+                "y": 1136,
+                "bottom": 1152
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-dark",
+      "facts": {
+        "contentW": 1128,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 650,
+              "h": 417,
+              "right": 930,
+              "bottom": 559
+            },
+            "right": {
+              "x": 950,
+              "y": 142,
+              "w": 458,
+              "h": 417,
+              "right": 1408,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 650,
+              "h": 632,
+              "right": 930,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 950,
+              "y": 579,
+              "w": 458,
+              "h": 632,
+              "right": 1408,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1231,
+              "w": 650,
+              "h": 932,
+              "right": 930,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 950,
+              "y": 1231,
+              "w": 458,
+              "h": 932,
+              "right": 1408,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 600,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 812.5,
+                "right": 879.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 452.1000061035156,
+                "right": 477.1000061035156,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 558.7000122070312,
+                "right": 583.7000122070312,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 664.2999877929688,
+                "right": 691.2999877929688,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 768.4000244140625,
+                "right": 800.4000244140625,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 858,
+                "right": 891,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-light",
+      "facts": {
+        "contentW": 1128,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 650,
+              "h": 417,
+              "right": 930,
+              "bottom": 559
+            },
+            "right": {
+              "x": 950,
+              "y": 142,
+              "w": 458,
+              "h": 417,
+              "right": 1408,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 650,
+              "h": 632,
+              "right": 930,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 950,
+              "y": 579,
+              "w": 458,
+              "h": 632,
+              "right": 1408,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1231,
+              "w": 650,
+              "h": 932,
+              "right": 930,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 950,
+              "y": 1231,
+              "w": 458,
+              "h": 932,
+              "right": 1408,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 600,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 375.29998779296875,
+                "right": 470.29998779296875,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 812.5,
+                "right": 879.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 388,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 452.1000061035156,
+                "right": 477.1000061035156,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 558.7000122070312,
+                "right": 583.7000122070312,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 664.2999877929688,
+                "right": 691.2999877929688,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 768.4000244140625,
+                "right": 800.4000244140625,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 858,
+                "right": 891,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark",
+      "facts": {
+        "contentW": 1480,
+        "rows": [
+          {
+            "left": {
+              "x": 344,
+              "y": 142,
+              "w": 855,
+              "h": 417,
+              "right": 1199,
+              "bottom": 559
+            },
+            "right": {
+              "x": 1219,
+              "y": 142,
+              "w": 605,
+              "h": 417,
+              "right": 1824,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 579,
+              "w": 855,
+              "h": 454,
+              "right": 1199,
+              "bottom": 1033
+            },
+            "right": {
+              "x": 1219,
+              "y": 579,
+              "w": 605,
+              "h": 454,
+              "right": 1824,
+              "bottom": 1033
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 1053,
+              "w": 855,
+              "h": 1052,
+              "right": 1199,
+              "bottom": 2105
+            },
+            "right": {
+              "x": 1219,
+              "y": 1053,
+              "w": 605,
+              "h": 1052,
+              "right": 1824,
+              "bottom": 2105
+            }
+          }
+        ],
+        "chart": {
+          "w": 805,
+          "h": 274,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 388,
+                "right": 414,
+                "y": 946,
+                "bottom": 962
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 387,
+                "right": 414,
+                "y": 844,
+                "bottom": 860
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 383,
+                "right": 414,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 439.29998779296875,
+                "right": 534.2999877929688,
+                "y": 931,
+                "bottom": 947
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 1081.5,
+                "right": 1148.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 422,
+                "right": 452,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 557.0999755859375,
+                "right": 582.0999755859375,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 704.7000122070312,
+                "right": 729.7000122070312,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 851.2999877929688,
+                "right": 878.2999877929688,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 996.4000244140625,
+                "right": 1028.4000244140625,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 1127,
+                "right": 1160,
+                "y": 964,
+                "bottom": 980
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 70,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 70,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light",
+      "facts": {
+        "contentW": 1480,
+        "rows": [
+          {
+            "left": {
+              "x": 344,
+              "y": 142,
+              "w": 855,
+              "h": 417,
+              "right": 1199,
+              "bottom": 559
+            },
+            "right": {
+              "x": 1219,
+              "y": 142,
+              "w": 605,
+              "h": 417,
+              "right": 1824,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 579,
+              "w": 855,
+              "h": 454,
+              "right": 1199,
+              "bottom": 1033
+            },
+            "right": {
+              "x": 1219,
+              "y": 579,
+              "w": 605,
+              "h": 454,
+              "right": 1824,
+              "bottom": 1033
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 1053,
+              "w": 855,
+              "h": 1052,
+              "right": 1199,
+              "bottom": 2105
+            },
+            "right": {
+              "x": 1219,
+              "y": 1053,
+              "w": 605,
+              "h": 1052,
+              "right": 1824,
+              "bottom": 2105
+            }
+          }
+        ],
+        "chart": {
+          "w": 805,
+          "h": 274,
+          "texts": [
+            {
+              "text": "0,00",
+              "size": 12,
+              "box": {
+                "x": 388,
+                "right": 414,
+                "y": 946,
+                "bottom": 962
+              }
+            },
+            {
+              "text": "35,15",
+              "size": 12,
+              "box": {
+                "x": 387,
+                "right": 414,
+                "y": 844,
+                "bottom": 860
+              }
+            },
+            {
+              "text": "70,30",
+              "size": 12,
+              "box": {
+                "x": 383,
+                "right": 414,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "Lần gửi đầu tiên",
+              "size": 12,
+              "box": {
+                "x": 439.29998779296875,
+                "right": 534.2999877929688,
+                "y": 931,
+                "bottom": 947
+              }
+            },
+            {
+              "text": "70,30 USDC",
+              "size": 12,
+              "box": {
+                "x": 1081.5,
+                "right": 1148.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "09-11",
+              "size": 12,
+              "box": {
+                "x": 422,
+                "right": 452,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "15-11",
+              "size": 12,
+              "box": {
+                "x": 557.0999755859375,
+                "right": 582.0999755859375,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "21-11",
+              "size": 12,
+              "box": {
+                "x": 704.7000122070312,
+                "right": 729.7000122070312,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "27-11",
+              "size": 12,
+              "box": {
+                "x": 851.2999877929688,
+                "right": 878.2999877929688,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "03-12",
+              "size": 12,
+              "box": {
+                "x": 996.4000244140625,
+                "right": 1028.4000244140625,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "09-12",
+              "size": 12,
+              "box": {
+                "x": 1127,
+                "right": 1160,
+                "y": 964,
+                "bottom": 980
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "Lần gửi đầu tiên",
+            "h": 70,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 7 ngày",
+            "h": 70,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 30 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Chuỗi 100 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Một phần tư chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Nửa chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Ba phần tư chặng đường",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Về đích 365 ngày",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "09-11 – 09-12",
+        "hoverText": "23-11",
+        "keyText": "08-12"
+      },
+      "issues": []
+    }
+  ],
+  "failures": []
+}

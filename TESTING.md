@@ -143,3 +143,27 @@ Run in a window you can resize. Check dark and light.
 - Short window: at 650px tall every page, "Nhận USDC thử" and Cài đặt are visible, the list shows no scrollbar, and the fold button is reachable. On very short windows only the page list scrolls; Cài đặt stays at the bottom.
 - Nothing scrolls sideways at 390, 768, 1093, 1229, 1280, 1366, 1920px.
 - Automatic check: `CHECK=1 bun docs/d2/refine-check.mjs` (needs the stand-in browser setup described in `docs/baseline/README.md`) runs all of the above for six sizes, both themes and three sidebar modes, plus a drag test.
+
+## Number board and history (D3)
+
+- Board: four blocks as tabs, 1-100, 101-200, 201-300 and 301-365 (the last one has 65 numbers). Each tab shows how many of its numbers are used. Ten numbers to a row (five on a narrow card), all cells the same size and spacing, at least 44px on the cards of 1280px and up.
+- Colours and marks: paid (mint, a small check), waiting to send (gold, a small clock), not drawn (outlined), today (blue ring), the latest draw (gold ring), 300 and up (dashed border). At most one small mark per cell.
+- Filter (All / Used / Not drawn) dims the cells that do not match, it does not hide them, so the block keeps its shape.
+- "Go to number": type 1 to 365, press Go. The block of that number opens, the cell is selected and focused. 366 or text shows an error. The arrow keys, Home and End move between the four tabs.
+- History: a line down the left with one dot per day (mint paid, gold waiting, red missed). Missed days that follow each other fold into one line ("Bỏ lỡ 6 ngày liên tiếp", with the date range); open it to see every day. "Xem thêm (n)" shows more lines. The filter counts (All, Sent, Waiting, Missed) never change when lines are folded.
+- Side by side: when the content area is 944px or wider the board takes 7 columns and the history 5, both the same height; the history list scrolls on its own and nothing else scrolls. Narrower: one column, the history grows with its lines.
+- Automatic check: `CHECK=1 bun docs/d3/board-history-check.mjs` (real browser, six window sizes, both themes). Pictures of cases a test wallet is not in (a deposit waiting, a plan with long gaps, a finished plan): `bun docs/d3/lab-shots.mjs` (needs the dev server).
+
+## Chart, badges and the whole Savings page (D4)
+
+- Three rows, one split: the draw card and progress card, the chart and the badges, the number board and the history all use the same 7 to 5 columns once the content area is 944px wide or more (same left edge, same column widths, same right edge, 20px between rows). Narrower: every row is one column.
+- Chart: the amount and date range on top (the latest day until you move over the chart), three guide lines with amounts, five or six dates along the bottom, a mint dot on each day with a deposit, the first deposit named, the latest amount in a tag. Move the pointer over the chart (or press the arrow keys, Home, End on it) to read any day; Escape or leaving clears it. Long amounts do not get cut on the left.
+- Badges: an earned badge is filled with its colour with a check and says what it is for; one still to earn is outlined, shows a bar and "Tiến độ x/y" and the "Chưa mở" tag. The share button is on earned badges only. The progress bar at the top counts the earned ones.
+- Automatic check: `CHECK=1 bun docs/d4/page-check.mjs` (real browser, six window sizes, both themes) checks all of this and the console. Pictures of cases a test wallet is not in (no deposit, one deposit, a finished plan with all eight badges): `bun docs/d4/lab-shots.mjs` (needs the dev server).
+
+## Final polish (D5)
+
+- One look everywhere: every card title is the same small capital label and a real heading (the page is `h1`, each card `h2`); cards share the same corners (22px for the first card, 18px for the others, 14px inside), padding (24px) and 20px between rows; the success tags and the amounts in mint are readable on the light theme too.
+- Chart: about 5 to 4 wide (a wide card is never flatter than about 3 to 1). With a long plan (many days with a deposit) the days show as small marks along the bottom instead of dots on the line; every day is still there and still readable by hover or the arrow keys.
+- Badges: one line each (icon, name, bar and "3/7", or the share button); two columns once the card has room (about 1920px).
+- Check everything: `CHECK=1 bun docs/d4/page-check.mjs` (rows, chart, badges; add `PAGE_LANG=en` for English), `CHECK=1 bun docs/d3/board-history-check.mjs`, `CHECK=1 bun docs/d2/refine-check.mjs`, and `bun docs/d5/audit.mjs` (small text, contrast, touch targets, keyboard focus, the platform label, both themes, both languages).

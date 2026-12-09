@@ -1,0 +1,1373 @@
+{
+  "results": [
+    {
+      "name": "1093x620-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 957,
+        "gridCols": 12,
+        "board": {
+          "x": 104,
+          "y": 811,
+          "w": 550,
+          "h": 912
+        },
+        "history": {
+          "x": 674,
+          "y": 811,
+          "w": 387,
+          "h": 912
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 957,
+        "gridCols": 12,
+        "board": {
+          "x": 104,
+          "y": 811,
+          "w": 550,
+          "h": 912
+        },
+        "history": {
+          "x": 674,
+          "y": 811,
+          "w": 387,
+          "h": 912
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1093,
+        "gridCols": 12,
+        "board": {
+          "x": 104,
+          "y": 782,
+          "w": 629,
+          "h": 911
+        },
+        "history": {
+          "x": 753,
+          "y": 782,
+          "w": 444,
+          "h": 911
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1093,
+        "gridCols": 12,
+        "board": {
+          "x": 104,
+          "y": 782,
+          "w": 629,
+          "h": 911
+        },
+        "history": {
+          "x": 753,
+          "y": 782,
+          "w": 444,
+          "h": 911
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 53,
+            "h": 53
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 968,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1362,
+          "w": 556,
+          "h": 918
+        },
+        "history": {
+          "x": 856,
+          "y": 1362,
+          "w": 392,
+          "h": 918
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 968,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1362,
+          "w": 556,
+          "h": 918
+        },
+        "history": {
+          "x": 856,
+          "y": 1362,
+          "w": 392,
+          "h": 918
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 45,
+            "h": 45
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1054,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1333,
+          "w": 607,
+          "h": 917
+        },
+        "history": {
+          "x": 907,
+          "y": 1333,
+          "w": 428,
+          "h": 917
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1054,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1333,
+          "w": 607,
+          "h": 917
+        },
+        "history": {
+          "x": 907,
+          "y": 1333,
+          "w": 428,
+          "h": 917
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 50,
+            "h": 50
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1128,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1333,
+          "w": 650,
+          "h": 932
+        },
+        "history": {
+          "x": 950,
+          "y": 1333,
+          "w": 458,
+          "h": 932
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1128,
+        "gridCols": 12,
+        "board": {
+          "x": 280,
+          "y": 1333,
+          "w": 650,
+          "h": 932
+        },
+        "history": {
+          "x": 950,
+          "y": 1333,
+          "w": 458,
+          "h": 932
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 55,
+            "h": 55
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1480,
+        "gridCols": 12,
+        "board": {
+          "x": 344,
+          "y": 1028,
+          "w": 855,
+          "h": 1052
+        },
+        "history": {
+          "x": 1219,
+          "y": 1028,
+          "w": 605,
+          "h": 1052
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light",
+      "lay": {
+        "overlaps": [],
+        "contentW": 1480,
+        "gridCols": 12,
+        "board": {
+          "x": 344,
+          "y": 1028,
+          "w": 855,
+          "h": 1052
+        },
+        "history": {
+          "x": 1219,
+          "y": 1028,
+          "w": 605,
+          "h": 1052
+        },
+        "sideBySide": true,
+        "overflowX": false,
+        "scrollers": [
+          "history-scroll.mt-3.space-y-5"
+        ],
+        "ellipsis": [],
+        "tiny": []
+      },
+      "zones": [
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 2,
+            "pending": 0,
+            "free": 98
+          }
+        },
+        {
+          "count": 100,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 4,
+            "pending": 0,
+            "free": 96
+          }
+        },
+        {
+          "count": 65,
+          "columns": 10,
+          "cell": {
+            "w": 67,
+            "h": 67
+          },
+          "hGapSpread": 1,
+          "vGapSpread": 1,
+          "states": {
+            "paid": 0,
+            "pending": 0,
+            "free": 65
+          }
+        }
+      ],
+      "dimmed": 0,
+      "runs": {
+        "folded": [
+          6,
+          8,
+          2,
+          3
+        ],
+        "paid": 10,
+        "pending": 0,
+        "missed": 20,
+        "tabs": [
+          "Tất cả 30",
+          "Đã gửi 10",
+          "Chờ gửi 0",
+          "Bỏ lỡ 20"
+        ],
+        "runs": 4
+      },
+      "want": {
+        "paid": 10,
+        "pending": 0,
+        "missed": 20
+      },
+      "issues": []
+    }
+  ],
+  "failures": []
+}

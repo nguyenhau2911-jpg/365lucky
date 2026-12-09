@@ -31,3 +31,8 @@ export function parseJump(text: string, max: number = BOARD_MAX): number | null 
   const n = Number(trimmed)
   return n >= 1 && n <= max ? n : null
 }
+
+/** Which block of one hundred a number belongs to: 1 to 100 is zone 0, 101 to 200 is zone 1, and so on. */
+export function zoneOf(n: number, size: number = BOARD_GROUP): number {
+  return Math.floor((Math.max(1, n) - 1) / size)
+}

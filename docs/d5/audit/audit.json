@@ -1,0 +1,1522 @@
+{
+  "1366x768-dark-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.ach-side.inline-flex.size-11 \"Chia sẻ: Lần gửi đầu\""
+      ]
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Thứ 2, 16/1126710,26\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1366x768-dark-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.ach-side.inline-flex.size-11 \"Share: First deposit\""
+      ]
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Mon, 11/1626710.26 U\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1366x768-light-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.ach-side.inline-flex.size-11 \"Chia sẻ: Lần gửi đầu\""
+      ]
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Thứ 2, 16/1126710,26\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1366x768-light-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.ach-side.inline-flex.size-11 \"Share: First deposit\""
+      ]
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1159,
+      "y": 716,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Mon, 11/1626710.26 U\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1920x1080-dark-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Bỏ lỡ 3 ngày liên ti\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1920x1080-dark-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Missed 3 days in a r\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1920x1080-light-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Bỏ lỡ 3 ngày liên ti\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1920x1080-light-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 1713,
+      "y": 1028,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Missed 3 days in a r\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1093x620-dark-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Thứ 2, 16/1126710,26\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1093x620-dark-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(247, 198, 90, 0.38)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgb(37, 48, 90)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Mon, 11/1626710.26 U\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1093x620-light-vi": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Lượt quay hôm nay\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Đã tiết kiệm\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Tiền đã tiết kiệm theo thờ\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Thành tựu\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Bảng số\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Lịch sử\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 Ví tiết kiệm 365",
+      "h2 Hẹn bạn ngày mai",
+      "h2 Đã tiết kiệm",
+      "h2 Tiền đã tiết kiệm theo thời ",
+      "h2 Thành tựu",
+      "h2 Bảng số",
+      "h2 Lịch sử",
+      "h3 tháng 12 năm 2026",
+      "h3 tháng 11 năm 2026"
+    ],
+    "label": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Thứ 2, 16/1126710,26\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  },
+  "1093x620-light-en": {
+    "small": [
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\"",
+      "3px text \"$\""
+    ],
+    "lowContrast": [],
+    "titles": [
+      {
+        "card": "section.card-hero.draw-shell.scroll-mt-24",
+        "title": "div \"Today's draw\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "22px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(180, 120, 0, 0.35)"
+      },
+      {
+        "card": "section.card.progress-shell.flex",
+        "title": "h2 \"Saved so far\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Money saved over time\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Achievements\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"Number board\"",
+        "font": "16px/400 none lsnormal \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      },
+      {
+        "card": "section.card.p-5.sm:p-6",
+        "title": "h2 \"History\"",
+        "font": "12px/600 uppercase ls0.96px \"DM Sans\"",
+        "radius": "18px",
+        "padding": "24px",
+        "shadow": "shadow",
+        "border": "1px rgba(11, 37, 69, 0.16)"
+      }
+    ],
+    "radii": {
+      "card": [
+        "18px"
+      ],
+      "hero": [
+        "22px"
+      ],
+      "inner": [
+        "14px"
+      ],
+      "stat": [
+        "14px"
+      ],
+      "primary": [],
+      "ghost": [
+        "14px"
+      ],
+      "cell": [
+        "14px"
+      ],
+      "chip": [
+        "9999px"
+      ]
+    },
+    "targets": [
+      "157x40 button.sc-eoVZPG.eDOuAo \"0xe9Df••••525a\""
+    ],
+    "headings": [
+      "h1 365 savings wallet",
+      "h2 See you tomorrow",
+      "h2 Saved so far",
+      "h2 Money saved over time",
+      "h2 Achievements",
+      "h2 Number board",
+      "h2 History",
+      "h3 December 2026",
+      "h3 November 2026"
+    ],
+    "label": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": []
+    },
+    "disabled": [],
+    "nested": [
+      "div.history-scroll.mt-3.space-y-5"
+    ],
+    "overflowX": false,
+    "labelAtBottom": {
+      "x": 886,
+      "y": 568,
+      "w": 191,
+      "h": 36,
+      "under": [
+        "button.flex.min-h-[60px].w-full \"Mon, 11/1626710.26 U\""
+      ]
+    },
+    "focusMissing": [],
+    "errors": []
+  }
+}

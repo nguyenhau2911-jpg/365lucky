@@ -1,0 +1,3125 @@
+{
+  "results": [
+    {
+      "name": "1093x620-dark",
+      "facts": {
+        "contentW": 957,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 550,
+              "h": 432,
+              "right": 654,
+              "bottom": 574
+            },
+            "right": {
+              "x": 674,
+              "y": 142,
+              "w": 387,
+              "h": 432,
+              "right": 1061,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 594,
+              "w": 550,
+              "h": 634,
+              "right": 654,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 674,
+              "y": 594,
+              "w": 387,
+              "h": 634,
+              "right": 1061,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1248,
+              "w": 550,
+              "h": 912,
+              "right": 654,
+              "bottom": 2159
+            },
+            "right": {
+              "x": 674,
+              "y": 1248,
+              "w": 387,
+              "h": 912,
+              "right": 1061,
+              "bottom": 2159
+            }
+          }
+        ],
+        "chart": {
+          "w": 500,
+          "h": 400,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1087,
+                "bottom": 1103
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 922,
+                "bottom": 938
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 200.40000915527344,
+                "right": 273.4000244140625,
+                "y": 1072,
+                "bottom": 1088
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 536.5,
+                "right": 603.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 211,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 285.9666748046875,
+                "right": 308.9666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 385,
+                "right": 412,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 498.4666748046875,
+                "right": 529.4666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 583,
+                "right": 615,
+                "y": 1105,
+                "bottom": 1121
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1093x620-light",
+      "facts": {
+        "contentW": 957,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 550,
+              "h": 432,
+              "right": 654,
+              "bottom": 574
+            },
+            "right": {
+              "x": 674,
+              "y": 142,
+              "w": 387,
+              "h": 432,
+              "right": 1061,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 594,
+              "w": 550,
+              "h": 634,
+              "right": 654,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 674,
+              "y": 594,
+              "w": 387,
+              "h": 634,
+              "right": 1061,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1248,
+              "w": 550,
+              "h": 912,
+              "right": 654,
+              "bottom": 2159
+            },
+            "right": {
+              "x": 674,
+              "y": 1248,
+              "w": 387,
+              "h": 912,
+              "right": 1061,
+              "bottom": 2159
+            }
+          }
+        ],
+        "chart": {
+          "w": 500,
+          "h": 400,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1087,
+                "bottom": 1103
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 922,
+                "bottom": 938
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 200.40000915527344,
+                "right": 273.4000244140625,
+                "y": 1072,
+                "bottom": 1088
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 536.5,
+                "right": 603.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 211,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 285.9666748046875,
+                "right": 308.9666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 385,
+                "right": 412,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 498.4666748046875,
+                "right": 529.4666748046875,
+                "y": 1105,
+                "bottom": 1121
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 583,
+                "right": 615,
+                "y": 1105,
+                "bottom": 1121
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-dark",
+      "facts": {
+        "contentW": 1093,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 629,
+              "h": 417,
+              "right": 733,
+              "bottom": 559
+            },
+            "right": {
+              "x": 753,
+              "y": 142,
+              "w": 444,
+              "h": 417,
+              "right": 1197,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 579,
+              "w": 629,
+              "h": 632,
+              "right": 733,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 753,
+              "y": 579,
+              "w": 444,
+              "h": 632,
+              "right": 1197,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1231,
+              "w": 629,
+              "h": 939,
+              "right": 733,
+              "bottom": 2170
+            },
+            "right": {
+              "x": 753,
+              "y": 1231,
+              "w": 444,
+              "h": 939,
+              "right": 1197,
+              "bottom": 2170
+            }
+          }
+        ],
+        "chart": {
+          "w": 579,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 200.40000915527344,
+                "right": 273.4000244140625,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 615.5,
+                "right": 682.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 211,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 272.3999938964844,
+                "right": 296.3999938964844,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 374.79998779296875,
+                "right": 398.79998779296875,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 476.20001220703125,
+                "right": 502.20001220703125,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 576.0999755859375,
+                "right": 607.0999755859375,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 662,
+                "right": 694,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1229x650-light",
+      "facts": {
+        "contentW": 1093,
+        "rows": [
+          {
+            "left": {
+              "x": 104,
+              "y": 142,
+              "w": 629,
+              "h": 417,
+              "right": 733,
+              "bottom": 559
+            },
+            "right": {
+              "x": 753,
+              "y": 142,
+              "w": 444,
+              "h": 417,
+              "right": 1197,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 579,
+              "w": 629,
+              "h": 632,
+              "right": 733,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 753,
+              "y": 579,
+              "w": 444,
+              "h": 632,
+              "right": 1197,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 104,
+              "y": 1231,
+              "w": 629,
+              "h": 939,
+              "right": 733,
+              "bottom": 2170
+            },
+            "right": {
+              "x": 753,
+              "y": 1231,
+              "w": 444,
+              "h": 939,
+              "right": 1197,
+              "bottom": 2170
+            }
+          }
+        ],
+        "chart": {
+          "w": 579,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 148,
+                "right": 174,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 147,
+                "right": 174,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 143,
+                "right": 174,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 200.40000915527344,
+                "right": 273.4000244140625,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 615.5,
+                "right": 682.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 182,
+                "right": 211,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 272.3999938964844,
+                "right": 296.3999938964844,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 374.79998779296875,
+                "right": 398.79998779296875,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 476.20001220703125,
+                "right": 502.20001220703125,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 576.0999755859375,
+                "right": 607.0999755859375,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 662,
+                "right": 694,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-dark",
+      "facts": {
+        "contentW": 968,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 556,
+              "h": 432,
+              "right": 836,
+              "bottom": 574
+            },
+            "right": {
+              "x": 856,
+              "y": 142,
+              "w": 392,
+              "h": 432,
+              "right": 1248,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 556,
+              "h": 634,
+              "right": 836,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 856,
+              "y": 594,
+              "w": 392,
+              "h": 634,
+              "right": 1248,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1248,
+              "w": 556,
+              "h": 918,
+              "right": 836,
+              "bottom": 2166
+            },
+            "right": {
+              "x": 856,
+              "y": 1248,
+              "w": 392,
+              "h": 918,
+              "right": 1248,
+              "bottom": 2166
+            }
+          }
+        ],
+        "chart": {
+          "w": 506,
+          "h": 405,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1092,
+                "bottom": 1108
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 924.5,
+                "bottom": 940.5
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1077,
+                "bottom": 1093
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 718.5,
+                "right": 785.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 463.566650390625,
+                "right": 486.566650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 564,
+                "right": 591,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 679.066650390625,
+                "right": 710.066650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 765,
+                "right": 797,
+                "y": 1110,
+                "bottom": 1126
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1280x720-light",
+      "facts": {
+        "contentW": 968,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 556,
+              "h": 432,
+              "right": 836,
+              "bottom": 574
+            },
+            "right": {
+              "x": 856,
+              "y": 142,
+              "w": 392,
+              "h": 432,
+              "right": 1248,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 556,
+              "h": 634,
+              "right": 836,
+              "bottom": 1228
+            },
+            "right": {
+              "x": 856,
+              "y": 594,
+              "w": 392,
+              "h": 634,
+              "right": 1248,
+              "bottom": 1228
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1248,
+              "w": 556,
+              "h": 918,
+              "right": 836,
+              "bottom": 2166
+            },
+            "right": {
+              "x": 856,
+              "y": 1248,
+              "w": 392,
+              "h": 918,
+              "right": 1248,
+              "bottom": 2166
+            }
+          }
+        ],
+        "chart": {
+          "w": 506,
+          "h": 405,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1092,
+                "bottom": 1108
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 924.5,
+                "bottom": 940.5
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1077,
+                "bottom": 1093
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 718.5,
+                "right": 785.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 463.566650390625,
+                "right": 486.566650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 564,
+                "right": 591,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 679.066650390625,
+                "right": 710.066650390625,
+                "y": 1110,
+                "bottom": 1126
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 765,
+                "right": 797,
+                "y": 1110,
+                "bottom": 1126
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 57,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-dark",
+      "facts": {
+        "contentW": 1054,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 607,
+              "h": 432,
+              "right": 887,
+              "bottom": 574
+            },
+            "right": {
+              "x": 907,
+              "y": 142,
+              "w": 428,
+              "h": 432,
+              "right": 1334,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 607,
+              "h": 632,
+              "right": 887,
+              "bottom": 1226
+            },
+            "right": {
+              "x": 907,
+              "y": 594,
+              "w": 428,
+              "h": 632,
+              "right": 1334,
+              "bottom": 1226
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1246,
+              "w": 607,
+              "h": 917,
+              "right": 887,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 907,
+              "y": 1246,
+              "w": 428,
+              "h": 917,
+              "right": 1334,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 557,
+          "h": 446,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1133,
+                "bottom": 1149
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 945,
+                "bottom": 961
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1118,
+                "bottom": 1134
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 769.5,
+                "right": 836.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 477.16668701171875,
+                "right": 500.16668701171875,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 589.5,
+                "right": 616.5,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 718.1666259765625,
+                "right": 749.1666259765625,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 816,
+                "right": 848,
+                "y": 1151,
+                "bottom": 1167
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1366x768-light",
+      "facts": {
+        "contentW": 1054,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 607,
+              "h": 432,
+              "right": 887,
+              "bottom": 574
+            },
+            "right": {
+              "x": 907,
+              "y": 142,
+              "w": 428,
+              "h": 432,
+              "right": 1334,
+              "bottom": 574
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 594,
+              "w": 607,
+              "h": 632,
+              "right": 887,
+              "bottom": 1226
+            },
+            "right": {
+              "x": 907,
+              "y": 594,
+              "w": 428,
+              "h": 632,
+              "right": 1334,
+              "bottom": 1226
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1246,
+              "w": 607,
+              "h": 917,
+              "right": 887,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 907,
+              "y": 1246,
+              "w": 428,
+              "h": 917,
+              "right": 1334,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 557,
+          "h": 446,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1133,
+                "bottom": 1149
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 945,
+                "bottom": 961
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 757,
+                "bottom": 773
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1118,
+                "bottom": 1134
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 769.5,
+                "right": 836.5,
+                "y": 734,
+                "bottom": 750
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "11/17",
+              "size": 12,
+              "box": {
+                "x": 477.16668701171875,
+                "right": 500.16668701171875,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "11/24",
+              "size": 12,
+              "box": {
+                "x": 589.5,
+                "right": 616.5,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "12/02",
+              "size": 12,
+              "box": {
+                "x": 718.1666259765625,
+                "right": 749.1666259765625,
+                "y": 1151,
+                "bottom": 1167
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 816,
+                "right": 848,
+                "y": 1151,
+                "bottom": 1167
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-dark",
+      "facts": {
+        "contentW": 1128,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 650,
+              "h": 417,
+              "right": 930,
+              "bottom": 559
+            },
+            "right": {
+              "x": 950,
+              "y": 142,
+              "w": 458,
+              "h": 417,
+              "right": 1408,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 650,
+              "h": 632,
+              "right": 930,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 950,
+              "y": 579,
+              "w": 458,
+              "h": 632,
+              "right": 1408,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1231,
+              "w": 650,
+              "h": 932,
+              "right": 930,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 950,
+              "y": 1231,
+              "w": 458,
+              "h": 932,
+              "right": 1408,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 600,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 812.5,
+                "right": 879.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 452.6000061035156,
+                "right": 476.6000061035156,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 559.2000122070312,
+                "right": 583.2000122070312,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 664.7999877929688,
+                "right": 690.7999877929688,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 768.9000244140625,
+                "right": 799.9000244140625,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 859,
+                "right": 891,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1440x900-light",
+      "facts": {
+        "contentW": 1128,
+        "rows": [
+          {
+            "left": {
+              "x": 280,
+              "y": 142,
+              "w": 650,
+              "h": 417,
+              "right": 930,
+              "bottom": 559
+            },
+            "right": {
+              "x": 950,
+              "y": 142,
+              "w": 458,
+              "h": 417,
+              "right": 1408,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 579,
+              "w": 650,
+              "h": 632,
+              "right": 930,
+              "bottom": 1211
+            },
+            "right": {
+              "x": 950,
+              "y": 579,
+              "w": 458,
+              "h": 632,
+              "right": 1408,
+              "bottom": 1211
+            }
+          },
+          {
+            "left": {
+              "x": 280,
+              "y": 1231,
+              "w": 650,
+              "h": 932,
+              "right": 930,
+              "bottom": 2163
+            },
+            "right": {
+              "x": 950,
+              "y": 1231,
+              "w": 458,
+              "h": 932,
+              "right": 1408,
+              "bottom": 2163
+            }
+          }
+        ],
+        "chart": {
+          "w": 600,
+          "h": 452,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 324,
+                "right": 350,
+                "y": 1124,
+                "bottom": 1140
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 323,
+                "right": 350,
+                "y": 933,
+                "bottom": 949
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 319,
+                "right": 350,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 376.4000244140625,
+                "right": 449.4000244140625,
+                "y": 1109,
+                "bottom": 1125
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 812.5,
+                "right": 879.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 358,
+                "right": 387,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 452.6000061035156,
+                "right": 476.6000061035156,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 559.2000122070312,
+                "right": 583.2000122070312,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 664.7999877929688,
+                "right": 690.7999877929688,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 768.9000244140625,
+                "right": 799.9000244140625,
+                "y": 1142,
+                "bottom": 1158
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 859,
+                "right": 891,
+                "y": 1142,
+                "bottom": 1158
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 62,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 56,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-dark",
+      "facts": {
+        "contentW": 1480,
+        "rows": [
+          {
+            "left": {
+              "x": 344,
+              "y": 142,
+              "w": 855,
+              "h": 417,
+              "right": 1199,
+              "bottom": 559
+            },
+            "right": {
+              "x": 1219,
+              "y": 142,
+              "w": 605,
+              "h": 417,
+              "right": 1824,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 579,
+              "w": 855,
+              "h": 454,
+              "right": 1199,
+              "bottom": 1033
+            },
+            "right": {
+              "x": 1219,
+              "y": 579,
+              "w": 605,
+              "h": 454,
+              "right": 1824,
+              "bottom": 1033
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 1053,
+              "w": 855,
+              "h": 1052,
+              "right": 1199,
+              "bottom": 2105
+            },
+            "right": {
+              "x": 1219,
+              "y": 1053,
+              "w": 605,
+              "h": 1052,
+              "right": 1824,
+              "bottom": 2105
+            }
+          }
+        ],
+        "chart": {
+          "w": 805,
+          "h": 274,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 388,
+                "right": 414,
+                "y": 946,
+                "bottom": 962
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 387,
+                "right": 414,
+                "y": 844,
+                "bottom": 860
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 383,
+                "right": 414,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 440.4000244140625,
+                "right": 513.4000244140625,
+                "y": 931,
+                "bottom": 947
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 1081.5,
+                "right": 1148.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 422,
+                "right": 451,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 557.5999755859375,
+                "right": 581.5999755859375,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 705.2000122070312,
+                "right": 729.2000122070312,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 851.7999877929688,
+                "right": 877.7999877929688,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 996.9000244140625,
+                "right": 1027.9000244140625,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 1128,
+                "right": 1160,
+                "y": 964,
+                "bottom": 980
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 70,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 70,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    },
+    {
+      "name": "1920x1080-light",
+      "facts": {
+        "contentW": 1480,
+        "rows": [
+          {
+            "left": {
+              "x": 344,
+              "y": 142,
+              "w": 855,
+              "h": 417,
+              "right": 1199,
+              "bottom": 559
+            },
+            "right": {
+              "x": 1219,
+              "y": 142,
+              "w": 605,
+              "h": 417,
+              "right": 1824,
+              "bottom": 559
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 579,
+              "w": 855,
+              "h": 454,
+              "right": 1199,
+              "bottom": 1033
+            },
+            "right": {
+              "x": 1219,
+              "y": 579,
+              "w": 605,
+              "h": 454,
+              "right": 1824,
+              "bottom": 1033
+            }
+          },
+          {
+            "left": {
+              "x": 344,
+              "y": 1053,
+              "w": 855,
+              "h": 1052,
+              "right": 1199,
+              "bottom": 2105
+            },
+            "right": {
+              "x": 1219,
+              "y": 1053,
+              "w": 605,
+              "h": 1052,
+              "right": 1824,
+              "bottom": 2105
+            }
+          }
+        ],
+        "chart": {
+          "w": 805,
+          "h": 274,
+          "texts": [
+            {
+              "text": "0.00",
+              "size": 12,
+              "box": {
+                "x": 388,
+                "right": 414,
+                "y": 946,
+                "bottom": 962
+              }
+            },
+            {
+              "text": "35.15",
+              "size": 12,
+              "box": {
+                "x": 387,
+                "right": 414,
+                "y": 844,
+                "bottom": 860
+              }
+            },
+            {
+              "text": "70.30",
+              "size": 12,
+              "box": {
+                "x": 383,
+                "right": 414,
+                "y": 742,
+                "bottom": 758
+              }
+            },
+            {
+              "text": "First deposit",
+              "size": 12,
+              "box": {
+                "x": 440.4000244140625,
+                "right": 513.4000244140625,
+                "y": 931,
+                "bottom": 947
+              }
+            },
+            {
+              "text": "70.30 USDC",
+              "size": 12,
+              "box": {
+                "x": 1081.5,
+                "right": 1148.5,
+                "y": 719,
+                "bottom": 735
+              }
+            },
+            {
+              "text": "11/09",
+              "size": 12,
+              "box": {
+                "x": 422,
+                "right": 451,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/15",
+              "size": 12,
+              "box": {
+                "x": 557.5999755859375,
+                "right": 581.5999755859375,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/21",
+              "size": 12,
+              "box": {
+                "x": 705.2000122070312,
+                "right": 729.2000122070312,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "11/27",
+              "size": 12,
+              "box": {
+                "x": 851.7999877929688,
+                "right": 877.7999877929688,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "12/03",
+              "size": 12,
+              "box": {
+                "x": 996.9000244140625,
+                "right": 1027.9000244140625,
+                "y": 964,
+                "bottom": 980
+              }
+            },
+            {
+              "text": "12/09",
+              "size": 12,
+              "box": {
+                "x": 1128,
+                "right": 1160,
+                "y": 964,
+                "bottom": 980
+              }
+            }
+          ],
+          "overlaps": [],
+          "small": []
+        },
+        "badges": [
+          {
+            "unlocked": true,
+            "name": "First deposit",
+            "h": 70,
+            "clipped": false,
+            "hasBar": false,
+            "shareH": 44,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "7-day streak",
+            "h": 70,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "30-day streak",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "100-day streak",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "A quarter of the way",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Halfway there",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "Three quarters done",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          },
+          {
+            "unlocked": false,
+            "name": "365 days complete",
+            "h": 59,
+            "clipped": false,
+            "hasBar": true,
+            "shareH": null,
+            "overflowY": false
+          }
+        ],
+        "nested": [
+          "history-scroll"
+        ],
+        "ellipsis": [],
+        "overflowX": false
+      },
+      "hover": {
+        "before": "11/09 – 12/09",
+        "hoverText": "11/23",
+        "keyText": "12/08"
+      },
+      "issues": []
+    }
+  ],
+  "failures": []
+}
