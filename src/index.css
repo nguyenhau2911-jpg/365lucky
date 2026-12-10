@@ -569,6 +569,131 @@ body {
       grid-column: span 5 / span 5;
     }
   }
+  /*
+   * The splurge wallet page. One column on a phone: overview, form, month, goals, history. From 944px of room two columns of
+   * 7 and 5 of 12 (like the Savings page): overview and month on the left, form and goals on the right, each stack at its own
+   * height, then the history across the full width.
+   */
+  .splurge-grid {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .splurge-grid > *,
+  .splurge-col > * {
+    min-width: 0;
+  }
+  .splurge-col {
+    display: contents;
+  }
+  .splurge-hero {
+    order: 1;
+  }
+  .splurge-action {
+    order: 2;
+  }
+  .splurge-stats {
+    order: 3;
+  }
+  .splurge-goals {
+    order: 4;
+  }
+  .splurge-history {
+    order: 5;
+  }
+  @container page (min-width: 944px) {
+    .splurge-grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .splurge-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      grid-row: 1;
+    }
+    .splurge-left {
+      grid-column: 1 / span 7;
+    }
+    .splurge-right {
+      grid-column: 8 / span 5;
+    }
+    .splurge-history {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+  }
+  /* The splurge history: cards when the area is narrow, a table from 680px. */
+  .fh-shell {
+    container-type: inline-size;
+    container-name: fh;
+  }
+  .fh-table-wrap {
+    display: none;
+  }
+  .fh-cards {
+    display: flex;
+  }
+  @container fh (min-width: 680px) {
+    .fh-table-wrap {
+      display: block;
+    }
+    .fh-cards {
+      display: none;
+    }
+  }
+  /* The Send money history: cards until the area is 960px wide, then a table (it has a note column to fit). */
+  .fhs-shell {
+    container-type: inline-size;
+    container-name: fhs;
+  }
+  .fhs-table-wrap {
+    display: none;
+  }
+  .fhs-cards {
+    display: flex;
+  }
+  @container fhs (min-width: 960px) {
+    .fhs-table-wrap {
+      display: block;
+    }
+    .fhs-cards {
+      display: none;
+    }
+  }
+  .fh-table {
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  .fh-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--subtle);
+    background: var(--surface-strong);
+    border-bottom: 1px solid var(--border);
+  }
+  .fh-table th.text-right {
+    text-align: right;
+  }
+  .fh-table td {
+    padding: 12px 14px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--border);
+  }
+  .fh-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .fh-table tbody tr:hover td {
+    background: var(--surface-muted);
+  }
   .draw-shell {
     display: flex;
     flex-direction: column;

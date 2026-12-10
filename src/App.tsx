@@ -159,9 +159,7 @@ function AppContent() {
       </div>
     ),
     free: showProgress ? (
-      <section className="card p-5 sm:p-6">
-        <FreeSavingsPanel />
-      </section>
+      <FreeSavingsPanel />
     ) : (
       connectPrompt
     ),

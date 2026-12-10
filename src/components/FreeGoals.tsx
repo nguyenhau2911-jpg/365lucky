@@ -53,16 +53,15 @@ export function FreeGoals({ goals, balance, onAdd, onUpdate, onRemove }: Props) 
   const jar = rate !== undefined ? jarVnd(balance, rate) : null
 
   return (
-    <section className="inner p-4" aria-label={t('goals.title')}>
+    <section className="card flex flex-col p-5 sm:p-6" aria-label={t('goals.title')}>
       <div className="flex items-center justify-between gap-3">
-        <h3 className="label flex items-center gap-1.5">
+        <h2 className="label flex items-center gap-1.5">
           <Target className="size-3.5" aria-hidden /> {t('goals.title')}
-        </h3>
-        {editing === null && goals.length < MAX_GOALS && (
+        </h2>
+        {editing === null && goals.length > 0 && goals.length < MAX_GOALS && (
           <button
             type="button"
-            className="inline-flex min-h-[44px] items-center gap-1 px-2 text-sm font-semibold"
-            style={{ color: 'var(--link)' }}
+            className="btn-ghost !min-h-[44px] shrink-0"
             onClick={() => open()}
           >
             <Plus className="size-4" aria-hidden /> {t('goals.add')}
@@ -71,13 +70,21 @@ export function FreeGoals({ goals, balance, onAdd, onUpdate, onRemove }: Props) 
       </div>
 
       {goals.length === 0 && editing === null && (
-        <p className="mt-2 text-sm" style={{ color: 'var(--muted)' }}>
-          {t('goals.empty')}
-        </p>
+        <div className="mt-4 flex flex-1 flex-col items-center justify-center gap-3 rounded-2xl px-4 py-8 text-center" style={{ background: 'var(--surface-strong)', border: '1px dashed var(--border-strong)' }}>
+          <span className="flex size-12 items-center justify-center rounded-full" style={{ background: 'var(--surface-muted)', color: 'var(--ink)' }}>
+            <Target className="size-6" aria-hidden />
+          </span>
+          <p className="max-w-sm text-pretty text-sm" style={{ color: 'var(--ink-2)' }}>
+            {t('goals.empty')}
+          </p>
+          <button type="button" className="btn-primary !w-auto px-5" onClick={() => open()}>
+            <Plus className="size-4" aria-hidden /> {t('goals.add')}
+          </button>
+        </div>
       )}
 
       {goals.length > 0 && (
-        <ul className="mt-3 space-y-3" role="list">
+        <ul className="mt-4 grid grid-cols-1 gap-3" role="list">
           {goals.map((goal) => {
             const pct = rate !== undefined ? goalPct(balance, goal.targetVnd, rate) : 0
             const missing = rate !== undefined ? goalMissingVnd(balance, goal.targetVnd, rate) : goal.targetVnd
@@ -85,10 +92,10 @@ export function FreeGoals({ goals, balance, onAdd, onUpdate, onRemove }: Props) 
             const isEditing = editing === goal.id
             if (isEditing) return null
             return (
-              <li key={goal.id} className="rounded-xl p-3" style={{ background: 'var(--surface-muted)' }}>
+              <li key={goal.id} className="inner p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <p className="truncate font-semibold" style={{ color: 'var(--ink)' }}>
+                    <p className="truncate text-base font-semibold" style={{ color: 'var(--ink)' }}>
                       {goal.name}
                     </p>
                     <p className="text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
@@ -141,13 +148,13 @@ export function FreeGoals({ goals, balance, onAdd, onUpdate, onRemove }: Props) 
                   aria-valuemax={100}
                   aria-valuenow={pct}
                   aria-label={goal.name}
-                  className="mt-2 h-3 w-full overflow-hidden rounded-full"
-                  style={{ background: 'var(--surface-strong)' }}
+                  className="mt-3 h-2.5 w-full overflow-hidden rounded-full"
+                  style={{ background: 'color-mix(in srgb, var(--ink) 9%, transparent)' }}
                 >
-                  <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${pct}%`, background: reached ? 'var(--paid)' : 'var(--accent)' }} />
+                  <div className="h-full rounded-full transition-[width] duration-500" style={{ width: `${pct}%`, background: reached ? 'var(--paid)' : 'var(--accent-gradient)' }} />
                 </div>
-                <p className="mt-2 flex flex-wrap items-center justify-between gap-x-3 text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
-                  <span className="inline-flex items-center gap-1 font-semibold" style={{ color: reached ? 'var(--paid)' : 'var(--ink-2)' }}>
+                <p className="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
+                  <span className="inline-flex items-center gap-1 text-sm font-bold" style={{ color: reached ? 'var(--paid)' : 'var(--ink-2)' }}>
                     {reached && <CheckCircle2 className="size-3.5" aria-hidden />}
                     {reached ? t('goals.reached') : `${pct.toFixed(0)}%`}
                   </span>
@@ -161,8 +168,8 @@ export function FreeGoals({ goals, balance, onAdd, onUpdate, onRemove }: Props) 
 
       {editing !== null && (
         <form
-          className="mt-3 space-y-3 rounded-xl p-3"
-          style={{ background: 'var(--surface-muted)' }}
+          className="mt-4 space-y-3 rounded-2xl p-4"
+          style={{ background: 'var(--surface-muted)', border: '1px solid var(--border)' }}
           onSubmit={(e) => {
             e.preventDefault()
             save()
