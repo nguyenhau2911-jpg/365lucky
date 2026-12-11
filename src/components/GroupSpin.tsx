@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Share2, Volume2, VolumeX } from 'lucide-react'
+import { Check, Dices, Gavel, Info, Share2, Volume2, VolumeX } from 'lucide-react'
 import { useBlockNumber } from 'wagmi'
 import { GroupWheel, type WheelSlot } from '@/components/GroupWheel'
+import { GroupEmpty, GroupTitle } from '@/components/GroupUi'
 import { ShortHex } from '@/components/ShortHex'
 import { useMoney } from '@/hooks/useMoney'
 import type { CaseView, GroupFundData, GroupWallet } from '@/hooks/useGroupFund'
@@ -67,13 +68,11 @@ export function GroupSpin({ fundId, data, wallet, texts }: Props) {
 
   if (!fund || !view || caseId === undefined) {
     return (
-      <section className="card p-5 sm:p-6">
-        <h3 className="label">{t('gf.w.title')}</h3>
-        <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>
-          {t('gf.w.none')}
-        </p>
-        <p className="mt-3 text-xs" style={{ color: 'var(--subtle)' }}>
-          {t('gf.w.note')}
+      <section className="card space-y-4 p-5 sm:p-6">
+        <GroupTitle icon={Dices}>{t('gf.w.title')}</GroupTitle>
+        <GroupEmpty icon={Dices}>{t('gf.w.none')}</GroupEmpty>
+        <p className="flex items-start gap-2 text-xs" style={{ color: 'var(--subtle)' }}>
+          <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden /> {t('gf.w.note')}
         </p>
       </section>
     )
@@ -97,73 +96,126 @@ export function GroupSpin({ fundId, data, wallet, texts }: Props) {
     }
   }
 
+  // Where the case stands on its way to a result (display only: it reads the case status the contract already holds).
+  const stage = fined ? 3 : spinning ? 2 : 1
+  const steps = [
+    { n: 1, text: t('gf.w.stepConfirmed') },
+    { n: 2, text: t('gf.w.stepSpin') },
+    { n: 3, text: t('gf.w.stepResult') },
+  ]
+
   return (
-    <section className="card space-y-4 p-5 sm:p-6" aria-label={t('gf.w.title')}>
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h3 className="label">{t('gf.w.title')}</h3>
-        <button type="button" className="inline-flex min-h-[44px] items-center gap-1.5 px-2 text-sm font-semibold" style={{ color: 'var(--link)' }} aria-pressed={sound.on} onClick={sound.toggle}>
-          {sound.on ? <Volume2 className="size-4" aria-hidden /> : <VolumeX className="size-4" aria-hidden />} {t('gf.w.sound')}
-        </button>
+    <div className="sw-grid">
+      <div className="sw-col sw-left">
+        <section className="card sw-o1 space-y-4 p-5 sm:p-6" aria-label={t('gf.w.title')}>
+          <GroupTitle
+            icon={Dices}
+            aside={
+              <button type="button" className="inline-flex min-h-[44px] items-center gap-1.5 px-2 text-sm font-semibold" style={{ color: 'var(--link)' }} aria-pressed={sound.on} onClick={sound.toggle}>
+                {sound.on ? <Volume2 className="size-4" aria-hidden /> : <VolumeX className="size-4" aria-hidden />} {t('gf.w.sound')}
+              </button>
+            }
+          >
+            {t('gf.w.title')}
+          </GroupTitle>
+          <p className="text-sm" style={{ color: 'var(--muted)' }}>
+            {t('gf.w.whoWho', { who: short(view.accused), reason })}
+          </p>
+
+          <GroupWheel slots={slots} phase={phase} target={fined ? view.outcome : null} sound={sound.on} onLanded={() => setLanded(caseId)} />
+
+          {view.status === CASE_STATUS.Confirmed && iAmAccused && (
+            <div>
+              <p className="mb-2 text-center text-sm font-semibold">{t('gf.w.yours', { reason })}</p>
+              <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void wallet.commitSpin(fundId, BigInt(caseId))}>
+                {t('gf.w.spin')}
+              </button>
+            </div>
+          )}
+          {canForce && (
+            <div>
+              <p className="mb-2 text-center text-xs" style={{ color: 'var(--pending)' }}>
+                {t('gf.w.waitSince')}
+              </p>
+              <button type="button" className="btn-ghost w-full" disabled={wallet.busy} onClick={() => void wallet.commitSpin(fundId, BigInt(caseId))}>
+                {t('gf.w.forceFor', { who: short(view.accused) })}
+              </button>
+            </div>
+          )}
+          {view.status === CASE_STATUS.Confirmed && !iAmAccused && !canForce && (
+            <p className="text-center text-sm" style={{ color: 'var(--muted)' }}>
+              {t('gf.w.pending')}: <ShortHex value={view.accused} kind="address" />
+            </p>
+          )}
+          {spinning && (
+            <div className="space-y-2 text-center">
+              <p role="status" className="text-sm font-semibold" style={{ color: 'var(--today)' }}>
+                {ready ? t('gf.w.spinning') : t('gf.w.waiting')}
+              </p>
+              {ready && !iAmAccused && data.isMember && (
+                <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void wallet.finalizeSpin(fundId, BigInt(caseId))}>
+                  {t('gf.w.finalize')}
+                </button>
+              )}
+              {ready && iAmAccused && (
+                <button type="button" className="btn-ghost" disabled={wallet.busy} onClick={() => void wallet.finalizeSpin(fundId, BigInt(caseId))}>
+                  {t('gf.w.finalize')}
+                </button>
+              )}
+            </div>
+          )}
+          {showResult && (
+            <div className="space-y-3 rounded-2xl p-4 text-center" style={{ background: 'var(--surface-strong)', border: '1px solid var(--border)' }}>
+              <p className="display text-2xl font-bold" style={{ color: view.fine === 0n ? 'var(--paid)' : 'var(--accent)' }}>
+                {fineText}
+              </p>
+              <button type="button" className="btn-ghost inline-flex items-center gap-2" onClick={() => void share()}>
+                <Share2 className="size-4" aria-hidden /> {t('gf.w.share')}
+              </button>
+            </div>
+          )}
+        </section>
       </div>
-      <p className="text-sm" style={{ color: 'var(--muted)' }}>
-        {t('gf.w.whoWho', { who: short(view.accused), reason })}
-      </p>
 
-      <GroupWheel slots={slots} phase={phase} target={fined ? view.outcome : null} sound={sound.on} onLanded={() => setLanded(caseId)} />
-
-      {view.status === CASE_STATUS.Confirmed && iAmAccused && (
-        <div>
-          <p className="mb-2 text-center text-sm font-semibold">{t('gf.w.yours', { reason })}</p>
-          <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void wallet.commitSpin(fundId, BigInt(caseId))}>
-            {t('gf.w.spin')}
-          </button>
-        </div>
-      )}
-      {canForce && (
-        <div>
-          <p className="mb-2 text-center text-xs" style={{ color: 'var(--pending)' }}>
-            {t('gf.w.waitSince')}
+      <div className="sw-col sw-right">
+        <section className="card sw-o2 space-y-4 p-5 sm:p-6" aria-label={t('gf.w.case', { id: String(caseId) })}>
+          <GroupTitle icon={Gavel} aside={<span className="chip tabular-nums">{t('gf.w.case', { id: String(caseId) })}</span>}>
+            {t('gf.w.progress')}
+          </GroupTitle>
+          <ol className="flex items-center gap-2" aria-label={t('gf.w.case', { id: String(caseId) })}>
+            {steps.map((s, i) => (
+              <li key={s.n} className="flex min-w-0 flex-1 items-center gap-2">
+                <span className="flex min-w-0 flex-1 flex-col items-center gap-1 text-center">
+                  <span
+                    className="flex size-8 items-center justify-center rounded-full text-xs font-bold tabular-nums"
+                    aria-current={stage === s.n ? 'step' : undefined}
+                    style={{ background: stage >= s.n ? 'var(--accent)' : 'var(--surface-muted)', color: stage >= s.n ? 'var(--on-accent)' : 'var(--ink-2)', border: '1px solid var(--border)' }}
+                  >
+                    {stage > s.n ? <Check className="size-4" aria-hidden /> : s.n}
+                  </span>
+                  <span className="text-xs font-semibold leading-tight" style={{ color: stage >= s.n ? 'var(--ink)' : 'var(--muted)' }}>
+                    {s.text}
+                  </span>
+                </span>
+                {i < steps.length - 1 && <span aria-hidden className="mb-5 h-0.5 w-4 shrink-0 rounded" style={{ background: stage > s.n ? 'var(--accent)' : 'var(--border)' }} />}
+              </li>
+            ))}
+          </ol>
+          <div>
+            <h4 className="label">{t('gf.w.slots')}</h4>
+            <ul className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-3" role="list">
+              {slots.map((s, i) => (
+                <li key={i} className="inner px-2 py-2 text-center text-xs font-bold tabular-nums" style={{ color: s.waive ? 'var(--paid)' : 'var(--ink)' }}>
+                  {s.label}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <p className="flex items-start gap-2 text-xs" style={{ color: 'var(--subtle)' }}>
+            <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden /> {t('gf.w.note')}
           </p>
-          <button type="button" className="btn-ghost w-full" disabled={wallet.busy} onClick={() => void wallet.commitSpin(fundId, BigInt(caseId))}>
-            {t('gf.w.forceFor', { who: short(view.accused) })}
-          </button>
-        </div>
-      )}
-      {view.status === CASE_STATUS.Confirmed && !iAmAccused && !canForce && (
-        <p className="text-center text-sm" style={{ color: 'var(--muted)' }}>
-          {t('gf.w.pending')}: <ShortHex value={view.accused} kind="address" />
-        </p>
-      )}
-      {spinning && (
-        <div className="space-y-2 text-center">
-          <p role="status" className="text-sm font-semibold" style={{ color: 'var(--today)' }}>
-            {ready ? t('gf.w.spinning') : t('gf.w.waiting')}
-          </p>
-          {ready && !iAmAccused && data.isMember && (
-            <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void wallet.finalizeSpin(fundId, BigInt(caseId))}>
-              {t('gf.w.finalize')}
-            </button>
-          )}
-          {ready && iAmAccused && (
-            <button type="button" className="btn-ghost" disabled={wallet.busy} onClick={() => void wallet.finalizeSpin(fundId, BigInt(caseId))}>
-              {t('gf.w.finalize')}
-            </button>
-          )}
-        </div>
-      )}
-      {showResult && (
-        <div className="space-y-3 text-center">
-          <p className="display text-2xl font-bold" style={{ color: view.fine === 0n ? 'var(--paid)' : 'var(--accent)' }}>
-            {fineText}
-          </p>
-          <button type="button" className="btn-ghost inline-flex items-center gap-2" onClick={() => void share()}>
-            <Share2 className="size-4" aria-hidden /> {t('gf.w.share')}
-          </button>
-        </div>
-      )}
-      <p className="text-xs" style={{ color: 'var(--subtle)' }}>
-        {t('gf.w.note')}
-      </p>
-    </section>
+        </section>
+      </div>
+    </div>
   )
 }

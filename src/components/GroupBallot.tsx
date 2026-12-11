@@ -33,8 +33,15 @@ export function GroupBallot({ ballot, open, canVote, voted, busy, onYes, onNo, o
   const now = useNow(30)
   const deadlineMs = Number(ballot.deadline) * 1000
   const expired = open && deadlineMs <= now
+  // One block per eligible voter: green for each yes, red for each no. The gold ring marks the block that makes a majority.
+  const blocks = Math.max(0, Math.min(ballot.eligible, 40))
   return (
-    <div className="mt-2 space-y-2">
+    <div className="mt-3 space-y-2.5">
+      <div className="gf-seg" role="img" aria-label={t('gf.v.counts', { yes: ballot.yes, no: ballot.no, needed: ballot.needed, eligible: ballot.eligible })}>
+        {Array.from({ length: blocks }, (_, i) => (
+          <span key={i} data-v={i < ballot.yes ? 'yes' : i >= ballot.yes && i < ballot.yes + ballot.no ? 'no' : undefined} data-need={i === ballot.needed - 1 ? '1' : undefined} />
+        ))}
+      </div>
       <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs tabular-nums" style={{ color: 'var(--muted)' }}>
         <span>{t('gf.v.counts', { yes: ballot.yes, no: ballot.no, needed: ballot.needed, eligible: ballot.eligible })}</span>
         {open && (

@@ -1010,3 +1010,69 @@ body {
     transition: none;
   }
 }
+
+/* Group fund (Quỹ nhóm): the page reuses the sw-* layout rules above; only the tab bar and the vote bar are new. */
+@layer components {
+  .gf-tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 4px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    scrollbar-width: none;
+  }
+  .gf-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .gf-tab {
+    display: inline-flex;
+    min-height: 44px;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    border-radius: 14px;
+    padding: 0 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .gf-tab:hover {
+    background: var(--surface-muted);
+  }
+  .gf-tab[aria-selected='true'] {
+    background: var(--accent-gradient);
+    color: var(--on-accent);
+  }
+  .gf-tab:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  /* The vote bar: one block per eligible voter; filled for yes, outlined for no. */
+  .gf-seg {
+    display: flex;
+    gap: 3px;
+    height: 8px;
+  }
+  .gf-seg > span {
+    flex: 1 1 0%;
+    min-width: 0;
+    border-radius: 999px;
+    background: var(--surface-muted);
+    border: 1px solid var(--border);
+  }
+  .gf-seg > span[data-v='yes'] {
+    background: var(--paid);
+    border-color: var(--paid);
+  }
+  .gf-seg > span[data-v='no'] {
+    background: var(--danger);
+    border-color: var(--danger);
+  }
+  .gf-seg > span[data-need='1'] {
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+}

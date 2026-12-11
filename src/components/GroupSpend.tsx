@@ -1,11 +1,13 @@
 import { useState } from 'react'
-import { Plus } from 'lucide-react'
+import { Ban, CheckCircle2, Clock, HandCoins, Info, Plus, Wallet, XCircle } from 'lucide-react'
 import { isAddress } from 'viem'
 import { AmountField } from '@/components/AmountField'
 import { GroupBallot } from '@/components/GroupBallot'
+import { GroupEmpty, GroupTitle } from '@/components/GroupUi'
 import { ShortHex } from '@/components/ShortHex'
 import { GROUP_ADDRESS } from '@/hooks/useGroupEvents'
 import { useMoney } from '@/hooks/useMoney'
+import { MASKED, useHideBalance } from '@/lib/prefs'
 import type { GroupFundData, GroupWallet } from '@/hooks/useGroupFund'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
@@ -26,6 +28,7 @@ const field = 'inner mt-1 min-h-[48px] w-full bg-transparent px-3 text-base outl
 export function GroupSpend({ fundId, data, wallet, texts }: Props) {
   const { t } = useI18n()
   const money = useMoney()
+  const { hidden } = useHideBalance()
   const unit = money.showVnd ? 'VND' : 'USDC'
   const fund = data.fund
   const [open, setOpen] = useState(false)
@@ -59,111 +62,141 @@ export function GroupSpend({ fundId, data, wallet, texts }: Props) {
     }
   }
 
-  return (
-    <section className="card p-5 sm:p-6" aria-label={t('gf.s.title')}>
-      <div className="flex items-center justify-between gap-2">
-        <h3 className="label">{t('gf.s.title')}</h3>
-        {canAct && (
-          <button type="button" className="inline-flex min-h-[44px] items-center gap-1 px-2 text-sm font-semibold" style={{ color: 'var(--link)' }} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-            <Plus className="size-4" aria-hidden /> {t('gf.s.new')}
-          </button>
-        )}
-      </div>
-      <p className="mt-1 text-xs" style={{ color: 'var(--muted)' }}>
-        {t('gf.s.intro')}
-      </p>
-      {inDebt && data.isMember && (
-        <p role="alert" className="mt-2 text-sm" style={{ color: 'var(--danger)' }}>
-          {t('gf.s.debt')}
-        </p>
-      )}
+  const STATUS_VIEW = {
+    [SPEND_STATUS.Pending]: { Icon: Clock, color: 'var(--pending)' },
+    [SPEND_STATUS.Executed]: { Icon: CheckCircle2, color: 'var(--paid)' },
+    [SPEND_STATUS.Rejected]: { Icon: XCircle, color: 'var(--danger)' },
+    [SPEND_STATUS.Cancelled]: { Icon: Ban, color: 'var(--muted)' },
+  } as const
 
-      {open && canAct && (
-        <div className="inner mt-3 space-y-3 p-3">
-          <label className="block">
-            <span className="label">{t('gf.s.to')}</span>
-            <input value={to} onChange={(e) => setTo(e.target.value.trim())} placeholder="0x..." spellCheck={false} className={`${field} font-mono text-sm`} style={{ color: 'var(--ink)' }} />
-          </label>
-          <AmountField label={t('gf.s.amount')} value={amountText} onChange={setAmountText} />
-          <label className="block">
-            <span className="label">{t('gf.s.reason')}</span>
-            <textarea value={reason} onChange={(e) => setReason(e.target.value)} rows={2} placeholder={t('gf.s.reasonPh')} className={`${field} py-2 text-sm`} style={{ color: 'var(--ink)' }} />
-            <span className="mt-1 block text-right text-xs tabular-nums" style={{ color: reasonLen > MAX_TEXT_BYTES ? 'var(--danger)' : 'var(--subtle)' }}>
-              {reasonLen}/{MAX_TEXT_BYTES}
-            </span>
-          </label>
-          {touched && error && (
-            <p role="alert" className="text-sm" style={{ color: 'var(--danger)' }}>
-              {error}
+  return (
+    <div className="sw-grid">
+      <div className="sw-col sw-left">
+        <section className="card sw-o2 p-5 sm:p-6" aria-label={t('gf.s.title')}>
+          <GroupTitle icon={HandCoins} aside={<span className="chip tabular-nums">{t('gf.s.count', { n: data.totals.spends })}</span>}>
+            {t('gf.s.title')}
+          </GroupTitle>
+          {data.spends.length === 0 ? (
+            <div className="mt-4">
+              <GroupEmpty icon={HandCoins}>{t('gf.s.empty')}</GroupEmpty>
+            </div>
+          ) : (
+            <ul className="mt-4 space-y-3" role="list">
+              {data.spends.map(({ id, view }) => {
+                if (!view) return null
+                const pending = view.status === SPEND_STATUS.Pending
+                const ready = pending && view.ballot.yes >= view.ballot.needed
+                const mine = view.proposer.toLowerCase() === me
+                const { Icon, color } = STATUS_VIEW[view.status as 0 | 1 | 2 | 3] ?? STATUS_VIEW[0]
+                return (
+                  <li key={id} className="inner p-4">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <p className="display text-xl font-bold tabular-nums">{money.both(view.amount)}</p>
+                      <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-bold" style={{ color, background: 'var(--surface-muted)', border: `1px solid ${color}` }}>
+                        <Icon className="size-3.5" aria-hidden /> {t(`gf.s.status.${view.status}` as MessageKey)}
+                      </span>
+                    </div>
+                    <p className="mt-1 flex flex-wrap items-center gap-x-2 text-xs" style={{ color: 'var(--muted)' }}>
+                      → <ShortHex value={view.recipient} kind="address" />
+                    </p>
+                    {texts.reasons.get(id) && (
+                      <p className="mt-2 break-words rounded-xl p-3 text-sm" style={{ color: 'var(--ink-2)', background: 'var(--surface-muted)' }}>
+                        {texts.reasons.get(id)}
+                      </p>
+                    )}
+                    <GroupBallot
+                      ballot={view.ballot}
+                      open={pending}
+                      canVote={canAct}
+                      voted={texts.votedSpends.has(id)}
+                      busy={wallet.busy}
+                      onYes={() => void wallet.voteSpend(fundId, BigInt(id), true)}
+                      onNo={() => void wallet.voteSpend(fundId, BigInt(id), false)}
+                      onClose={() => void wallet.closeExpired(fundId, VOTE_KIND.Spend, BigInt(id))}
+                    />
+                    {pending && (
+                      <div className="mt-2 flex flex-wrap items-center gap-2">
+                        {ready && data.isMember && fund.status === FUND_STATUS.Open && (
+                          <button type="button" className="btn-primary !w-auto px-5" disabled={wallet.busy} onClick={() => void wallet.executeSpend(fundId, BigInt(id))}>
+                            {t('gf.s.execute')}
+                          </button>
+                        )}
+                        {mine && (
+                          <button type="button" className="btn-ghost" disabled={wallet.busy} onClick={() => void wallet.cancelSpend(fundId, BigInt(id))}>
+                            {t('gf.s.cancel')}
+                          </button>
+                        )}
+                        {ready && (
+                          <span className="text-xs font-semibold" style={{ color: 'var(--paid)' }}>
+                            {t('gf.s.ready')}
+                          </span>
+                        )}
+                      </div>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+          )}
+        </section>
+      </div>
+
+      <div className="sw-col sw-right">
+        <section className="card sw-o1 space-y-4 p-5 sm:p-6" aria-label={t('gf.s.formTitle')}>
+          <GroupTitle icon={Wallet}>{t('gf.s.available')}</GroupTitle>
+          <div>
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <span className="display text-3xl font-bold leading-none tabular-nums">{hidden ? MASKED : money.num(total)}</span>
+              <span className="text-sm font-semibold" style={{ color: 'var(--accent)' }}>
+                USDC
+              </span>
+            </div>
+            {money.showVnd && (
+              <p className="mt-1 text-sm font-semibold tabular-nums" style={{ color: 'var(--ink-2)' }}>
+                ≈ {hidden ? MASKED : (money.vndOf(total) ?? '...')}
+              </p>
+            )}
+          </div>
+          <p className="flex items-start gap-2 text-pretty text-xs" style={{ color: 'var(--muted)' }}>
+            <Info className="mt-0.5 size-3.5 shrink-0" aria-hidden /> {t('gf.s.intro')}
+          </p>
+          {inDebt && data.isMember && (
+            <p role="alert" className="rounded-xl p-3 text-sm" style={{ color: 'var(--danger)', background: 'var(--danger-bg)' }}>
+              {t('gf.s.debt')}
             </p>
           )}
-          <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void submit()}>
-            {t('gf.s.submit')}
-          </button>
-        </div>
-      )}
+          {canAct && (
+            <button type="button" className={open ? 'btn-ghost w-full' : 'btn-primary'} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+              <Plus className="size-4" aria-hidden /> {t('gf.s.new')}
+            </button>
+          )}
 
-      {data.spends.length === 0 ? (
-        <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>
-          {t('gf.s.empty')}
-        </p>
-      ) : (
-        <ul className="mt-3 space-y-3" role="list">
-          {data.spends.map(({ id, view }) => {
-            if (!view) return null
-            const pending = view.status === SPEND_STATUS.Pending
-            const ready = pending && view.ballot.yes >= view.ballot.needed
-            const mine = view.proposer.toLowerCase() === me
-            return (
-              <li key={id} className="inner p-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="font-semibold tabular-nums">{money.both(view.amount)}</p>
-                  <span className="rounded-full px-2.5 py-0.5 text-xs font-bold" style={{ background: 'var(--surface-muted)', color: view.status === SPEND_STATUS.Executed ? 'var(--paid)' : pending ? 'var(--pending)' : 'var(--muted)' }}>
-                    {t(`gf.s.status.${view.status}` as MessageKey)}
-                  </span>
-                </div>
-                <p className="mt-1 flex flex-wrap items-center gap-x-2 text-xs" style={{ color: 'var(--muted)' }}>
-                  → <ShortHex value={view.recipient} kind="address" />
+          {open && canAct && (
+            <div className="inner space-y-4 p-4">
+              <label className="block">
+                <span className="label">{t('gf.s.to')}</span>
+                <input value={to} onChange={(e) => setTo(e.target.value.trim())} placeholder="0x..." spellCheck={false} className={`${field} font-mono text-sm`} style={{ color: 'var(--ink)' }} />
+              </label>
+              <AmountField label={t('gf.s.amount')} value={amountText} onChange={setAmountText} />
+              <label className="block">
+                <span className="label">{t('gf.s.reason')}</span>
+                <textarea value={reason} onChange={(e) => setReason(e.target.value)} rows={3} placeholder={t('gf.s.reasonPh')} className={`${field} py-2 text-sm`} style={{ color: 'var(--ink)' }} />
+                <span className="mt-1 block text-right text-xs tabular-nums" style={{ color: reasonLen > MAX_TEXT_BYTES ? 'var(--danger)' : 'var(--subtle)' }}>
+                  {reasonLen}/{MAX_TEXT_BYTES}
+                </span>
+              </label>
+              {touched && error && (
+                <p role="alert" className="rounded-xl p-3 text-sm" style={{ color: 'var(--danger)', background: 'var(--danger-bg)' }}>
+                  {error}
                 </p>
-                {texts.reasons.get(id) && (
-                  <p className="mt-1 break-words text-sm" style={{ color: 'var(--ink-2)' }}>
-                    {texts.reasons.get(id)}
-                  </p>
-                )}
-                <GroupBallot
-                  ballot={view.ballot}
-                  open={pending}
-                  canVote={canAct}
-                  voted={texts.votedSpends.has(id)}
-                  busy={wallet.busy}
-                  onYes={() => void wallet.voteSpend(fundId, BigInt(id), true)}
-                  onNo={() => void wallet.voteSpend(fundId, BigInt(id), false)}
-                  onClose={() => void wallet.closeExpired(fundId, VOTE_KIND.Spend, BigInt(id))}
-                />
-                {pending && (
-                  <div className="mt-2 flex flex-wrap items-center gap-2">
-                    {ready && data.isMember && fund.status === FUND_STATUS.Open && (
-                      <button type="button" className="btn-primary !w-auto px-5" disabled={wallet.busy} onClick={() => void wallet.executeSpend(fundId, BigInt(id))}>
-                        {t('gf.s.execute')}
-                      </button>
-                    )}
-                    {mine && (
-                      <button type="button" className="btn-ghost" disabled={wallet.busy} onClick={() => void wallet.cancelSpend(fundId, BigInt(id))}>
-                        {t('gf.s.cancel')}
-                      </button>
-                    )}
-                    {ready && (
-                      <span className="text-xs" style={{ color: 'var(--paid)' }}>
-                        {t('gf.s.ready')}
-                      </span>
-                    )}
-                  </div>
-                )}
-              </li>
-            )
-          })}
-        </ul>
-      )}
-    </section>
+              )}
+              <button type="button" className="btn-primary" disabled={wallet.busy} onClick={() => void submit()}>
+                {t('gf.s.submit')}
+              </button>
+            </div>
+          )}
+        </section>
+      </div>
+    </div>
   )
 }

@@ -1,5 +1,6 @@
-import { BadgeCheck, Crown, Skull } from 'lucide-react'
+import { BadgeCheck, Crown, Gavel, Loader2, ReceiptText, RefreshCw, Scale, Skull, Trophy } from 'lucide-react'
 import { FriendlyTime } from '@/components/FriendlyTime'
+import { GroupEmpty, GroupTitle } from '@/components/GroupUi'
 import { MemberIdentity } from '@/components/MemberIdentity'
 import type { GroupEvents } from '@/hooks/useGroupEvents'
 import { useGroupIdentities } from '@/hooks/useGroupIdentity'
@@ -37,6 +38,8 @@ export function GroupHall({ fundId, me, data, texts, events }: Props) {
   const ruleName = (id: number) => DEMO_RULE_NAMES[id] ?? texts.rules.get(id)?.name ?? `#${id}`
   const nameOf = (view: MemberView) => view.identity?.name ?? short(view.address)
   const empty = hall.history.length === 0
+  // When the history could not be read and nothing is cached, the page must not claim that nobody was ever fined.
+  const unreadable = Boolean(events.error) && events.events.length === 0
 
   return (
     <div className="space-y-5">
@@ -45,94 +48,134 @@ export function GroupHall({ fundId, me, data, texts, events }: Props) {
           {t('gi.demoBanner')}
         </p>
       )}
-      {empty ? (
-        <section className="card p-5 sm:p-6">
-          <h3 className="label">{t('gf.h.title')}</h3>
-          <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>
-            {events.scanning && events.events.length === 0 ? t('gf.h.loading') : t('gf.h.empty')}
+      {events.error && (
+        <div role="alert" className="flex flex-wrap items-center gap-3 rounded-xl p-3 text-sm" style={{ color: 'var(--danger)', background: 'var(--danger-bg)' }}>
+          <span className="min-w-0 flex-1">{t('sv.h.error')}</span>
+          <button type="button" className="btn-ghost inline-flex items-center gap-1" onClick={() => void events.refresh()}>
+            <RefreshCw className="size-4" aria-hidden /> {t('sv.h.retry')}
+          </button>
+        </div>
+      )}
+      {events.scanning && events.progress && events.progress.total > 0 && (
+        <div role="status" className="card p-4">
+          <p className="flex items-center gap-2 text-sm" style={{ color: 'var(--muted)' }}>
+            <Loader2 className="size-4 animate-spin" aria-hidden /> {t('sv.h.loading', { done: events.progress.done.toLocaleString(), total: events.progress.total.toLocaleString() })}
           </p>
+          <div className="sw-track mt-2" aria-hidden>
+            <div className="sw-fill" style={{ width: `${Math.min(100, (events.progress.done / events.progress.total) * 100)}%` }} />
+          </div>
+        </div>
+      )}
+      {unreadable ? null : empty ? (
+        <section className="card space-y-4 p-5 sm:p-6">
+          <GroupTitle icon={Trophy}>{t('gf.h.title')}</GroupTitle>
+          {events.scanning && events.events.length === 0 ? (
+            <ul className="space-y-3" aria-hidden>
+              {[0, 1, 2].map((i) => (
+                <li key={i} className="inner h-16 motion-safe:animate-pulse" style={{ opacity: 1 - i * 0.22 }} />
+              ))}
+            </ul>
+          ) : (
+            <GroupEmpty icon={ReceiptText}>{t('gf.h.empty')}</GroupEmpty>
+          )}
+          {events.scanning && events.events.length === 0 && <p className="text-sm" style={{ color: 'var(--muted)' }}>{t('gf.h.loading')}</p>}
           {hall.goldList.length > 0 && <GoldList members={hall.goldList} title={t('gf.h.gold')} resolve={resolve} />}
         </section>
       ) : (
-        <>
-          {hall.blacklist[0] && hall.kingRule !== undefined && (
-            <section className="card flex items-center gap-3 p-5" aria-label={t('gf.h.title')}>
-              <Crown className="size-8 shrink-0" style={{ color: 'var(--accent)' }} aria-hidden />
-              <p className="display text-lg font-bold">{t('gf.h.king', { rule: ruleName(hall.kingRule), who: nameOf(resolve(hall.blacklist[0].member)) })}</p>
+        <div className="sw-grid">
+          <div className="sw-col sw-left">
+            <section className="card sw-o5 p-5 sm:p-6" aria-label={t('gf.h.history')}>
+              <GroupTitle icon={ReceiptText} aside={<span className="chip tabular-nums">{hall.history.length}</span>}>
+                {t('gf.h.history')}
+              </GroupTitle>
+              <ul className="sw-timeline mt-4 space-y-3" role="list">
+                {hall.history.map((r) => {
+                  const color = r.waived ? 'var(--paid)' : 'var(--danger)'
+                  const Icon = r.waived ? BadgeCheck : Gavel
+                  return (
+                    <li key={`${r.caseId}-${r.ts}`} className="inner flex items-start gap-3 p-3">
+                      <span className="flex size-9 shrink-0 items-center justify-center rounded-full" style={{ color, background: `color-mix(in srgb, ${color} 16%, transparent)`, border: `1px solid color-mix(in srgb, ${color} 45%, transparent)` }}>
+                        <Icon className="size-4" aria-hidden />
+                      </span>
+                      <div className="min-w-0 flex-1 text-sm">
+                        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                          <span className="min-w-0 font-semibold">
+                            <MemberIdentity view={resolve(r.accused)} size={28} /> · {ruleName(r.ruleId)}
+                          </span>
+                          <span className="font-bold tabular-nums" style={{ color }}>
+                            {r.waived ? t('gf.k.waived') : money.both(r.fine)}
+                          </span>
+                        </div>
+                        {r.reason && (
+                          <p className="mt-1 break-words" style={{ color: 'var(--ink-2)' }}>
+                            “{r.reason}”
+                          </p>
+                        )}
+                        <p className="mt-1 text-xs" style={{ color: 'var(--subtle)' }}>
+                          <FriendlyTime at={r.ts * 1000} />
+                        </p>
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
             </section>
-          )}
+          </div>
 
-          <section className="card p-5 sm:p-6" aria-label={t('gf.h.black')}>
-            <h3 className="label flex items-center gap-2">
-              <Skull className="size-4" style={{ color: 'var(--danger)' }} aria-hidden /> {t('gf.h.black')}
-            </h3>
-            <ol className="mt-3 space-y-2" role="list">
-              {hall.blacklist.map((m, i) => (
-                <li key={m.member} className="inner flex items-center justify-between gap-3 p-3">
-                  <span className="flex items-center gap-2 font-semibold">
-                    <span className="grid size-7 place-items-center rounded-full text-xs font-bold" style={{ background: 'var(--surface-muted)' }}>
-                      {i + 1}
-                    </span>
-                    <MemberIdentity view={resolve(m.member)} size={32} />
-                  </span>
-                  <span className="text-sm tabular-nums" style={{ color: 'var(--danger)' }}>
-                    {t('gf.h.fines', { n: m.fines, amount: money.both(m.total) })}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </section>
-
-          <section className="card p-5 sm:p-6" aria-label={t('gf.h.gold')}>
-            {hall.goldList.length > 0 ? (
-              <GoldList members={hall.goldList} title={t('gf.h.gold')} resolve={resolve} />
-            ) : (
-              <p className="text-sm" style={{ color: 'var(--muted)' }}>
-                {t('gf.h.noGold')}
-              </p>
+          <div className="sw-col sw-right">
+            {hall.blacklist[0] && hall.kingRule !== undefined && (
+              <section className="card-hero sw-o1 flex items-center gap-3 p-5" aria-label={t('gf.h.title')}>
+                <Crown className="size-8 shrink-0" style={{ color: 'var(--accent)' }} aria-hidden />
+                <p className="display text-lg font-bold">{t('gf.h.king', { rule: ruleName(hall.kingRule), who: nameOf(resolve(hall.blacklist[0].member)) })}</p>
+              </section>
             )}
-          </section>
 
-          <section className="card p-5 sm:p-6" aria-label={t('gf.h.perRule')}>
-            <h3 className="label">{t('gf.h.perRule')}</h3>
-            <ul className="mt-3 space-y-2" role="list">
-              {hall.perRule.map((r) => (
-                <li key={r.ruleId} className="inner flex items-center justify-between gap-3 p-3 text-sm">
-                  <span className="font-semibold">{ruleName(r.ruleId)}</span>
-                  <span className="tabular-nums" style={{ color: 'var(--ink-2)' }}>
-                    {t('gf.h.fines', { n: r.count, amount: money.both(r.total) })}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </section>
+            <section className="card sw-o2 p-5 sm:p-6" aria-label={t('gf.h.black')}>
+              <GroupTitle icon={Skull} color="var(--danger)">
+                {t('gf.h.black')}
+              </GroupTitle>
+              <ol className="mt-3 space-y-2" role="list">
+                {hall.blacklist.map((m, i) => (
+                  <li key={m.member} className="inner flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-3">
+                    <span className="flex items-center gap-2 font-semibold">
+                      <span className="grid size-7 place-items-center rounded-full text-xs font-bold tabular-nums" style={{ background: 'var(--surface-muted)' }}>
+                        {i + 1}
+                      </span>
+                      <MemberIdentity view={resolve(m.member)} size={32} />
+                    </span>
+                    <span className="text-sm tabular-nums" style={{ color: 'var(--danger)' }}>
+                      {t('gf.h.fines', { n: m.fines, amount: money.both(m.total) })}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </section>
 
-          <section className="card p-5 sm:p-6" aria-label={t('gf.h.history')}>
-            <h3 className="label">{t('gf.h.history')}</h3>
-            <ul className="mt-3 space-y-2" role="list">
-              {hall.history.map((r) => (
-                <li key={`${r.caseId}-${r.ts}`} className="inner p-3 text-sm">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="font-semibold">
-                      <MemberIdentity view={resolve(r.accused)} size={28} /> · {ruleName(r.ruleId)}
+            <section className="card sw-o3 p-5 sm:p-6" aria-label={t('gf.h.gold')}>
+              {hall.goldList.length > 0 ? (
+                <GoldList members={hall.goldList} title={t('gf.h.gold')} resolve={resolve} />
+              ) : (
+                <p className="text-sm" style={{ color: 'var(--muted)' }}>
+                  {t('gf.h.noGold')}
+                </p>
+              )}
+            </section>
+
+            <section className="card sw-o4 p-5 sm:p-6" aria-label={t('gf.h.perRule')}>
+              <GroupTitle icon={Scale}>{t('gf.h.perRule')}</GroupTitle>
+              <ul className="mt-3 space-y-2" role="list">
+                {hall.perRule.map((r) => (
+                  <li key={r.ruleId} className="inner flex flex-wrap items-center justify-between gap-x-3 gap-y-1 p-3 text-sm">
+                    <span className="font-semibold">{ruleName(r.ruleId)}</span>
+                    <span className="tabular-nums" style={{ color: 'var(--ink-2)' }}>
+                      {t('gf.h.fines', { n: r.count, amount: money.both(r.total) })}
                     </span>
-                    <span className="font-bold tabular-nums" style={{ color: r.waived ? 'var(--paid)' : 'var(--danger)' }}>
-                      {r.waived ? t('gf.k.waived') : money.both(r.fine)}
-                    </span>
-                  </div>
-                  {r.reason && (
-                    <p className="mt-1 break-words" style={{ color: 'var(--ink-2)' }}>
-                      “{r.reason}”
-                    </p>
-                  )}
-                  <p className="mt-1 text-xs" style={{ color: 'var(--subtle)' }}>
-                    <FriendlyTime at={r.ts * 1000} />
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </section>
-        </>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </div>
+        </div>
       )}
     </div>
   )
