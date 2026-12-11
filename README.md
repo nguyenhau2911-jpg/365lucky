@@ -83,7 +83,7 @@ Notifications use one system: they appear at the top of the screen (at most thre
 
 ## Shared wallets
 
-The Ví chung page lets 2 to 5 people keep a USDC wallet together with a goal. Any member can deposit. Money leaves only through a proposal that reaches the signature threshold (for example 2 of 3), and a proposal expires after 7 days. Adding or removing a member and changing the threshold also need enough signatures. The contract is upgradeable by its owner after a 2-day notice, so only test money belongs in it.
+The Ví chung page opens with an overview (total held, number of wallets and people, goals reached), then one card per wallet with its balance, progress to the goal, members and signature rule. Creating a wallet is a short three-step form with a review panel. Inside a wallet you see the members and their share of the deposits, the deposit form, the proposals (with a signature progress bar and an All, Open, Closed filter) and a timeline of everything that happened. The page lets 2 to 5 people keep a USDC wallet together with a goal. Any member can deposit. Money leaves only through a proposal that reaches the signature threshold (for example 2 of 3), and a proposal expires after 7 days. Adding or removing a member and changing the threshold also need enough signatures. The contract is upgradeable by its owner after a 2-day notice, so only test money belongs in it.
 
 ## Profile
 

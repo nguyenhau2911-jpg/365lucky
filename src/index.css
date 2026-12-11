@@ -872,3 +872,141 @@ body {
     animation: none !important;
   }
 }
+
+/*
+ * Shared wallets (Ví chung). One column on a phone, in the order of the numbered classes. From 944px of room two columns of 7 and 5
+ * of 12 (the same split as the Savings and Splurge pages), then the history across the full width.
+ */
+@layer components {
+  .sw-grid {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sw-grid > *,
+  .sw-col > * {
+    min-width: 0;
+  }
+  .sw-col {
+    display: contents;
+  }
+  .sw-o1 {
+    order: 1;
+  }
+  .sw-o2 {
+    order: 2;
+  }
+  .sw-o3 {
+    order: 3;
+  }
+  .sw-o4 {
+    order: 4;
+  }
+  .sw-o5 {
+    order: 5;
+  }
+  .sw-o6 {
+    order: 6;
+  }
+  @container page (min-width: 944px) {
+    .sw-grid {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+    .sw-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      grid-row: 1;
+    }
+    .sw-left {
+      grid-column: 1 / span 7;
+    }
+    .sw-right {
+      grid-column: 8 / span 5;
+    }
+    .sw-row2 {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    .sw-row3 {
+      grid-column: 1 / -1;
+      grid-row: 3;
+    }
+    .sw-stretch {
+      align-self: stretch;
+    }
+    .sw-sticky {
+      position: sticky;
+      top: 1rem;
+    }
+  }
+  /* The wallet cards: one column, two when the area is 640px wide, three from 1000px. */
+  .sw-cards-shell {
+    container-type: inline-size;
+    container-name: swc;
+  }
+  .sw-cards {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @container swc (min-width: 640px) {
+    .sw-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @container swc (min-width: 1000px) {
+    .sw-cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .sw-card-btn {
+    transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .sw-card-btn:hover {
+    border-color: var(--accent);
+    background: var(--surface-muted);
+  }
+  .sw-card-btn:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .sw-track {
+    height: 8px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--surface-muted);
+    border: 1px solid var(--border);
+  }
+  .sw-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+  .sw-fill[data-done='1'] {
+    background: var(--paid);
+  }
+  /* The activity list: a thin line joins the icons so the order in time reads at a glance. */
+  .sw-timeline {
+    position: relative;
+  }
+  .sw-timeline > li {
+    position: relative;
+  }
+  .sw-timeline > li:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 29px;
+    top: 52px;
+    bottom: -12px;
+    width: 2px;
+    background: var(--border);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-card-btn {
+    transition: none;
+  }
+}

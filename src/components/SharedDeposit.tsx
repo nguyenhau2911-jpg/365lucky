@@ -1,14 +1,16 @@
 import { useState } from 'react'
-import { Check, ShieldCheck } from 'lucide-react'
+import { ArrowDownToLine, Check, ShieldCheck, Wallet } from 'lucide-react'
 import { useMoney } from '@/hooks/useMoney'
 import type { SharedWallets } from '@/hooks/useSharedWallets'
 import { useI18n } from '@/i18n'
+import { MASKED, useHideBalance } from '@/lib/prefs'
 import { amountTextToRaw } from '@/lib/sharedVault'
 
 /** Deposit USDC into one shared wallet: allow exactly the amount, then deposit. Members only. */
 export function SharedDeposit({ vaultId, wallets }: { vaultId: bigint; wallets: SharedWallets }) {
   const { t } = useI18n()
   const money = useMoney()
+  const { hidden } = useHideBalance()
   const [text, setText] = useState('')
   const [touched, setTouched] = useState(false)
 
@@ -30,42 +32,72 @@ export function SharedDeposit({ vaultId, wallets }: { vaultId: bigint; wallets: 
   }
 
   return (
-    <section className="card space-y-3 p-5 sm:p-6" aria-label={t('sv.dep.title')}>
-      <h3 className="label">{t('sv.dep.title')}</h3>
+    <section className="card space-y-4 p-5 sm:p-6" aria-label={t('sv.dep.title')}>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="label flex items-center gap-2">
+          <ArrowDownToLine className="size-4 shrink-0" style={{ color: 'var(--accent)' }} aria-hidden /> {t('sv.dep.title')}
+        </h3>
+        <span className="chip tabular-nums">
+          <Wallet className="size-3.5 shrink-0" aria-hidden />
+          {t('sw.dep.balance')}
+          <span className="font-bold" style={{ color: 'var(--ink)' }}>
+            {hidden ? `${MASKED} USDC` : wallets.walletBalance === undefined ? '...' : money.usdc(wallets.walletBalance)}
+          </span>
+        </span>
+      </div>
+
       <label className="block">
         <span className="label">{unit === 'VND' ? t('sv.dep.amountVnd') : t('sv.dep.amountUsdc')}</span>
-        <input
-          inputMode={unit === 'VND' ? 'numeric' : 'decimal'}
-          value={unit === 'VND' && text ? Number(text).toLocaleString('vi-VN') : text}
-          onChange={(e) => setText(unit === 'VND' ? e.target.value.replace(/\D/g, '').slice(0, 12) : e.target.value.replace(/[^\d.,]/g, '').slice(0, 16))}
-          placeholder={unit === 'VND' ? '100.000' : '5'}
-          className="inner mt-1 min-h-[48px] w-full bg-transparent px-3 text-base font-semibold tabular-nums outline-none"
-          style={{ color: 'var(--ink)' }}
-        />
+        <span className="inner mt-1 flex min-h-[56px] items-center gap-2 px-3">
+          <input
+            inputMode={unit === 'VND' ? 'numeric' : 'decimal'}
+            value={unit === 'VND' && text ? Number(text).toLocaleString('vi-VN') : text}
+            onChange={(e) => setText(unit === 'VND' ? e.target.value.replace(/\D/g, '').slice(0, 12) : e.target.value.replace(/[^\d.,]/g, '').slice(0, 16))}
+            placeholder={unit === 'VND' ? '100.000' : '5'}
+            className="display min-h-[52px] min-w-0 flex-1 bg-transparent text-2xl font-bold tabular-nums outline-none"
+            style={{ color: 'var(--ink)' }}
+          />
+          <span className="shrink-0 text-sm font-semibold" style={{ color: 'var(--accent)' }}>
+            {unit === 'VND' ? 'VND' : 'USDC'}
+          </span>
+        </span>
         {unit === 'VND' && raw !== null && (
           <span className="mt-1 block text-sm font-semibold tabular-nums" style={{ color: 'var(--ink-2)' }}>
             ≈ {money.usdc(raw, true)}
           </span>
         )}
       </label>
-      {raw !== null && (
+
+      {raw === null ? (
+        <p className="text-pretty text-xs" style={{ color: 'var(--muted)' }}>
+          {t('sw.dep.hint')}
+        </p>
+      ) : (
         <>
-          <ol className="inner flex items-center gap-2 p-3 text-xs font-semibold" aria-label={t('sv.dep.title')}>
-            <li className="inline-flex items-center gap-1.5" style={{ color: needsAllow ? 'var(--ink)' : 'var(--paid)' }}>
-              {needsAllow ? null : <Check className="size-4" aria-hidden />} {t('sv.dep.step1')}
+          <ol className="grid grid-cols-2 gap-2 text-xs font-semibold" aria-label={t('sv.dep.title')}>
+            <li
+              className="inner flex min-h-[44px] items-center gap-1.5 px-3 py-2"
+              aria-current={needsAllow ? 'step' : undefined}
+              style={{ color: needsAllow ? 'var(--ink)' : 'var(--paid)', borderColor: needsAllow ? 'var(--accent)' : undefined }}
+            >
+              {needsAllow ? null : <Check className="size-4 shrink-0" aria-hidden />}
+              <span className="min-w-0 break-words">{needsAllow ? t('sv.dep.step1') : t('sw.dep.done')}</span>
             </li>
-            <li aria-hidden style={{ color: 'var(--subtle)' }}>
-              →
+            <li
+              className="inner flex min-h-[44px] items-center gap-1.5 px-3 py-2"
+              aria-current={needsAllow ? undefined : 'step'}
+              style={{ color: needsAllow ? 'var(--subtle)' : 'var(--ink)', borderColor: needsAllow ? undefined : 'var(--accent)' }}
+            >
+              <span className="min-w-0 break-words">{t('sv.dep.step2')}</span>
             </li>
-            <li style={{ color: needsAllow ? 'var(--subtle)' : 'var(--ink)' }}>{t('sv.dep.step2')}</li>
           </ol>
-          <p className="flex items-start gap-2 text-xs" style={{ color: 'var(--muted)' }}>
+          <p className="flex items-start gap-2 text-pretty text-xs" style={{ color: 'var(--muted)' }}>
             <ShieldCheck className="mt-0.5 size-4 shrink-0" style={{ color: 'var(--paid)' }} aria-hidden /> {t('sv.dep.only', { amount: money.usdc(raw, true) })}
           </p>
         </>
       )}
       {touched && error && (
-        <p role="alert" className="text-sm" style={{ color: 'var(--danger)' }}>
+        <p role="alert" className="rounded-xl p-3 text-sm" style={{ color: 'var(--danger)', background: 'var(--danger-bg)' }}>
           {error}
         </p>
       )}

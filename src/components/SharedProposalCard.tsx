@@ -1,4 +1,4 @@
-import { BadgeCheck, CheckCircle2, Clock, TimerOff, XCircle, type LucideIcon } from 'lucide-react'
+import { ArrowUpFromLine, BadgeCheck, CheckCircle2, Clock, SlidersHorizontal, TimerOff, UserMinus, UserPlus, XCircle, type LucideIcon } from 'lucide-react'
 import { useAccount, useReadContract } from 'wagmi'
 import { sharedSavingsAbi } from '@/abi/sharedSavings'
 import { FriendlyTime } from '@/components/FriendlyTime'
@@ -17,6 +17,14 @@ const STATE: Record<number, { Icon: LucideIcon; color: string }> = {
   [PROPOSAL_STATE.Executed]: { Icon: BadgeCheck, color: 'var(--paid)' },
   [PROPOSAL_STATE.Cancelled]: { Icon: XCircle, color: 'var(--danger)' },
   [PROPOSAL_STATE.Expired]: { Icon: TimerOff, color: 'var(--muted)' },
+}
+
+/** The icon of what a proposal asks for (display only). */
+const KIND_ICON: Record<number, LucideIcon> = {
+  [KIND.Withdraw]: ArrowUpFromLine,
+  [KIND.AddMember]: UserPlus,
+  [KIND.RemoveMember]: UserMinus,
+  [KIND.SetThreshold]: SlidersHorizontal,
 }
 
 interface Props {
@@ -55,27 +63,64 @@ export function SharedProposalCard({ vaultId, proposal, vault, wallets }: Props)
         ? t('sv.p.desc.3', { k: p.newThreshold })
         : t(kind === KIND.AddMember ? 'sv.p.desc.1' : 'sv.p.desc.2')
 
+  // Vote progress: one segment per signature the wallet asks for, filled for each one given so far (display only).
+  const needed = vault.threshold
+  const given = Number(p.currentApprovals)
+  const open = pending && p.state !== PROPOSAL_STATE.Expired
+  const missing = Math.max(0, needed - given)
+  const KindIcon = KIND_ICON[kind] ?? ArrowUpFromLine
+  const segColor = p.state === PROPOSAL_STATE.Cancelled ? 'var(--danger)' : p.state === PROPOSAL_STATE.Expired ? 'var(--subtle)' : p.state === PROPOSAL_STATE.Waiting ? 'var(--accent)' : 'var(--paid)'
+
   return (
-    <li className="inner p-3">
+    <li className="inner p-4" data-state={p.state}>
       <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="inline-flex min-w-0 items-center gap-2 text-xs font-semibold" style={{ color: 'var(--muted)' }}>
+          <span className="flex size-8 shrink-0 items-center justify-center rounded-full" style={{ background: 'var(--surface-muted)', color: 'var(--ink)' }}>
+            <KindIcon className="size-4" aria-hidden />
+          </span>
+          <span className="min-w-0 truncate">{t(`sv.p.kind.${kind}` as MessageKey)}</span>
+          <span className="tabular-nums" style={{ color: 'var(--subtle)' }}>
+            #{proposal.id.toString()}
+          </span>
+        </span>
         <span className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-bold" style={{ color, background: 'var(--surface-muted)', border: `1px solid ${color}` }}>
           <Icon className="size-3.5" aria-hidden /> {t(`sv.p.state.${p.state}` as MessageKey)}
         </span>
-        <span className="text-xs font-semibold tabular-nums" style={{ color: 'var(--muted)' }}>
-          #{proposal.id.toString()} · {t('sv.p.approvals', { n: p.currentApprovals, k: vault.threshold })}
-        </span>
       </div>
-      <p className="mt-2 text-sm font-semibold">{what}</p>
+
+      <p className="mt-3 break-words text-base font-semibold">{what}</p>
       <div className="mt-1 flex flex-wrap items-center gap-x-2 text-xs" style={{ color: 'var(--muted)' }}>
         {kind === KIND.Withdraw && <ShortHex value={p.to} kind="address" />}
         {(kind === KIND.AddMember || kind === KIND.RemoveMember) && <ShortHex value={p.memberArg} kind="address" />}
       </div>
       {p.reason && (
-        <p className="mt-2 break-words text-sm" style={{ color: 'var(--ink-2)' }}>
+        <p className="mt-3 break-words rounded-xl px-3 py-2 text-sm" style={{ color: 'var(--ink-2)', background: 'var(--surface-muted)' }}>
           {t('sv.p.reasonLabel')}: {p.reason}
         </p>
       )}
-      <p className="mt-2 flex flex-wrap items-center gap-x-2 text-xs" style={{ color: 'var(--subtle)' }}>
+
+      <div className="mt-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs font-semibold tabular-nums">
+          <span style={{ color: 'var(--ink-2)' }}>{t('sv.p.approvals', { n: p.currentApprovals, k: needed })}</span>
+          {open && (
+            <span style={{ color: missing === 0 ? 'var(--paid)' : 'var(--muted)' }}>{missing === 0 ? t('sw.p.enough') : t('sw.p.need', { n: missing })}</span>
+          )}
+        </div>
+        <div
+          className="mt-1.5 flex gap-1"
+          role="progressbar"
+          aria-valuemin={0}
+          aria-valuemax={needed}
+          aria-valuenow={Math.min(given, needed)}
+          aria-label={t('sv.p.approvals', { n: p.currentApprovals, k: needed })}
+        >
+          {Array.from({ length: Math.max(1, needed) }, (_, i) => (
+            <span key={i} className="h-2 min-w-0 flex-1 rounded-full" style={{ background: i < given ? segColor : 'var(--surface-muted)', border: '1px solid var(--border)' }} />
+          ))}
+        </div>
+      </div>
+
+      <p className="mt-3 flex flex-wrap items-center gap-x-2 text-xs" style={{ color: 'var(--subtle)' }}>
         <span>{t('sv.p.by')}</span>
         <ShortHex value={p.proposer} kind="address" />
         {pending && p.state !== PROPOSAL_STATE.Expired && (
