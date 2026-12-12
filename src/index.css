@@ -70,7 +70,7 @@
   --ink: #0b2545;
   --ink-2: #1b3a5f;
   --muted: #3f5f7c;
-  --subtle: #4d6d88;
+  --subtle: #456580;
   --border: rgba(11, 37, 69, 0.16);
   --border-strong: rgba(11, 37, 69, 0.5);
   --accent: #e8a91d;
@@ -422,6 +422,13 @@ body {
     border-color: transparent;
     background: linear-gradient(160deg, color-mix(in srgb, var(--pending) 82%, #fff), var(--pending));
     color: var(--on-status);
+  }
+  /* Light theme: white numbers on the paler end of the paid and pending gradients were about 4.3:1; a smaller white mix keeps them at 4.5:1 or more. */
+  [data-theme='light'] .board-cell[data-state='paid'] {
+    background: linear-gradient(160deg, color-mix(in srgb, var(--paid) 94%, #fff), var(--paid));
+  }
+  [data-theme='light'] .board-cell[data-state='pending'] {
+    background: linear-gradient(160deg, color-mix(in srgb, var(--pending) 94%, #fff), var(--pending));
   }
   .board-cell[data-large='1'] {
     border: 2px dashed var(--large);

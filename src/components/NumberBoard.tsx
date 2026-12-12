@@ -150,7 +150,7 @@ export function NumberBoard({ plan, draws, remainingSet, todayIndex, planId, use
               style={{ background: filter === id ? 'var(--accent)' : 'transparent', color: filter === id ? 'var(--on-accent)' : 'var(--ink-2)' }}
               onClick={() => setFilter(id)}
             >
-              {t(label)} <span className="tabular-nums opacity-70">{id === 'all' ? PLAN_LENGTH : id === 'used' ? usedCount : freeCount}</span>
+              {t(label)} <span className="tabular-nums opacity-80">{id === 'all' ? PLAN_LENGTH : id === 'used' ? usedCount : freeCount}</span>
             </button>
           ))}
         </div>
