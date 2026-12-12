@@ -7,8 +7,7 @@ export function TestnetBanner() {
   return (
     <div
       role="note"
-      className="sticky top-0 z-50 flex h-8 items-center justify-center gap-2 px-3 text-xs font-semibold"
-      style={{ background: 'var(--warn)', color: 'var(--on-accent)' }}
+      className="testnet-banner sticky top-0 z-50 flex h-8 items-center justify-center gap-2 px-3 text-xs font-semibold"
     >
       <FlaskConical className="size-3.5 shrink-0" aria-hidden />
       <span className="truncate">{t('banner.testnet')}</span>

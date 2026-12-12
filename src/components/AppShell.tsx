@@ -82,7 +82,7 @@ export function AppShell({ page, onNavigate, balance, phone, updating, children 
             <div className="flex min-w-0 items-center gap-2">
               <button
                 type="button"
-                className="btn-ghost !size-11 !min-h-0 !p-0"
+                className="btn-ghost !size-11 !min-h-0 !p-0 shrink-0"
                 onClick={() => setMenuOpen(true)}
                 aria-label={t('nav.menu')}
                 aria-expanded={menuOpen}

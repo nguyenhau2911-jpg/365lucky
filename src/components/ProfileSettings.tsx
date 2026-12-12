@@ -49,7 +49,7 @@ function ProfileEditor({ address }: { address: string }) {
 
   return (
     <section className="space-y-3" aria-label={t('profile.title')}>
-      <div className="label">{t('profile.title')}</div>
+      <h2 className="label">{t('profile.title')}</h2>
       <button type="button" className="inner flex min-h-[64px] w-full items-center gap-3 px-3 py-2 text-left" aria-expanded={open} aria-controls={panelId} onClick={() => setOpen((v) => !v)}>
         <ProfileChip address={address} size={44} className="flex-1" />
         <span className="shrink-0 text-xs font-semibold" style={{ color: 'var(--link)' }}>
@@ -146,7 +146,7 @@ export function ProfileSettings() {
   if (!address) {
     return (
       <section className="space-y-2" aria-label={t('profile.title')}>
-        <div className="label">{t('profile.title')}</div>
+        <h2 className="label">{t('profile.title')}</h2>
         <p className="inner flex items-center gap-2 p-3 text-sm" style={{ color: 'var(--muted)' }}>
           <UserRound className="size-4 shrink-0" aria-hidden /> {t('profile.connect')}
         </p>

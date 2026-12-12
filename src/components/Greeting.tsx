@@ -52,10 +52,13 @@ export function Greeting({ view, todayDay }: { view: SavingsView; todayDay: numb
           </p>
           {view.address && <ProfileChip address={view.address} size={32} className="min-w-0" />}
         </div>
-        <span className={`chip shrink-0 ${tone === 'mint' ? 'chip-mint' : tone === 'gold' ? 'chip-gold' : ''}`}>
-          <Icon className="size-3.5" aria-hidden />
-          {t(chip)}
-        </span>
+        {/* Until the plan has been read (still loading, or the network failed) there is no state to show; "Not started" would be a guess. */}
+        {view.plan !== undefined && (
+          <span className={`chip shrink-0 ${tone === 'mint' ? 'chip-mint' : tone === 'gold' ? 'chip-gold' : ''}`}>
+            <Icon className="size-3.5" aria-hidden />
+            {t(chip)}
+          </span>
+        )}
       </div>
       {stats.active && (
         <div className="mt-3">

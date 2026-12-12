@@ -35,12 +35,12 @@ export function ReminderSection() {
 
   return (
     <div>
-      <div className="label mb-2">{t('ics.title')}</div>
+      <h2 className="label mb-2">{t('ics.title')}</h2>
       <p className="mb-3 text-pretty text-xs" style={{ color: 'var(--muted)' }}>
         {t('ics.body')}
       </p>
       <div className="flex flex-wrap items-end gap-2">
-        <label className="min-w-0 flex-1 sm:flex-none">
+        <label className="min-w-[9.5rem] flex-1 sm:flex-none">
           <span className="label block">{t('ics.time')}</span>
           <input
             type="time"

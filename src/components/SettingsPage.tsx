@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BellRing, Timer, Dices, Moon, Sun, BookOpen } from 'lucide-react'
+import { BellRing, Timer, Dices, Moon, Sun, SunMoon, BookOpen, Globe, Coins } from 'lucide-react'
 import type { TxStatus } from '@/hooks/useSavingsTx'
 import { useI18n, type Lang } from '@/i18n'
 import { BackupSection } from '@/components/BackupSection'
@@ -42,148 +42,144 @@ function SettingsContent({ balance, busy, instantDraws, onToggleInstant, tx }: P
       ? t('settings.reminderBlocked')
       : t('settings.reminderOn')
 
+  const languages: [Lang, string, undefined][] = [
+    ['en', 'English', undefined],
+    ['vi', 'Ti\u1ebfng Vi\u1ec7t', undefined],
+  ]
+  const themes: [Theme, string, typeof Moon][] = [
+    ['dark', t('settings.themeDark'), Moon],
+    ['light', t('settings.themeLight'), Sun],
+  ]
+  const currencies: [AmountCurrency, string, undefined][] = [
+    ['USDC', 'USDC', undefined],
+    ['VND', 'VN\u0110', undefined],
+  ]
+
   return (
-    <div className="space-y-5">
-      <ProfileSettings />
+    <div className="splurge-grid">
+      <div className="splurge-col splurge-left">
+        <section className="card order-2 p-5 sm:p-6">
+          <ProfileSettings />
+        </section>
 
-      {/* Language */}
-      <div>
-        <div className="label mb-2">{t('settings.language')}</div>
-        <div className="inner grid grid-cols-2 gap-1 p-1" role="radiogroup" aria-label={t('settings.language')}>
-          {([
-            ['en', 'English'],
-            ['vi', 'Ti\u1ebfng Vi\u1ec7t'],
-          ] as [Lang, string][]).map(([code, name]) => (
-            <button
-              key={code}
-              role="radio"
-              aria-checked={lang === code}
-              onClick={() => setLang(code)}
-              className="min-h-[44px] rounded-xl text-sm font-semibold transition-colors"
-              style={{
-                background: lang === code ? 'var(--accent)' : 'transparent',
-                color: lang === code ? 'var(--on-accent)' : 'var(--ink-2)',
-              }}
-            >
-              {name}
-            </button>
-          ))}
-        </div>
+        <section className="card order-3 space-y-5 p-5 sm:p-6" aria-label={t('settings.theme')}>
+          <Segmented icon={Globe} label={t('settings.language')} value={lang} options={languages} onPick={setLang} />
+          <Segmented icon={SunMoon} label={t('settings.theme')} value={theme} options={themes} onPick={setTheme} />
+          <div>
+            <Segmented icon={Coins} label={t('settings.currency')} value={currency} options={currencies} onPick={setCurrency} />
+            <p className="mt-2 text-pretty text-xs" style={{ color: 'var(--subtle)' }}>
+              {t('settings.currencyNote')}
+            </p>
+          </div>
+        </section>
+
+        <section className="card order-4 space-y-2 p-5 sm:p-6" aria-label={t('settings.switches')}>
+          <h2 className="label mb-1">{t('settings.switches')}</h2>
+
+          <SettingRow
+            icon={Dices}
+            title={t('settings.instant')}
+            caption={instantDraws ? t('settings.instantOn') : t('settings.instantOff')}
+            checked={instantDraws}
+            onChange={onToggleInstant}
+            switchLabel={t('settings.instant')}
+            busy={instantBusy}
+          />
+          {instantDraws && (
+            <p className="px-1 text-pretty text-xs" style={{ color: 'var(--subtle)' }}>
+              {t('settings.instantHelp')}
+            </p>
+          )}
+
+          <SettingRow
+            icon={BellRing}
+            title={t('settings.reminder')}
+            caption={reminderCaption}
+            checked={reminder}
+            onChange={(next) => void toggleReminder(next)}
+            switchLabel={t('settings.reminder')}
+          />
+          {reminder && (
+            <p className="px-1 text-pretty text-xs" style={{ color: 'var(--subtle)' }}>
+              {t('settings.reminderHelp')}
+            </p>
+          )}
+
+          <SettingRow
+            icon={Timer}
+            title={t('settings.longerToasts')}
+            caption={t('settings.longerToastsHint')}
+            checked={longer}
+            onChange={setLonger}
+            switchLabel={t('settings.longerToasts')}
+          />
+        </section>
+
+        <section className="card order-5 p-5 sm:p-6">
+          <MascotSettings />
+        </section>
       </div>
 
-      {/* Appearance */}
-      <div>
-        <div className="label mb-2">{t('settings.theme')}</div>
-        <div className="inner grid grid-cols-2 gap-1 p-1" role="radiogroup" aria-label={t('settings.theme')}>
-          {([
-            ['dark', t('settings.themeDark'), Moon],
-            ['light', t('settings.themeLight'), Sun],
-          ] as [Theme, string, typeof Moon][]).map(([mode, name, Icon]) => (
-            <button
-              key={mode}
-              role="radio"
-              aria-checked={theme === mode}
-              onClick={() => setTheme(mode)}
-              className="flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-colors"
-              style={{
-                background: theme === mode ? 'var(--accent)' : 'transparent',
-                color: theme === mode ? 'var(--on-accent)' : 'var(--ink-2)',
-              }}
-            >
-              <Icon className="size-4" /> {name}
-            </button>
-          ))}
-        </div>
+      <div className="splurge-col splurge-right">
+        {/* Wallet and contract */}
+        <WalletPanel balance={balance} />
+
+        <section className="card order-6 p-5 sm:p-6">
+          <BackupSection />
+        </section>
+
+        <section className="card order-7 p-5 sm:p-6">
+          <ReminderSection />
+        </section>
+
+        {/* First-run guide */}
+        <section className="card order-8 p-5 sm:p-6">
+          <h2 className="label mb-2">{t('settings.tour')}</h2>
+          <button type="button" className="btn-ghost w-full" onClick={startTour}>
+            <BookOpen className="size-4" /> {t('settings.tourOpen')}
+          </button>
+        </section>
       </div>
+    </div>
+  )
+}
 
-      {/* Deposit currency */}
-      <div>
-        <div className="label mb-2">{t('settings.currency')}</div>
-        <div className="inner grid grid-cols-2 gap-1 p-1" role="radiogroup" aria-label={t('settings.currency')}>
-          {(['USDC', 'VND'] as AmountCurrency[]).map((code) => (
-            <button
-              key={code}
-              role="radio"
-              aria-checked={currency === code}
-              onClick={() => setCurrency(code)}
-              className="min-h-[44px] rounded-xl text-sm font-semibold transition-colors"
-              style={{
-                background: currency === code ? 'var(--accent)' : 'transparent',
-                color: currency === code ? 'var(--on-accent)' : 'var(--ink-2)',
-              }}
-            >
-              {code === 'VND' ? 'VNĐ' : 'USDC'}
-            </button>
-          ))}
-        </div>
-        <p className="mt-2 text-xs" style={{ color: 'var(--subtle)' }}>
-          {t('settings.currencyNote')}
-        </p>
+/** A two-option choice (language, appearance, currency), shown as one segmented control. */
+function Segmented<T extends string>({
+  icon: Icon,
+  label,
+  value,
+  options,
+  onPick,
+}: {
+  icon: typeof Globe
+  label: string
+  value: T
+  options: [T, string, typeof Moon | undefined][]
+  onPick: (next: T) => void
+}) {
+  return (
+    <div>
+      <div className="label mb-2 flex items-center gap-2">
+        <Icon className="size-3.5" aria-hidden /> {label}
       </div>
-
-      {/* Switches */}
-      <div className="space-y-2">
-        <div className="label">{t('settings.switches')}</div>
-
-        <SettingRow
-          icon={Dices}
-          title={t('settings.instant')}
-          caption={instantDraws ? t('settings.instantOn') : t('settings.instantOff')}
-          checked={instantDraws}
-          onChange={onToggleInstant}
-          switchLabel={t('settings.instant')}
-          busy={instantBusy}
-        />
-        {instantDraws && (
-          <p className="px-1 text-pretty text-xs" style={{ color: 'var(--subtle)' }}>
-            {t('settings.instantHelp')}
-          </p>
-        )}
-
-        <SettingRow
-          icon={BellRing}
-          title={t('settings.reminder')}
-          caption={reminderCaption}
-          checked={reminder}
-          onChange={(next) => void toggleReminder(next)}
-          switchLabel={t('settings.reminder')}
-        />
-        {reminder && (
-          <p className="px-1 text-pretty text-xs" style={{ color: 'var(--subtle)' }}>
-            {t('settings.reminderHelp')}
-          </p>
-        )}
-
-        <SettingRow
-          icon={Timer}
-          title={t('settings.longerToasts')}
-          caption={t('settings.longerToastsHint')}
-          checked={longer}
-          onChange={setLonger}
-          switchLabel={t('settings.longerToasts')}
-        />
-
-      </div>
-
-      <MascotSettings />
-
-      <BackupSection />
-
-      <ReminderSection />
-
-      {/* Wallet and contract */}
-      <WalletPanel balance={balance} />
-
-      {/* First-run guide */}
-      <div>
-        <div className="label mb-2">{t('settings.tour')}</div>
-        <button
-          type="button"
-          className="btn-ghost w-full"
-          onClick={startTour}
-        >
-          <BookOpen className="size-4" /> {t('settings.tourOpen')}
-        </button>
+      <div className="inner grid grid-cols-2 gap-1 p-1" role="radiogroup" aria-label={label}>
+        {options.map(([code, name, OptionIcon]) => (
+          <button
+            key={code}
+            type="button"
+            role="radio"
+            aria-checked={value === code}
+            onClick={() => onPick(code)}
+            className="flex min-h-[44px] items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-colors"
+            style={{
+              background: value === code ? 'var(--accent)' : 'transparent',
+              color: value === code ? 'var(--on-accent)' : 'var(--ink-2)',
+            }}
+          >
+            {OptionIcon && <OptionIcon className="size-4" aria-hidden />} {name}
+          </button>
+        ))}
       </div>
     </div>
   )

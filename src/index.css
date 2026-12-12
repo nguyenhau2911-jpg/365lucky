@@ -258,6 +258,20 @@ body {
     color: var(--accent);
     border-color: transparent;
   }
+  /* Gold text (the USDC unit next to a big number, small gold labels) is too pale on the white cards of the light theme (about 2:1). The light theme uses the deeper amber, as its gold chips already do. Icons keep the bright gold. */
+  [data-theme='light'] span[style*='color: var(--accent)'] {
+    color: var(--warn) !important;
+  }
+
+  /* The always-visible test network banner. Dark text on the bright amber of the dark theme; white text on the deeper amber of the light theme. */
+  .testnet-banner {
+    background: var(--warn);
+    color: var(--on-accent);
+  }
+  [data-theme='light'] .testnet-banner {
+    color: #ffffff;
+  }
+
   [data-theme='light'] .chip-gold {
     background: rgba(232, 169, 29, 0.18);
     color: var(--warn);

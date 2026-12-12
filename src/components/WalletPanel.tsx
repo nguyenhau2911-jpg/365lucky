@@ -1,4 +1,4 @@
-import { LogOut } from 'lucide-react'
+import { LogOut, Wallet } from 'lucide-react'
 import { MASKED, useHideBalance } from '@/lib/prefs'
 import { BalanceToggle } from '@/components/BalanceToggle'
 import { useAccount, useDisconnect } from 'wagmi'
@@ -23,48 +23,54 @@ export function WalletPanel({ balance, onDisconnected }: Props) {
   const { disconnect } = useDisconnect()
 
   return (
-    <div className="space-y-5">
-      <div>
-        <div className="label mb-2">{t('settings.wallet')}</div>
-        <div className="inner space-y-3 p-4">
-          <div>
-            <div className="text-xs" style={{ color: 'var(--muted)' }}>
-              {t('settings.address')}
-            </div>
-            <div className="mt-0.5 text-sm">{address ? <ShortHex value={address} kind="address" /> : t('settings.notConnected')}</div>
-          </div>
-          <div className="flex items-center justify-between text-sm">
-            <span className="flex items-center gap-1" style={{ color: 'var(--muted)' }}>
-              {t('settings.balance')}
-              <BalanceToggle />
-            </span>
-            <span className="text-right font-semibold tabular-nums">
-              {balance !== undefined ? (hidden ? MASKED : m.both(balance, true)) : '...'}
-            </span>
-          </div>
-          <div className="flex items-center justify-between text-sm">
-            <span style={{ color: 'var(--muted)' }}>{t('settings.network')}</span>
-            <span className="font-semibold">{requireChain(CHAIN_ID).name}</span>
-          </div>
-          <button
-            className="btn-ghost w-full"
-            disabled={!address}
-            onClick={() => {
-              disconnect()
-              onDisconnected?.()
-            }}
-          >
-            <LogOut className="size-4" /> {t('settings.disconnect')}
-          </button>
+    <section className="card-hero order-1 p-5 sm:p-6" aria-label={t('settings.wallet')}>
+      <div className="flex items-center justify-between gap-3">
+        <h2 className="label flex items-center gap-2">
+          <Wallet className="size-3.5" aria-hidden /> {t('settings.wallet')}
+        </h2>
+        <span className="chip" style={{ color: 'var(--ink-2)' }}>
+          <span className="size-2 rounded-full" style={{ background: address ? 'var(--mint)' : 'var(--subtle)' }} aria-hidden />
+          {requireChain(CHAIN_ID).name}
+        </span>
+      </div>
+
+      <div className="mt-4">
+        <div className="flex items-center gap-1 text-xs" style={{ color: 'var(--muted)' }}>
+          {t('settings.balance')}
+          <BalanceToggle />
+        </div>
+        <div className="display mt-1 min-w-0 break-words text-3xl font-bold tabular-nums sm:text-4xl">
+          {!address ? '\u2014' : balance !== undefined ? (hidden ? MASKED : m.both(balance, true)) : '...'}
         </div>
       </div>
 
-      <div>
-        <div className="label mb-2">{t('settings.contract')}</div>
-        <div className="inner p-3 text-sm">
-          <ShortHex value={SAVINGS_ADDRESS} kind="address" />
+      <dl className="mt-5 space-y-3 text-sm">
+        <div className="flex items-center justify-between gap-4">
+          <dt style={{ color: 'var(--muted)' }}>{t('settings.address')}</dt>
+          <dd className="min-w-0 text-right">{address ? <ShortHex value={address} kind="address" /> : t('settings.notConnected')}</dd>
         </div>
-      </div>
-    </div>
+        <div className="flex items-center justify-between gap-4">
+          <dt style={{ color: 'var(--muted)' }}>{t('settings.network')}</dt>
+          <dd className="font-semibold">{requireChain(CHAIN_ID).name}</dd>
+        </div>
+        <div className="flex items-center justify-between gap-4">
+          <dt style={{ color: 'var(--muted)' }}>{t('settings.contract')}</dt>
+          <dd className="min-w-0 text-right">
+            <ShortHex value={SAVINGS_ADDRESS} kind="address" />
+          </dd>
+        </div>
+      </dl>
+
+      <button
+        className="btn-ghost mt-5 w-full"
+        disabled={!address}
+        onClick={() => {
+          disconnect()
+          onDisconnected?.()
+        }}
+      >
+        <LogOut className="size-4" /> {t('settings.disconnect')}
+      </button>
+    </section>
   )
 }

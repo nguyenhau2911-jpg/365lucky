@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { en, type MessageKey } from './en'
 import { vi } from './vi'
 
@@ -41,6 +41,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     }
     document.documentElement.lang = next
   }, [])
+
+  // The page language for screen readers and the browser follows the chosen language from the first render, not only after a change.
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
 
   const t = useCallback<TFunction>(
     (key, vars) => {

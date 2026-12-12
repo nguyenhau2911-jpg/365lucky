@@ -19,7 +19,7 @@ export function BackupSection() {
 
   return (
     <div>
-      <div className="label mb-2">{t('backup.title')}</div>
+      <h2 className="label mb-2">{t('backup.title')}</h2>
       <p className="mb-3 text-pretty text-xs" style={{ color: 'var(--muted)' }}>
         {t('backup.body')}
       </p>

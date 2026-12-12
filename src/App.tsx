@@ -1,3 +1,4 @@
+import { AlertTriangle } from 'lucide-react'
 import { ConnectKitButton } from 'connectkit'
 import { useState, type ReactNode } from 'react'
 import { useAccount } from 'wagmi'
@@ -67,6 +68,8 @@ function AppContent() {
   const showProgress = isConnected && chainId === CHAIN_ID
   // First load of this account: show the shape of each card instead of an empty screen.
   const loadingCards = showProgress && view.isLoading
+  // The plan could not be read (the network failed). Without this the cards would say "Not started" and "No history yet", which looks like having no plan.
+  const loadFailed = showProgress && !view.isLoading && view.isError && view.plan === undefined
   const todayIndex = view.nextDayStart > 0 ? view.nextDayStart / 86_400 - 1 : 0
   const planLive = plan !== undefined && (plan.status === PlanStatus.Active || plan.status === PlanStatus.Completed)
 
@@ -104,6 +107,17 @@ function AppContent() {
     </Accordion>
   )
 
+  const loadErrorCard = (
+    <section className="card flex flex-col items-start gap-3 p-5 sm:p-6" role="alert">
+      <p className="flex items-start gap-2 text-sm font-semibold">
+        <AlertTriangle className="mt-0.5 size-4 shrink-0" style={{ color: 'var(--danger)' }} aria-hidden /> {t('err.network')}
+      </p>
+      <button type="button" className="btn-ghost !w-auto px-5" onClick={() => void view.refetchAll()}>
+        {t('tx.retry')}
+      </button>
+    </section>
+  )
+
   const connectPrompt = (
     <section className="card space-y-3 p-6 text-center">
       <h2 className="display text-xl font-bold">{t('draw.connect.title')}</h2>
@@ -124,9 +138,9 @@ function AppContent() {
         {/* From 1280px the two cards sit side by side, 7 columns for the draw card and 5 for the progress card, and share one height. */}
         <div className="page-grid-fit">
           <div className="fit-7 [&>section]:h-full">{drawCard}</div>
-          <div className="fit-5 [&>section]:h-full">{loadingCards ? <CardSkeleton rows={4} tall /> : progressCard}</div>
+          <div className="fit-5 [&>section]:h-full">{loadingCards ? <CardSkeleton rows={4} tall /> : loadFailed ? loadErrorCard : progressCard}</div>
         </div>
-        {showProgress && (
+        {showProgress && !loadFailed && (
           // The chart (7 columns) and the badges (5) sit side by side like the rows above and below, and share one height.
           // Folded on a phone and a tablet; open by default when there is room.
           <div className="page-grid-fit">
@@ -147,12 +161,12 @@ function AppContent() {
             </div>
           </div>
         )}
-        {showProgress && (
+        {showProgress && !loadFailed && (
           // The number board (7 columns) and the history (5) sit side by side once the content area is wide enough, and share one height.
           <div className="page-grid-fit">
             {/* On a phone the history comes first and the big number board folds away below it. */}
             {wide ? <div className="fit-7 [&>section]:h-full">{boardCard}</div> : null}
-            <div className="fit-5 history-fill">{loadingCards ? <CardSkeleton rows={5} /> : historyCard}</div>
+            <div className="fit-5 history-fill">{loadingCards ? <CardSkeleton rows={5} /> : loadFailed ? null : historyCard}</div>
             {wide ? null : <div className="fit-7 [&>section]:h-full">{boardCard}</div>}
           </div>
         )}
@@ -168,15 +182,13 @@ function AppContent() {
     group: <GroupFunds connected={showProgress} connectPrompt={connectPrompt} />,
     rank: <Leaderboard onGoDraw={() => setPage('savings')} />,
     settings: (
-      <section className="card p-5 sm:p-6">
-        <SettingsPage
-          balance={view.balance}
-          busy={actions.busy}
-          instantDraws={view.instantDraws}
-          onToggleInstant={(next: boolean) => void actions.setInstantDraws(next)}
-          tx={actions.tx}
-        />
-      </section>
+      <SettingsPage
+        balance={view.balance}
+        busy={actions.busy}
+        instantDraws={view.instantDraws}
+        onToggleInstant={(next: boolean) => void actions.setInstantDraws(next)}
+        tx={actions.tx}
+      />
     ),
   }
 
