@@ -1,0 +1,26 @@
+PASS en dark: at scroll 0 each of the 2 "Hide balances" buttons is on top at its centre; a tap toggles the balances and sends no signing request
+PASS en dark: Reset secret code (at y=621) asks the wallet exactly once and does not touch the balances (signing requests: 1)
+PASS en dark: scrolled down the action floats, and one tap on it asks the wallet once (bar found: true, signing requests: 1)
+PASS en dark: with the floating bar on screen, "Hide balances" scrolled to y=422 only toggles the balances (signing requests: 0)
+PASS en dark: two quick taps while the wallet is waiting make 1 request(s), not two
+PASS en dark: no page error
+PASS en light: at scroll 0 each of the 2 "Hide balances" buttons is on top at its centre; a tap toggles the balances and sends no signing request
+PASS en light: Reset secret code (at y=621) asks the wallet exactly once and does not touch the balances (signing requests: 1)
+PASS en light: scrolled down the action floats, and one tap on it asks the wallet once (bar found: true, signing requests: 1)
+PASS en light: with the floating bar on screen, "Hide balances" scrolled to y=422 only toggles the balances (signing requests: 0)
+PASS en light: two quick taps while the wallet is waiting make 1 request(s), not two
+PASS en light: no page error
+PASS vi dark: at scroll 0 each of the 2 "Hide balances" buttons is on top at its centre; a tap toggles the balances and sends no signing request
+PASS vi dark: Reset secret code (at y=597) asks the wallet exactly once and does not touch the balances (signing requests: 1)
+PASS vi dark: scrolled down the action floats, and one tap on it asks the wallet once (bar found: true, signing requests: 1)
+PASS vi dark: with the floating bar on screen, "Hide balances" scrolled to y=422 only toggles the balances (signing requests: 0)
+PASS vi dark: two quick taps while the wallet is waiting make 1 request(s), not two
+PASS vi dark: no page error
+PASS vi light: at scroll 0 each of the 2 "Hide balances" buttons is on top at its centre; a tap toggles the balances and sends no signing request
+PASS vi light: Reset secret code (at y=597) asks the wallet exactly once and does not touch the balances (signing requests: 1)
+PASS vi light: scrolled down the action floats, and one tap on it asks the wallet once (bar found: true, signing requests: 1)
+PASS vi light: with the floating bar on screen, "Hide balances" scrolled to y=422 only toggles the balances (signing requests: 0)
+PASS vi light: two quick taps while the wallet is waiting make 1 request(s), not two
+PASS vi light: no page error
+
+Summary: 24 passed, 0 failed

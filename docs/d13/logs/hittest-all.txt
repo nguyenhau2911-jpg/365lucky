@@ -1,0 +1,82 @@
+COVERED en dark 390x844 savings scroll=506: button.-m-2|ACHIEVEMENTS
+1/8 badges earn is under a|Built with Arc Studio at 195,808
+COVERED en dark 390x844 savings scroll=1012: button.flex|Tue, 12/08
+185
+7.11 USDC is under button.btn-primary|Reset secret code at 209,750
+COVERED en dark 390x844 savings scroll=1012: button.flex|Mon, 12/07
+269
+10.34 USDC is under a|Built with Arc Studio at 209,824
+COVERED en dark 390x844 savings scroll=1518: button.flex|Fri, 12/11
+—
+— is under span.truncate|Testnet, no real money at 209,22
+COVERED en dark 390x844 savings scroll=1518: button.flex|Fri, 11/20
+94
+3.61 USDC is under button.btn-primary|Reset secret code at 209,724
+COVERED en dark 390x844 savings scroll=1518: button.flex|Thu, 11/19
+273
+10.50 USDC is under a|Built with Arc Studio at 209,798
+done  en dark 390x844 savings: 7 scroll positions
+done  en dark 390x844 free: 7 scroll positions
+COVERED en dark 390x844 send scroll=0: button.btn-ghost|Max is under a|Built with Arc Studio at 315,815
+done  en dark 390x844 send: 4 scroll positions
+done  en dark 390x844 shared: 4 scroll positions
+COVERED en dark 390x844 group scroll=1518: input.inner|Fund number is under span.truncate|Testnet, no real money at 195,19
+done  en dark 390x844 group: 5 scroll positions
+done  en dark 390x844 rank: 4 scroll positions
+COVERED en dark 390x844 settings scroll=1518: button.btn-ghost|Replay the guide is under a|Built with Arc Studio at 195,794
+done  en dark 390x844 settings: 6 scroll positions
+done  en light 390x844 savings: 3 scroll positions
+COVERED en light 390x844 free scroll=0: button.inner|10.00 USDC is under a|Built with Arc Studio at 276,826
+done  en light 390x844 free: 6 scroll positions
+done  en light 390x844 send: 4 scroll positions
+done  en light 390x844 shared: 4 scroll positions
+COVERED en light 390x844 group scroll=1012: input.inner|Fund number is under span.truncate|Testnet, no real money at 195,19
+done  en light 390x844 group: 4 scroll positions
+done  en light 390x844 rank: 4 scroll positions
+COVERED en light 390x844 settings scroll=1518: button.btn-ghost|Replay the guide is under a|Built with Arc Studio at 195,794
+done  en light 390x844 settings: 6 scroll positions
+COVERED vi dark 390x844 savings scroll=1012: button.mt-2|Xem thêm is under span.truncate|Testnet, không dùng tiền thậ at 195,23
+COVERED vi dark 390x844 savings scroll=1012: button.flex|Thứ 3, 08/12
+185
+7,11 USDC is under button.btn-primary|Đặt lại mã bí mật at 209,726
+COVERED vi dark 390x844 savings scroll=1012: button.flex|Thứ 2, 07/12
+269
+10,34 USDC is under a|Built with Arc Studio at 209,800
+COVERED vi dark 390x844 savings scroll=1518: button.flex|Thứ 5, 19/11
+273
+10,50 USDC is under div.pointer-events-auto|Đặt lại mã bí mật at 209,774
+done  vi dark 390x844 savings: 7 scroll positions
+COVERED vi dark 390x844 free scroll=1518: button.inline-flex|Xuất CSV is under a|Built with Arc Studio at 307,802
+done  vi dark 390x844 free: 7 scroll positions
+COVERED vi dark 390x844 send scroll=0: button.btn-ghost|Tối đa is under a|Built with Arc Studio at 308,799
+done  vi dark 390x844 send: 4 scroll positions
+done  vi dark 390x844 shared: 4 scroll positions
+done  vi dark 390x844 group: 5 scroll positions
+done  vi dark 390x844 rank: 4 scroll positions
+done  vi dark 390x844 settings: 6 scroll positions
+COVERED vi light 390x844 savings scroll=1012: button.mt-2|Xem thêm is under span.truncate|Testnet, không dùng tiền thậ at 195,23
+COVERED vi light 390x844 savings scroll=1012: button.flex|Thứ 3, 08/12
+185
+7,11 USDC is under button.btn-primary|Đặt lại mã bí mật at 209,726
+COVERED vi light 390x844 savings scroll=1012: button.flex|Thứ 2, 07/12
+269
+10,34 USDC is under a|Built with Arc Studio at 209,800
+COVERED vi light 390x844 savings scroll=1518: button.flex|Thứ 5, 19/11
+273
+10,50 USDC is under div.pointer-events-auto|Đặt lại mã bí mật at 209,774
+done  vi light 390x844 savings: 7 scroll positions
+COVERED vi light 390x844 free scroll=1518: button.inline-flex|Xuất CSV is under a|Built with Arc Studio at 307,802
+done  vi light 390x844 free: 7 scroll positions
+COVERED vi light 390x844 send scroll=0: button.btn-ghost|Tối đa is under a|Built with Arc Studio at 308,799
+done  vi light 390x844 send: 4 scroll positions
+done  vi light 390x844 shared: 4 scroll positions
+COVERED vi light 390x844 group scroll=0: button.inner|#1
+Quỹ #1
+Đang mở
+19,23
+USDC is under a|Built with Arc Studio at 195,805
+done  vi light 390x844 group: 5 scroll positions
+done  vi light 390x844 rank: 4 scroll positions
+done  vi light 390x844 settings: 6 scroll positions
+HIT-DONE controls checked 947, covered 25
+EXIT=0

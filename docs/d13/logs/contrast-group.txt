@@ -1,0 +1,13 @@
+PASS en dark Group fund page: .label headings (4): lowest 5.08:1 (needs 4.5)
+PASS en dark Group fund page: grey (subtle) text (2): lowest 5.29:1 (needs 4.5)
+PASS en dark Group fund page: muted text (8): lowest 5.2:1 (needs 4.5)
+PASS en light Group fund page: .label headings (4): lowest 5.86:1 (needs 4.5)
+PASS en light Group fund page: grey (subtle) text (2): lowest 4.99:1 (needs 4.5)
+PASS en light Group fund page: muted text (8): lowest 5.73:1 (needs 4.5)
+PASS vi dark Group fund page: .label headings (4): lowest 5.08:1 (needs 4.5)
+PASS vi dark Group fund page: grey (subtle) text (1): lowest 6.41:1 (needs 4.5)
+PASS vi dark Group fund page: muted text (6): lowest 5.14:1 (needs 4.5)
+PASS vi light Group fund page: .label headings (4): lowest 5.86:1 (needs 4.5)
+PASS vi light Group fund page: grey (subtle) text (2): lowest 4.99:1 (needs 4.5)
+PASS vi light Group fund page: muted text (8): lowest 5.73:1 (needs 4.5)
+GROUP-CONTRAST-DONE failing groups: 0

@@ -1,0 +1,9 @@
+{"lang":"en","size":"1440x900","key":"explorer link","found":50,"visibleN":25,"w":135,"h":24,"font":"12px","text":"View wallet on explorer","minH":"0px","inSentence":false,"nearest":null}
+{"lang":"en","size":"1440x900","key":"\"now\" button","found":1,"visibleN":1,"w":27,"h":24,"font":"12px","text":"now","minH":"0px","inSentence":false,"nearest":null}
+{"lang":"en","size":"390x844","key":"explorer link","found":50,"visibleN":25,"w":135,"h":44,"font":"12px","text":"View wallet on explorer","minH":"44px","inSentence":false,"nearest":null}
+{"lang":"en","size":"390x844","key":"\"now\" button","found":1,"visibleN":1,"w":27,"h":44,"font":"12px","text":"now","minH":"44px","inSentence":false,"nearest":null}
+{"lang":"vi","size":"1440x900","key":"explorer link","found":50,"visibleN":25,"w":118,"h":24,"font":"12px","text":"Xem ví trên explorer","minH":"0px","inSentence":false,"nearest":null}
+{"lang":"vi","size":"1440x900","key":"\"now\" button","found":1,"visibleN":1,"w":46,"h":24,"font":"12px","text":"bây giờ","minH":"0px","inSentence":false,"nearest":null}
+{"lang":"vi","size":"390x844","key":"explorer link","found":50,"visibleN":25,"w":118,"h":44,"font":"12px","text":"Xem ví trên explorer","minH":"44px","inSentence":false,"nearest":null}
+{"lang":"vi","size":"390x844","key":"\"now\" button","found":1,"visibleN":1,"w":46,"h":44,"font":"12px","text":"bây giờ","minH":"44px","inSentence":false,"nearest":null}
+EXIT=0

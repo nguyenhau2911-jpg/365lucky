@@ -47,7 +47,7 @@ for (const lang of list('LANGS', 'en,vi')) for (const theme of list('THEMES', 'd
         if (seen.has(k)) continue
         seen.add(k)
         covered++
-        console.log(`COVERED ${lang} ${theme} ${size} ${key} scroll=${y}: ${b.control} is under ${b.coveredBy} at ${b.at}`)
+        console.log(`COVERED ${lang} ${theme} ${size} ${key} scroll=${y}: ${b.control.replace(/\s+/g, ' ')} is under ${b.coveredBy.replace(/\s+/g, ' ')} at ${b.at}`)
       }
     }
     console.log(`done  ${lang} ${theme} ${size} ${key}: ${stops.length} scroll positions`)

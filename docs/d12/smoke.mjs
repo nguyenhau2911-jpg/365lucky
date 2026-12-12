@@ -1,7 +1,7 @@
 // D12 smoke test: every setting on the Settings page, in a real browser. Stand-in wallet and network only;
 // the wallet refuses to sign and counts the attempts. Nothing is signed or sent.
 // Usage: PLAYWRIGHT_CORE=... CHROME=... BASE_URL=http://localhost:4174 bun docs/d12/smoke.mjs
-import { open, snap, browser, goTo, L } from './lab.mjs'
+import { open, snap, browser, goTo } from './lab.mjs'
 
 let pass = 0
 let fail = 0

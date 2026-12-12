@@ -1,0 +1,463 @@
+== bunx tsc --noEmit
+exit=0
+
+== bunx oxlint --type-aware src scripts
+
+  x react(immutability): Cannot reassign variable after render completes
+    ,-[src/components/GroupWheel.tsx:76:9]
+ 69 |     let raf = 0
+ 70 |     let last = performance.now()
+    :         ^^|^
+    :           `-- `last` is declared here
+ 71 | 
+ 72 |     if (phase === 'spinning') {
+ 73 |       if (reduced) return
+ 74 |       const loop = (now: number) => {
+ 75 |         const dt = (now - last) / 1000
+ 76 |         last = now
+    :         ^^|^
+    :           `-- Cannot reassign `last` after render completes
+ 77 |         apply(angle.current + SPIN_DEG_PER_SEC * dt)
+    `----
+  help: Reassigning `last` after render has completed can cause inconsistent behavior on subsequent renders. Consider using state instead
+  note: React Compiler skipped optimizing this component or hook. Additional guidance: https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability
+
+  x react(immutability): Cannot reassign variable after render completes
+     ,-[src/components/FreeSavingsPanel.tsx:108:7]
+ 100 |     if (feeAmount === null) return
+ 101 |     let alive = true
+     :         ^^|^^
+     :           `-- `alive` is declared here
+ 102 |     const id = setTimeout(() => {
+ 103 |       void estimateStep(feeStep, feeAmount, note.trim()).then((value) => {
+ 104 |         if (alive) setFee({ key: feeKey, value })
+ 105 |       })
+ 106 |     }, 400)
+ 107 |     return () => {
+ 108 |       alive = false
+     :       ^^|^^
+     :         `-- Cannot reassign `alive` after render completes
+ 109 |       clearTimeout(id)
+     `----
+  help: Reassigning `alive` after render has completed can cause inconsistent behavior on subsequent renders. Consider using state instead
+  note: React Compiler skipped optimizing this component or hook. Additional guidance: https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability
+
+Found 0 warnings and 2 errors.
+Finished in 2.5s on 164 files with 57 rules using 4 threads.
+exit=1
+
+== bunx oxlint .
+
+  x react(immutability): Cannot reassign variable after render completes
+    ,-[src/components/GroupWheel.tsx:76:9]
+ 69 |     let raf = 0
+ 70 |     let last = performance.now()
+    :         ^^|^
+    :           `-- `last` is declared here
+ 71 | 
+ 72 |     if (phase === 'spinning') {
+ 73 |       if (reduced) return
+ 74 |       const loop = (now: number) => {
+ 75 |         const dt = (now - last) / 1000
+ 76 |         last = now
+    :         ^^|^
+    :           `-- Cannot reassign `last` after render completes
+ 77 |         apply(angle.current + SPIN_DEG_PER_SEC * dt)
+    `----
+  help: Reassigning `last` after render has completed can cause inconsistent behavior on subsequent renders. Consider using state instead
+  note: React Compiler skipped optimizing this component or hook. Additional guidance: https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability
+
+  x react(immutability): Cannot reassign variable after render completes
+     ,-[src/components/FreeSavingsPanel.tsx:108:7]
+ 100 |     if (feeAmount === null) return
+ 101 |     let alive = true
+     :         ^^|^^
+     :           `-- `alive` is declared here
+ 102 |     const id = setTimeout(() => {
+ 103 |       void estimateStep(feeStep, feeAmount, note.trim()).then((value) => {
+ 104 |         if (alive) setFee({ key: feeKey, value })
+ 105 |       })
+ 106 |     }, 400)
+ 107 |     return () => {
+ 108 |       alive = false
+     :       ^^|^^
+     :         `-- Cannot reassign `alive` after render completes
+ 109 |       clearTimeout(id)
+     `----
+  help: Reassigning `alive` after render has completed can cause inconsistent behavior on subsequent renders. Consider using state instead
+  note: React Compiler skipped optimizing this component or hook. Additional guidance: https://react.dev/reference/eslint-plugin-react-hooks/lints/immutability
+
+Found 0 warnings and 2 errors.
+Finished in 131ms on 243 files with 34 rules using 4 threads.
+exit=1
+
+== bun test tests
+bun test v1.3.14 (0d9b296a)
+
+tests/mascot.test.ts:
+(pass) mascot sentences > every situation has every tone with at least two variants for fun and serious [0.11ms]
+(pass) mascot sentences > at most two short sentences, and no blank except the hours number [1.27ms]
+(pass) mascot sentences > encouragement only: no investment or financial advice [0.46ms]
+(pass) mascot sentences > withdrawal notes never scold [0.36ms]
+(pass) mascot sentences > picks within the pool, fills the hours, and avoids repeating [0.45ms]
+(pass) when the mascot speaks > reactions: milestones always, withdrawals unless the rate is rare [0.08ms]
+(pass) when the mascot speaks > deadline note only inside the window, once a day [0.23ms]
+(pass) when the mascot speaks > done note once a day and never in rare mode; nothing right after another note [0.06ms]
+(pass) when the mascot speaks > general word follows the chosen rate [0.09ms]
+(pass) when the mascot speaks > state survives storage and bad data [0.29ms]
+ 98 | describe('mascot code stays private and offline', () => {
+ 99 |   const files = ['src/lib/mascot.ts', 'src/hooks/useMascot.ts', 'src/components/Mascot.tsx', 'src/components/MascotSettings.tsx']
+100 |   test('no network calls, no keys, and no access to notes or amounts', async () => {
+101 |     for (const f of files) {
+102 |       // Comments may talk about notes and addresses; only the code counts.
+103 |       const text = (await Bun.file(`/home/user/app/${f}`).text()).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+                                                                ^
+ENOENT: no such file or directory, open '/home/user/app/src/lib/mascot.ts'
+    path: "/home/user/app/src/lib/mascot.ts",
+ syscall: "open",
+   errno: -2,
+    code: "ENOENT"
+
+      at async <anonymous> (/home/user/app/365lucky/tests/mascot.test.ts:103:59)
+(fail) mascot code stays private and offline > no network calls, no keys, and no access to notes or amounts [1.24ms]
+
+tests/history-collapse.test.ts:
+(pass) folding missed days > a run of missed days becomes one entry that still holds every day [1.61ms]
+(pass) folding missed days > a single missed day stays a normal row [1.75ms]
+(pass) folding missed days > missed days that are not next to each other are not folded together [0.16ms]
+(pass) folding missed days > no record is ever lost [0.07ms]
+(pass) folding missed days > an empty list stays empty [0.02ms]
+
+tests/format.test.ts:
+(pass) money formatting > VND uses dots and the dong sign [1.45ms]
+(pass) money formatting > USDC shows 2 decimals in overviews and 6 in detail [0.52ms]
+(pass) money formatting > USDC and VND are shown together [0.21ms]
+(pass) money formatting > groups large amounts [0.08ms]
+(pass) addresses and durations > short hex keeps head and tail [0.09ms]
+(pass) addresses and durations > durations pick a readable unit [0.33ms]
+
+tests/group-text.test.ts:
+(pass) group fund texts from events > reads names, rules, notes, reasons, votes and fines [0.85ms]
+
+tests/stats-history.test.ts:
+(pass) savings stats > counts missed days, streak and finish day [0.32ms]
+(pass) savings stats > a plan that is not live reports nothing [0.04ms]
+(pass) savings stats > an unpaid draw is counted as still owed [0.05ms]
+(pass) history > adds a missed row for each past day without a draw [0.06ms]
+(pass) history > is newest first [0.04ms]
+(pass) history > groups by month and keeps the month totals when filtering [0.35ms]
+(pass) history > a plan that is not live has no rows [0.03ms]
+
+tests/errors.test.ts:
+(pass) transaction errors > an overloaded wallet RPC gets its own message and can be retried [0.21ms]
+(pass) transaction errors > closing the wallet prompt is still a cancel [0.03ms]
+(pass) transaction errors > an unknown error stays generic [0.02ms]
+
+tests/board.test.ts:
+(pass) number board helpers > 365 numbers fall into four groups: 1-100, 101-200, 201-300, 301-365 [0.43ms]
+(pass) number board helpers > a filter that hides whole groups leaves only the groups that still have cells [0.05ms]
+(pass) number board helpers > the boundary numbers 100, 101, 300 and 365 land in the right group [0.05ms]
+(pass) number board helpers > the go-to box accepts 1 to 365 and nothing else [0.13ms]
+(pass) zones > numbers fall into the four blocks [0.09ms]
+(pass) zones > the last block holds exactly 65 numbers [0.37ms]
+
+tests/goals-free.test.ts:
+(pass) splurge goals > validates names, targets and the limit [0.09ms]
+(pass) splurge goals > adds, edits and removes goals [0.15ms]
+(pass) splurge goals > measures the jar against the target [0.09ms]
+(pass) splurge goals > saves per wallet and ignores broken data [0.31ms]
+(pass) splurge goals > converts a target typed in USDC [0.25ms]
+
+tests/transfers-storage.test.ts:
+(pass) saved transfers > good records are read back unchanged [0.20ms]
+(pass) saved transfers > damaged or edited saved data gives an empty list and never throws [0.10ms]
+(pass) saved transfers > a bad record is dropped and the good ones next to it stay [0.06ms]
+
+tests/paging.test.ts:
+(pass) paging helpers > newest ids come newest first and never go below 1 [0.09ms]
+(pass) paging helpers > show more adds one page and stops at the total [0.06ms]
+(pass) paging helpers > first page copies and clips [0.05ms]
+(pass) paging helpers > first groups keeps order and stops after the wanted number of groups [0.14ms]
+
+tests/ics-csv.test.ts:
+(pass) csv > quotes commas, quotes and line breaks [0.12ms]
+(pass) csv > text that looks like a formula is made harmless, numbers are not touched [0.05ms]
+(pass) csv > starts with a byte-order mark and uses CRLF [0.08ms]
+(pass) csv > amounts are exact decimals [0.15ms]
+(pass) csv > exports for the three histories [0.42ms]
+(pass) calendar reminder > repeats daily, with an alarm, and starts tomorrow if the time has passed [0.36ms]
+(pass) calendar reminder > starts today when the time is still ahead [0.09ms]
+(pass) calendar reminder > escapes text and folds long lines without splitting characters [0.20ms]
+(pass) progress chart data > adds up paid deposits day by day and ignores unpaid ones [0.13ms]
+
+tests/free-stats.test.ts:
+(pass) splurge wallet month stats > adds up this month and last month, without withdrawals [0.30ms]
+(pass) splurge wallet month stats > lists the months that have entries, newest first [0.04ms]
+
+tests/sidebar.test.ts:
+(pass) sidebar folding > what was saved before still means the same thing [0.06ms]
+(pass) sidebar folding > your own choice wins over the window size [0.03ms]
+(pass) sidebar folding > narrow windows fold it, wide windows open it [0.03ms]
+(pass) sidebar folding > between the two limits it keeps whatever it was (no flicker) [0.06ms]
+(pass) sidebar folding > dragging the window across the edge and back changes the state only twice [0.07ms]
+
+tests/txlog.test.ts:
+(pass) saved transaction links > a saved hash is read back [0.28ms]
+(pass) saved transaction links > damaged or edited saved data counts as nothing saved, and never throws [0.10ms]
+(pass) saved transaction links > good entries are kept next to bad ones [0.04ms]
+(pass) saved transaction links > the deposit links are cleaned the same way [0.05ms]
+
+tests/group-fund.test.ts:
+(pass) group fund helpers > majority is more than half of the eligible voters [0.04ms]
+(pass) group fund helpers > wheel slots follow the contract formula [0.14ms]
+(pass) group fund helpers > invite codes hash the way the contract does [0.75ms]
+(pass) group fund helpers > invite links round trip and reject junk [0.29ms]
+(pass) group fund helpers > goal progress is capped [0.06ms]
+(pass) group fund helpers > hall of fame and shame [0.33ms]
+
+tests/leaderboard.test.ts:
+(pass) leaderboard windows and streaks > week starts Monday 00:00 UTC and month on the 1st [0.14ms]
+(pass) leaderboard windows and streaks > finds the longest run of consecutive days [0.11ms]
+(pass) buildBoard > streak tab ranks by the longest consecutive run in the window [0.40ms]
+(pass) buildBoard > the window decides who is listed [0.06ms]
+(pass) buildBoard > progress is the latest plan, all time, for people active in the window [0.25ms]
+(pass) buildBoard > ties share a rank and are ordered by address [0.13ms]
+(pass) buildBoard > hiding yourself removes only your row, and the others keep their ranks [0.08ms]
+(pass) buildBoard > an empty log gives an empty board [0.04ms]
+(pass) splitRanges > covers every block exactly once, in chunks no bigger than the size [0.06ms]
+
+tests/wheel.test.ts:
+(pass) wheel geometry > landing angle puts the chosen slot under the pointer [0.13ms]
+(pass) wheel geometry > the pointer reads slot 0 with no rotation and the last slot just before a full turn [0.06ms]
+
+tests/achievements.test.ts:
+(pass) achievements > longest streak finds the best run of days [0.11ms]
+(pass) achievements > badges unlock at the right numbers [0.24ms]
+(pass) achievements > progress hint never goes past the target [0.07ms]
+(pass) achievements > first run records old badges silently, later runs announce new ones once [0.19ms]
+(pass) achievements > seen badges are stored and read back [0.14ms]
+
+tests/shared-vault.test.ts:
+(pass) shared vault helpers > turns a VND goal into USDC, rounding up [0.06ms]
+(pass) shared vault helpers > reads typed amounts in USDC or VND [0.14ms]
+(pass) shared vault helpers > parses pasted member addresses [0.79ms]
+(pass) shared vault helpers > checks the create form like the contract does [0.27ms]
+(pass) shared vault helpers > thresholds run from 2 to the member count [0.06ms]
+(pass) shared vault helpers > goal progress is capped at 100 [0.05ms]
+
+tests/toast.test.ts:
+(pass) notification durations > normal success 6s, long or linked 10s, milestone 10s, minor 3s [0.14ms]
+(pass) notification durations > processing, errors and warnings stay until closed or replaced [0.05ms]
+(pass) notification stack > updating an id keeps one toast and only results go to the history [0.25ms]
+(pass) notification stack > history is capped and can be cleared [1.12ms]
+
+tests/group-profiles.test.ts:
+(pass) what you show in a group > the default shows the wallet address only [0.22ms]
+(pass) what you show in a group > "use my profile" follows the profile, so renaming it changes every such group [0.05ms]
+(pass) what you show in a group > a custom group name stays in that group [1.41ms]
+(pass) what you show in a group > damaged or forbidden saved choices fall back to address only [0.16ms]
+(pass) the mock directory > publishes and withdraws an identity, per fund, and drops bad entries [1.13ms]
+(pass) the mock directory > other members show only what the directory holds [0.12ms]
+(pass) reports about names > a report is saved once, hides that name for you, and can be undone [0.42ms]
+(pass) reports about names > long notes are cut and junk is ignored [0.07ms]
+(pass) simulated members > only appear when the demo is on, and stay clearly fake [0.29ms]
+(pass) simulated members > a simulated name that breaks the rules is hidden like any other [0.47ms]
+(pass) simulated members > demo fines point at demo members [0.21ms]
+(pass) the choice form > address only is the starting point and needs nothing [0.06ms]
+(pass) the choice form > "use my profile" needs a profile [0.03ms]
+(pass) the choice form > a custom name goes through the same rules as a profile name [0.33ms]
+(pass) the choice form > an existing choice opens as a draft, and a new custom name starts from the profile [0.07ms]
+
+tests/chain-scan.test.ts:
+(pass) reading event ranges > a busy node is waited out and the same range is tried again [3.55ms]
+(pass) reading event ranges > it gives up after the last wait and shows the error [2.32ms]
+(pass) reading event ranges > a range that is too wide is split in half, not retried as is [0.27ms]
+(pass) reading event ranges > an unrelated error is not retried [0.15ms]
+
+tests/avatars.test.ts:
+(pass) avatar set > 24 pictures in four groups of 8, 6, 6 and 4 [0.13ms]
+(pass) avatar set > the earlier 14 pictures are kept, and no new picture reuses their ids [0.27ms]
+(pass) avatar set > the default is the basic pink piggy [0.03ms]
+(pass) avatar set > eight background colours, with the earlier ones still valid [0.10ms]
+(pass) what people already saved keeps working > an earlier picture and colour stay exactly as chosen [0.32ms]
+(pass) what people already saved keeps working > a new picture and colour are accepted, an unknown one falls back to the default [0.15ms]
+(pass) what people already saved keeps working > group names accept new pictures too [0.12ms]
+(pass) the drawings > every picture has a drawing and nothing else [0.06ms]
+(pass) the drawings > drawn inline: no outside images, links, scripts or fonts [18.22ms]
+(pass) the drawings > a picture only decorates unless it is given a spoken name [0.41ms]
+
+tests/backup.test.ts:
+(pass) secret backup > a file you exported can be imported again [0.42ms]
+(pass) secret backup > refuses another wallet or another contract [0.17ms]
+(pass) secret backup > refuses damaged, empty and tampered files [0.58ms]
+(pass) secret backup > the file name is readable [0.08ms]
+
+tests/profile.test.ts:
+(pass) display name > accepts Vietnamese, emoji, digits and simple punctuation [0.46ms]
+(pass) display name > counts what people see: emoji sequences and flags are one character [0.34ms]
+(pass) display name > blocks names that look like a wallet address [0.13ms]
+(pass) display name > blocks impersonation of staff, support and the app [0.86ms]
+(pass) display name > does not block ordinary names that merely contain those letters [0.25ms]
+(pass) display name > rejects other scripts, symbols, controls and invisible text [0.10ms]
+(pass) display name > line breaks and tabs become one space [0.07ms]
+(pass) display name > names that only differ from "support" by a tone mark are blocked too [0.06ms]
+(pass) display name > cleans spaces [0.12ms]
+(pass) avatars and storage > has at least 12 distinct avatars and some backgrounds [0.08ms]
+(pass) avatars and storage > saves per wallet, ignores case, and can be cleared [0.27ms]
+(pass) avatars and storage > damaged or forbidden saved data counts as no profile, unknown art falls back [0.12ms]
+(pass) avatars and storage > shows the short address when there is no name [0.06ms]
+
+1 tests failed:
+(fail) mascot code stays private and offline > no network calls, no keys, and no access to notes or amounts [1.24ms]
+
+ 148 pass
+ 1 fail
+ 1274 expect() calls
+Ran 149 tests across 25 files. [372.00ms]
+exit=1
+
+== bunx vite build
+vite v6.4.6 building for production...
+transforming...
+../node_modules/@base-org/account/node_modules/ox/_esm/core/Address.js (6:21): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@base-org/account/node_modules/ox/_esm/core/Address.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/@base-org/account/node_modules/ox/_esm/core/Base64.js (6:27): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@base-org/account/node_modules/ox/_esm/core/Base64.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/Address.js (6:21): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/Address.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/Base64.js (6:27): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/Base64.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/porto/node_modules/ox/_esm/core/Base64.js (6:27): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/porto/node_modules/ox/_esm/core/Base64.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/@base-org/account/node_modules/ox/_esm/core/internal/cursor.js (2:21): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@base-org/account/node_modules/ox/_esm/core/internal/cursor.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/internal/cursor.js (2:21): A comment
+
+"/*#__PURE__*/"
+
+in "../node_modules/@coinbase/wallet-sdk/node_modules/ox/_esm/core/internal/cursor.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/porto/node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "../node_modules/porto/node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+../node_modules/porto/node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "../node_modules/porto/node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 9083 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../tmp/d13-final-dist/index.html                                        2.60 kB │ gzip:   1.11 kB
+../../../../tmp/d13-final-dist/assets/index-BnxqUQ-w.css                        42.28 kB │ gzip:   9.88 kB
+../../../../tmp/d13-final-dist/assets/cursor-Agg-FfdW.js                         0.26 kB │ gzip:   0.22 kB
+../../../../tmp/d13-final-dist/assets/chevron-left-CIzej2_q.js                   0.40 kB │ gzip:   0.28 kB
+../../../../tmp/d13-final-dist/assets/chevron-top-CPxLokAb.js                    0.40 kB │ gzip:   0.28 kB
+../../../../tmp/d13-final-dist/assets/external-link-DiGgfZNC.js                  0.40 kB │ gzip:   0.28 kB
+../../../../tmp/d13-final-dist/assets/chevron-bottom-7me-gTk0.js                 0.40 kB │ gzip:   0.28 kB
+../../../../tmp/d13-final-dist/assets/chevron-right-TDOOxLy4.js                  0.40 kB │ gzip:   0.28 kB
+../../../../tmp/d13-final-dist/assets/arrow-top-DIVgi3Ro.js                      0.41 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/arrow-bottom-IQ1BwXM1.js                   0.41 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/arrow-left-BoIufcWO.js                     0.41 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/arrow-right-BvpNKXnZ.js                    0.42 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/off-B9Huz5qI.js                            0.43 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/search-COL4bB1m.js                         0.44 kB │ gzip:   0.30 kB
+../../../../tmp/d13-final-dist/assets/close-DDBS8JEW.js                          0.44 kB │ gzip:   0.29 kB
+../../../../tmp/d13-final-dist/assets/all-wallets-CS0tfZyV.js                    0.45 kB │ gzip:   0.26 kB
+../../../../tmp/d13-final-dist/assets/filters-Ri2C7Sqh.js                        0.45 kB │ gzip:   0.27 kB
+../../../../tmp/d13-final-dist/assets/info-circle-w9r61fTm.js                    0.47 kB │ gzip:   0.30 kB
+../../../../tmp/d13-final-dist/assets/more-BVv8sG7t.js                           0.49 kB │ gzip:   0.31 kB
+../../../../tmp/d13-final-dist/assets/refresh-_GR_Hl6S.js                        0.49 kB │ gzip:   0.32 kB
+../../../../tmp/d13-final-dist/assets/warning-circle-DGSuid8J.js                 0.50 kB │ gzip:   0.31 kB
+../../../../tmp/d13-final-dist/assets/coinPlaceholder-THW6Dv1i.js                0.50 kB │ gzip:   0.35 kB
+../../../../tmp/d13-final-dist/assets/compass-DaSGhDrJ.js                        0.52 kB │ gzip:   0.34 kB
+../../../../tmp/d13-final-dist/assets/swapVertical-IOiW3UrX.js                   0.55 kB │ gzip:   0.34 kB
+../../../../tmp/d13-final-dist/assets/swapHorizontal-DDub0w8f.js                 0.55 kB │ gzip:   0.33 kB
+../../../../tmp/d13-final-dist/assets/x-hj6MsOHG.js                              0.57 kB │ gzip:   0.39 kB
+../../../../tmp/d13-final-dist/assets/cursor-transparent-BY3le8VI.js             0.58 kB │ gzip:   0.36 kB
+../../../../tmp/d13-final-dist/assets/twitterIcon-DvxaCP5o.js                    0.58 kB │ gzip:   0.38 kB
+../../../../tmp/d13-final-dist/assets/mobile-Bwbd6itk.js                         0.59 kB │ gzip:   0.32 kB
+../../../../tmp/d13-final-dist/assets/checkmark-bold-CMFUXA36.js                 0.65 kB │ gzip:   0.43 kB
+../../../../tmp/d13-final-dist/assets/etherscan-CXWWNjv8.js                      0.70 kB │ gzip:   0.45 kB
+../../../../tmp/d13-final-dist/assets/checkmark-Bfmu1_41.js                      0.71 kB │ gzip:   0.47 kB
+../../../../tmp/d13-final-dist/assets/help-circle-BtCEzB_T.js                    0.71 kB │ gzip:   0.43 kB
+../../../../tmp/d13-final-dist/assets/wallet-CdlIifZh.js                         0.72 kB │ gzip:   0.42 kB
+../../../../tmp/d13-final-dist/assets/plus-Be8bET98.js                           0.76 kB │ gzip:   0.42 kB
+../../../../tmp/d13-final-dist/assets/verify-filled-nLCtvbS7.js                  0.77 kB │ gzip:   0.47 kB
+../../../../tmp/d13-final-dist/assets/add-DTkLq-ME.js                            0.77 kB │ gzip:   0.43 kB
+../../../../tmp/d13-final-dist/assets/google-B67DqaCY.js                         0.81 kB │ gzip:   0.45 kB
+../../../../tmp/d13-final-dist/assets/three-dots-lnEE1wiJ.js                     0.84 kB │ gzip:   0.41 kB
+../../../../tmp/d13-final-dist/assets/clock-BKh-5C6m.js                          0.84 kB │ gzip:   0.47 kB
+../../../../tmp/d13-final-dist/assets/disconnect-D4wDoKH6.js                     0.89 kB │ gzip:   0.50 kB
+../../../../tmp/d13-final-dist/assets/twitch-ClAS0kIs.js                         0.90 kB │ gzip:   0.50 kB
+../../../../tmp/d13-final-dist/assets/bank-CW8m2o7-.js                           0.94 kB │ gzip:   0.52 kB
+../../../../tmp/d13-final-dist/assets/apple-CtTKpDj6.js                          0.96 kB │ gzip:   0.53 kB
+../../../../tmp/d13-final-dist/assets/play-store-Byn7QbYQ.js                     1.01 kB │ gzip:   0.52 kB
+../../../../tmp/d13-final-dist/assets/farcaster-DeswZGUn.js                      1.02 kB │ gzip:   0.53 kB
+../../../../tmp/d13-final-dist/assets/arrow-bottom-circle-BV-LwWY4.js            1.13 kB │ gzip:   0.53 kB
+../../../../tmp/d13-final-dist/assets/github-BrtuGQ0t.js                         1.13 kB │ gzip:   0.60 kB
+../../../../tmp/d13-final-dist/assets/swapHorizontalBold-Bp6qsdl_.js             1.16 kB │ gzip:   0.61 kB
+../../../../tmp/d13-final-dist/assets/app-store-DQttuP4-.js                      1.20 kB │ gzip:   0.67 kB
+../../../../tmp/d13-final-dist/assets/mail-Baa3O7q3.js                           1.21 kB │ gzip:   0.65 kB
+../../../../tmp/d13-final-dist/assets/facebook-C29cw_QO.js                       1.23 kB │ gzip:   0.64 kB
+../../../../tmp/d13-final-dist/assets/wallet-placeholder-BBonun7c.js             1.26 kB │ gzip:   0.59 kB
+../../../../tmp/d13-final-dist/assets/desktop-Ctqdd0EX.js                        1.27 kB │ gzip:   0.64 kB
+../../../../tmp/d13-final-dist/assets/discord-BgBYE1PM.js                        1.30 kB │ gzip:   0.65 kB
+../../../../tmp/d13-final-dist/assets/swapHorizontalMedium-BJFQy8cN.js           1.30 kB │ gzip:   0.68 kB
+../../../../tmp/d13-final-dist/assets/recycle-horizontal-CrErnjBM.js             1.35 kB │ gzip:   0.70 kB
+../../../../tmp/d13-final-dist/assets/extension-oVGzNLx4.js                      1.43 kB │ gzip:   0.69 kB
+../../../../tmp/d13-final-dist/assets/telegram-BxJHwXPV.js                       1.45 kB │ gzip:   0.84 kB
+../../../../tmp/d13-final-dist/assets/swapHorizontalRoundedBold-BVgMaY3o.js      1.46 kB │ gzip:   0.77 kB
+../../../../tmp/d13-final-dist/assets/verify-y7YXNDqZ.js                         1.47 kB │ gzip:   0.71 kB
+../../../../tmp/d13-final-dist/assets/qr-code-EzwWpowc.js                        1.52 kB │ gzip:   0.52 kB
+../../../../tmp/d13-final-dist/assets/browser-DK7bnxRl.js                        1.58 kB │ gzip:   0.78 kB
+../../../../tmp/d13-final-dist/assets/network-placeholder-QbSxfMbU.js            1.65 kB │ gzip:   0.73 kB
+../../../../tmp/d13-final-dist/assets/id-CgQ9K4p6.js                             1.75 kB │ gzip:   0.81 kB
+../../../../tmp/d13-final-dist/assets/nftPlaceholder-DFQxwMUg.js                 1.75 kB │ gzip:   0.87 kB
+../../../../tmp/d13-final-dist/assets/info-B4GB55t0.js                           2.26 kB │ gzip:   1.14 kB
+../../../../tmp/d13-final-dist/assets/exclamation-triangle-I-GMR3_V.js           2.42 kB │ gzip:   1.13 kB
+../../../../tmp/d13-final-dist/assets/send-9IrqC80R.js                           2.42 kB │ gzip:   1.27 kB
+../../../../tmp/d13-final-dist/assets/card-BF_gbPRV.js                           2.59 kB │ gzip:   1.17 kB
+../../../../tmp/d13-final-dist/assets/chrome-store-DTXCXDw5.js                   2.59 kB │ gzip:   1.01 kB
+../../../../tmp/d13-final-dist/assets/reown-logo-CLzlS02a.js                     2.60 kB │ gzip:   1.06 kB
+../../../../tmp/d13-final-dist/assets/lightbulb-BTXJlJ_Z.js                      2.72 kB │ gzip:   1.22 kB
+../../../../tmp/d13-final-dist/assets/ccip-mvfpAZSt.js                           3.04 kB │ gzip:   1.39 kB
+../../../../tmp/d13-final-dist/assets/image-BZy3UXfS.js                          3.49 kB │ gzip:   1.50 kB
+../../../../tmp/d13-final-dist/assets/copy-BHRrGovC.js                           3.82 kB │ gzip:   1.47 kB
+../../../../tmp/d13-final-dist/assets/walletconnect-CpMi8ZsR.js                  4.06 kB │ gzip:   1.66 kB
+../../../../tmp/d13-final-dist/assets/index-Bpl7FynQ.js                         38.52 kB │ gzip:   9.38 kB
+../../../../tmp/d13-final-dist/assets/w3m-modal-S8FQIHF0.js                     40.06 kB │ gzip:   9.39 kB
+../../../../tmp/d13-final-dist/assets/index-DrAshLsx-J6-CD96n.js                41.11 kB │ gzip:  12.78 kB
+../../../../tmp/d13-final-dist/assets/basic-DI1aiNlk.js                        143.14 kB │ gzip:  33.11 kB
+../../../../tmp/d13-final-dist/assets/index.es-qCpIY8u3.js                     401.08 kB │ gzip: 115.34 kB
+../../../../tmp/d13-final-dist/assets/core-6o4SW1Dt.js                         484.67 kB │ gzip: 132.18 kB
+../../../../tmp/d13-final-dist/assets/index-BjH_lWuC.js                      2,170.00 kB │ gzip: 641.84 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 19.25s
+exit=0
+CHECKS-DONE

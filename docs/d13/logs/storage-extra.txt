@@ -1,0 +1,9 @@
+PASS an unknown language ("xx") alone: all 7 pages open, valid theme "dark", nothing throws  
+PASS an unknown theme ("purple") alone: all 7 pages open, valid theme "dark", nothing throws  
+PASS an empty language and theme: all 7 pages open, valid theme "dark", nothing throws  
+PASS a language written as JSON ("{}") and a number as theme: all 7 pages open, valid theme "dark", nothing throws  
+PASS an unknown currency ("EUR") and hide-balance "maybe": all 7 pages open, valid theme "dark", nothing throws  
+PASS a 400-digit number in all 32 keys: all 7 pages open and nothing throws  
+
+Summary: 6 passed, 0 failed
+EXIT=0

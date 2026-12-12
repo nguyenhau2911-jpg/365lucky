@@ -1,0 +1,49 @@
+
+== Language, appearance and currency (en)
+PASS Tiếng Việt: saved in lucky365-lang and the page switches language
+PASS after a reload the language is still Vietnamese
+PASS the other pages follow (Ví tiết kiệm 365 | Ví tiết kiệm hoang phí | Chuyển USDC | Xếp hạng)
+PASS back to English: saved and applied
+PASS Light: applied, saved in lucky365-theme, background changed
+PASS after a reload the theme is still Light
+PASS the other pages stay Light
+PASS back to Dark
+PASS VNĐ: saved in lucky365-amount-currency
+PASS after a reload the currency is still VNĐ
+PASS the Splurge wallet amount field follows (shows "VND")
+PASS back to USDC: saved
+PASS no page error, no sideways scroll
+
+== Switches, hide balance and profile (en)
+PASS Daily draw reminder: on, saved as 1
+PASS Keep notifications longer: on, saved as 1
+PASS after a reload both switches are still on
+PASS both switched off again and saved
+PASS Reset draw turn: asks the wallet once (refused by the stand-in), stays off (signing attempts: 1)
+PASS Hide balances (eye in the Wallet card): balance masked, saved as 1
+PASS the Splurge wallet balance is masked too
+PASS after a reload balances are still hidden
+PASS Show balances: balances visible again
+PASS Profile saved in lucky365-profile:0xe9df08285a3c9be40b52c95710cd5b71f507525a
+PASS after a reload the profile name is shown
+PASS Profile deleted: the stored profile is gone
+PASS no page error, no sideways scroll
+
+== Mascot, backup, calendar reminder and guide (en)
+PASS Piggy mascot on: saved, tone and frequency choices appear
+PASS tone and frequency saved ({"enabled":true,"tone":"serious","frequency":"often"})
+PASS after a reload the mascot choices are kept
+PASS Piggy mascot off: choices hidden, saved
+PASS Export backup with nothing to export: shows the "no secret code yet" notice
+PASS Calendar reminder: downloads 365lucky-reminder.ics, time 07:30 saved
+PASS Replay the guide opens the guide
+PASS no page error, no sideways scroll
+
+== Wallet states (en)
+PASS not connected: Wallet card says Not connected, profile asks to connect, Disconnect and Export are disabled
+PASS not connected: no page error, no sideways scroll
+PASS connected: address shown, Disconnect enabled
+PASS Disconnect wallet: the page goes back to Not connected
+PASS signing attempts for the whole wallet test: 0
+
+Summary: 39 passed, 0 failed

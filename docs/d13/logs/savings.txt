@@ -1,0 +1,38 @@
+
+== en: a wallet that has a plan
+PASS en: a wallet with a plan shows no "Not started" chip and no network error
+PASS en: the page shows content with no broken text (2589 characters)
+PASS en: 20 of 20 expandable sections open and close again
+PASS en: Withdraw opens a confirmation with two buttons, and "No" closes it again without a signing request
+PASS en: no signing request was made and nothing threw 
+
+== en: a wallet with no plan (Start 365-day plan, repeated presses and wallet answers)
+PASS en (hang): empty wallet shows "Not started" and a Start 365-day plan button, no network error
+PASS en (hang): 3 quick presses gave 1 signing request
+PASS en (hang): no page error 
+PASS en (reject): empty wallet shows "Not started" and a Start 365-day plan button, no network error
+PASS en (reject): 3 quick presses gave 1 signing request; the button is enabled again
+PASS en (reject): no page error 
+PASS en (ok): empty wallet shows "Not started" and a Start 365-day plan button, no network error
+PASS en (ok): 3 quick presses gave 1 signing request
+PASS en (ok): no page error 
+
+== vi: a wallet that has a plan
+PASS vi: a wallet with a plan shows no "Not started" chip and no network error
+PASS vi: the page shows content with no broken text (2632 characters)
+PASS vi: 20 of 20 expandable sections open and close again
+PASS vi: Withdraw opens a confirmation with two buttons, and "No" closes it again without a signing request
+PASS vi: no signing request was made and nothing threw 
+
+== vi: a wallet with no plan (Start 365-day plan, repeated presses and wallet answers)
+PASS vi (hang): empty wallet shows "Chưa bắt đầu" and a Start 365-day plan button, no network error
+PASS vi (hang): 3 quick presses gave 1 signing request
+PASS vi (hang): no page error 
+PASS vi (reject): empty wallet shows "Chưa bắt đầu" and a Start 365-day plan button, no network error
+PASS vi (reject): 3 quick presses gave 1 signing request; the button is enabled again
+PASS vi (reject): no page error 
+PASS vi (ok): empty wallet shows "Chưa bắt đầu" and a Start 365-day plan button, no network error
+PASS vi (ok): 3 quick presses gave 1 signing request
+PASS vi (ok): no page error 
+
+Summary: 28 passed, 0 failed

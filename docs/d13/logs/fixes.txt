@@ -1,0 +1,38 @@
+PASS en: network down, the Savings page shows the error "Could not reach the Arc Testnet network."
+PASS en: network down, no "Not started" and no "No history yet"
+PASS en: after Try again with the network back, the error is gone and the plan shows (day 33 found: true)
+PASS en: no page error
+PASS vi: network down, the Savings page shows the error "Không kết nối được tới mạng Arc Testnet."
+PASS vi: network down, no "Chưa bắt đầu" and no "Chưa có lịch sử"
+PASS vi: after Try again with the network back, the error is gone and the plan shows (day 33 found: true)
+PASS vi: no page error
+PASS loading (slow network, 1.2 s in): neither "Not started" chip is shown
+PASS loading ended: the real state chip is shown
+PASS a wallet with no plan: "Not started" is shown and there is no network error card
+PASS en: menu button is 44x44 on all 7 pages at 390 wide ({"savings":"44x44","free":"44x44","send":"44x44","shared":"44x44","group":"44x44","rank":"44x44","settings":"44x44"})
+PASS vi: menu button is 44x44 on all 7 pages at 390 wide ({"savings":"44x44","free":"44x44","send":"44x44","shared":"44x44","group":"44x44","rank":"44x44","settings":"44x44"})
+PASS en: <html lang> is "en" right after the first load
+PASS en -> vi: <html lang> changes to "vi" at once
+PASS after a reload <html lang> is still "vi"
+PASS vi: <html lang> is "vi" right after the first load
+PASS vi -> en: <html lang> changes to "en" at once
+PASS after a reload <html lang> is still "en"
+PASS banner text, dark theme: contrast 9.24:1 (needs 4.5)
+PASS gold unit text on free, dark theme: colour rgb(247, 198, 90), contrast 10.57:1
+21 | async function pixelRatio(page, locator) {
+22 |   const box = await locator.boundingBox()
+23 |   const fg = await locator.evaluate((e) => getComputedStyle(e).color)
+24 |   await locator.evaluate((e) => { e.dataset.d13c = e.style.color; e.style.setProperty('color', 'transparent', 'important') })
+25 |   const shot = (await page.screenshot({ clip: { x: box.x, y: box.y, width: Math.max(2, box.width), height: Math.max(2, box.height) } })).toString('base64')
+26 |   await locator.evaluate((e) => { e.style.removeProperty('color'); if (e.dataset.d13c) e.style.color = e.dataset.d13c; delete e.dataset.d13c })
+                     ^
+TimeoutError: Evaluate: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('main span[style*="var(--accent)"], span[style*="color: var(--accent)"]').filter({ hasText: /USDC|VND/ }).first()
+
+  log: [ "  - waiting for locator('main span[style*=\"var(--accent)\"], span[style*=\"color: var(--accent)\"]').filter({ hasText: /USDC|VND/ }).first()" ],
+
+      at pixelRatio (/home/user/app/365lucky/docs/d13/fixes.mjs:26:17)
+      at processTicksAndRejections (native:7:39)
+
+Bun v1.3.14 (Linux x64 baseline)

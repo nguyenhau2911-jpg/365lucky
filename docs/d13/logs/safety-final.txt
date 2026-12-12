@@ -1,0 +1,43 @@
+
+== No wallet, empty wallet
+PASS not connected: all 7 pages show content and nothing throws  
+PASS a wallet with no history: all 7 pages show content and nothing throws  
+
+== Send money: pressing the button more than once, and wallet answers
+PASS send, wallet never answers: 3 quick presses gave 1 signing request (button "Confirm and sign"); the button is disabled while waiting
+PASS send (hang): no page error 
+PASS send, wallet rejects: 1 signing request, the button is enabled again (true)
+PASS send, after a rejection: the page returns to "Review transfer" and sends nothing by itself (1 request); reviewing again and pressing "Confirm and sign" asks the wallet once more (2 requests in all)
+PASS send (reject): no page error 
+PASS send, wallet returns a hash that never confirms: 3 quick presses gave 1 signing request; the button is disabled while processing
+PASS send (ok): no page error 
+
+== Splurge wallet: pressing the button more than once, and wallet answers
+PASS splurge deposit, wallet never answers: 3 quick presses on "Step 1/2: Allow" gave 1 signing request; button disabled
+PASS splurge (hang): no page error
+PASS splurge deposit, wallet rejects: 1 request, button enabled again (true), "a rejected notice is shown"
+PASS splurge (reject): no page error
+
+== Network cut off and network slow
+PASS network cut off: all 7 pages still show content and nothing throws  
+PASS slow network (5 s per answer): the Savings page shows content straight away (1170 characters after 5040 ms)
+PASS slow network: all 7 pages show content and nothing throws 
+
+== Broken data in browser storage
+   32 storage keys found in the code
+PASS storage holds text that is not JSON: all 7 pages open and nothing throws  
+PASS storage holds JSON of the wrong shape: all 7 pages open and nothing throws  
+PASS storage holds an array of junk: all 7 pages open and nothing throws  
+PASS storage holds null: all 7 pages open and nothing throws  
+PASS storage holds a huge number: all 7 pages open and nothing throws  
+PASS an unknown language ("xx") and theme ("purple") fall back to a valid language and theme (theme dark)
+
+== Settings follow you across all pages
+PASS light theme on all 7 pages
+PASS hidden balances are masked on Savings, Splurge, Send and Settings (savings:masked free:masked send:masked shared:masked group:masked rank:masked settings:masked)
+PASS VND currency shows on the Splurge wallet page
+PASS after a reload the theme, currency and hide-balance setting are still there
+PASS no page error 
+
+Summary: 27 passed, 0 failed
+EXIT=0

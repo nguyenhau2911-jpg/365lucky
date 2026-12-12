@@ -1,0 +1,3 @@
+d12-smoke exit=0
+d7-splurge exit=0
+FINAL-DONE

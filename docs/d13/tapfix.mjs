@@ -6,7 +6,8 @@ let pass = 0
 let fail = 0
 const check = (ok, what) => {
   console.log(ok ? 'PASS' : 'FAIL', what)
-  ok ? pass++ : fail++
+  if (ok) pass++
+  else fail++
 }
 const T = {
   en: { eye: /Hide balances|Show balances/, reset: /^Reset secret code$/ },
