@@ -53,7 +53,7 @@ export function FreeHistory({ entries, count, user, loading }: Props) {
     return (
       <span
         className="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 text-xs font-semibold"
-        style={{ color: withdrawal ? 'var(--pending)' : 'var(--paid)', background: withdrawal ? 'var(--warn-bg)' : 'var(--success-bg)' }}
+        style={{ color: withdrawal ? 'var(--chip-withdraw-ink)' : 'var(--chip-deposit-ink)', background: withdrawal ? 'var(--warn-bg)' : 'var(--success-bg)' }}
       >
         <Icon className="size-3.5" aria-hidden />
         {withdrawal ? t('free.kindWithdraw') : t('free.kindDeposit')}
@@ -72,7 +72,7 @@ export function FreeHistory({ entries, count, user, loading }: Props) {
       <ShortHex value={hash} kind="tx" />
     ) : user ? (
       <a
-        className="inline-flex min-h-[44px] items-center text-xs font-semibold underline sm:min-h-0"
+        className="inline-flex min-h-[44px] items-center text-xs font-semibold underline sm:-my-1 sm:min-h-0 sm:py-1"
         style={{ color: 'var(--link)' }}
         href={buildAddressExplorerUrl(CHAIN_ID, user)}
         target="_blank"

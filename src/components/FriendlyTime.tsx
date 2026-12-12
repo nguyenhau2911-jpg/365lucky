@@ -30,7 +30,7 @@ export function FriendlyTime({ at, future, past, className }: Props) {
   return (
     <button
       type="button"
-      className={`inline-flex min-h-[44px] cursor-pointer items-center text-left sm:min-h-0 underline decoration-dotted underline-offset-4 ${className ?? ''}`}
+      className={`-mx-0.5 inline-flex min-h-[44px] cursor-pointer items-center px-0.5 text-left sm:-my-1 sm:min-h-0 sm:py-1 underline decoration-dotted underline-offset-4 ${className ?? ''}`}
       title={full}
       aria-label={`${friendly}. ${t('time.tapExact')}`}
       aria-pressed={exact}

@@ -26,6 +26,9 @@
   /* Status colours. Each one is always shown with an icon as well. */
   --paid: #34d399;
   --pending: #f59e0b;
+  /* Text colour for the Deposit and Withdrawal chips in the Splurge wallet history (a darker one is used on the light theme). */
+  --chip-deposit-ink: var(--paid);
+  --chip-withdraw-ink: var(--pending);
   --free: #64748b;
   --today: #60a5fa;
   --danger: #f87171;
@@ -87,6 +90,8 @@
   --accent-gradient: linear-gradient(135deg, #f3bd3f 0%, #e8a91d 100%);
   --paid: #0f7a4a;
   --pending: #b45309;
+  --chip-deposit-ink: #0b6a40;
+  --chip-withdraw-ink: #7a4f00;
   --free: #64748b;
   --today: #1d6fd1;
   --large: #a16207;

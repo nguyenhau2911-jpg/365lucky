@@ -1,6 +1,7 @@
 // D13 QA helpers: a real browser, a stand-in wallet and a stand-in network. Nothing is signed or sent.
 // The stand-in wallet answers account and network questions. For signing it follows window.__mode:
 //   'refuse' (default): throws "never signs"   'reject': throws a user-rejected error (code 4001)
+//   window.__delay (ms): the wallet waits this long before answering (a slow wallet window)
 //   'hang': never answers (a request that stays pending)   'ok': returns a made-up hash that never reaches the chain
 // Every signing request is counted in window.__sent.
 export const { chromium } = await import(process.env.PLAYWRIGHT_CORE ?? 'playwright-core')
@@ -25,6 +26,7 @@ export const provider = ({ account }) => {
       if (method === 'wallet_switchEthereumChain') return null
       if (method === 'eth_sendTransaction' || method.startsWith('personal_sign') || method.startsWith('eth_sign')) {
         window.__sent++
+        if (window.__delay) await new Promise((r) => setTimeout(r, window.__delay))
         if (window.__mode === 'hang') return new Promise(() => {})
         if (window.__mode === 'ok') return '0x' + 'd1'.repeat(32)
         if (window.__mode === 'reject') throw Object.assign(new Error('User rejected the request.'), { code: 4001 })

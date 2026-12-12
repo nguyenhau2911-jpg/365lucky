@@ -4,7 +4,7 @@
 // Usage: PLAYWRIGHT_CORE=... CHROME=... BASE_URL=http://localhost:4174 OUT=docs/d13/matrix bun docs/d13/matrix.mjs
 // Options: PAGES=a,b  SIZES=1440x900  THEMES=dark  LANGS=vi  NO_SHOT=1
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { open, goTo, snap, PAGES, SIZES, browser } from './lib.mjs'
+import { open, goTo, snap, PAGES, browser } from './lib.mjs'
 
 const list = (k, d) => (process.env[k] ?? d).split(',').filter(Boolean)
 const OUT = process.env.OUT ?? 'docs/d13/matrix'

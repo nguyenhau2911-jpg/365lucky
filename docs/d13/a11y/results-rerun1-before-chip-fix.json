@@ -1,0 +1,1374 @@
+[
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "savings",
+  "interactive": 152,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 231,
+   "failN": 2,
+   "worst": [
+    {
+     "ratio": 1.01,
+     "need": 4.5,
+     "size": 16,
+     "text": "94",
+     "cls": "display",
+     "disabled": false
+    },
+    {
+     "ratio": 1.07,
+     "need": 4.5,
+     "size": 16,
+     "text": "273",
+     "cls": "display",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 70,
+   "distinct": 70,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "button|135: Paid, Latest draw|1652|547"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "free",
+  "interactive": 55,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 136,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 3.29,
+     "need": 4.5,
+     "size": 14,
+     "text": "Step 2/2: Deposit",
+     "cls": "truncate",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 51,
+   "distinct": 45,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "send",
+  "interactive": 21,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 44,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 1.82,
+     "need": 4.5,
+     "size": 14,
+     "text": "Review transfer",
+     "cls": "btn-primary",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "input|send-amount|392|976"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "shared",
+  "interactive": 17,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 37,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 13,
+   "distinct": 13,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "group",
+  "interactive": 20,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 3.69,
+     "need": 4.5,
+     "size": 13,
+     "text": "Open",
+     "cls": "btn-ghost",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 2,
+   "noVisibleFocusSamples": [
+    "input|Fund number|244|975",
+    "input|Invite code|300|975"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "rank",
+  "interactive": 24,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 17,
+   "distinct": 17,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "dark",
+  "page": "settings",
+  "interactive": 36,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 63,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 30,
+   "distinct": 29,
+   "trapped": false,
+   "noVisibleFocus": 4,
+   "noVisibleFocusSamples": [
+    "input||853|975",
+    "input||853|975#24",
+    "input||853|975",
+    "input||853|975#26"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "savings",
+  "interactive": 152,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 231,
+   "failN": 8,
+   "worst": [
+    {
+     "ratio": 3.84,
+     "need": 4.5,
+     "size": 12,
+     "text": "Paid",
+     "cls": "hist-chip-label",
+     "disabled": false
+    },
+    {
+     "ratio": 4.31,
+     "need": 4.5,
+     "size": 14,
+     "text": "365",
+     "cls": "tabular-nums",
+     "disabled": false
+    },
+    {
+     "ratio": 4.31,
+     "need": 4.5,
+     "size": 14,
+     "text": "33",
+     "cls": "tabular-nums",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "135",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "137",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "185",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "Wallets",
+     "cls": "text-xs",
+     "disabled": false
+    },
+    {
+     "ratio": 4.43,
+     "need": 4.5,
+     "size": 12,
+     "text": "Paid",
+     "cls": "hist-chip-label",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 70,
+   "distinct": 70,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "button|135: Paid, Latest draw|1652|547"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "free",
+  "interactive": 55,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 136,
+   "failN": 9,
+   "worst": [
+    {
+     "ratio": 4.01,
+     "need": 4.5,
+     "size": 12,
+     "text": "Withdrawal",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.05,
+     "need": 4.5,
+     "size": 12,
+     "text": "Withdrawal",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.16,
+     "need": 4.5,
+     "size": 12,
+     "text": "Withdrawal",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.37,
+     "need": 4.5,
+     "size": 12,
+     "text": "Deposit",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "Wallets",
+     "cls": "text-xs",
+     "disabled": false
+    },
+    {
+     "ratio": 4.41,
+     "need": 4.5,
+     "size": 12,
+     "text": "Deposit",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.42,
+     "need": 4.5,
+     "size": 12,
+     "text": "Deposit",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.43,
+     "need": 4.5,
+     "size": 12,
+     "text": "Success",
+     "cls": "inline-flex",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 51,
+   "distinct": 45,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "send",
+  "interactive": 21,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 44,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "Wallets",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": [
+    {
+     "ratio": 2.57,
+     "need": 4.5,
+     "size": 14,
+     "text": "Review transfer",
+     "cls": "btn-primary",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "input|send-amount|392|976"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "shared",
+  "interactive": 17,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 37,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "Wallets",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 13,
+   "distinct": 13,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "group",
+  "interactive": 20,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "Wallets",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": [
+    {
+     "ratio": 2.41,
+     "need": 4.5,
+     "size": 13,
+     "text": "Open",
+     "cls": "btn-ghost",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 2,
+   "noVisibleFocusSamples": [
+    "input|Fund number|244|975",
+    "input|Invite code|300|975"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "rank",
+  "interactive": 24,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "COMMUNITY",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 17,
+   "distinct": 17,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "en",
+  "theme": "light",
+  "page": "settings",
+  "interactive": 36,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "en",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 63,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 30,
+   "distinct": 29,
+   "trapped": false,
+   "noVisibleFocus": 4,
+   "noVisibleFocusSamples": [
+    "input||853|975",
+    "input||853|975#24",
+    "input||853|975",
+    "input||853|975#26"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "savings",
+  "interactive": 152,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 226,
+   "failN": 2,
+   "worst": [
+    {
+     "ratio": 1.01,
+     "need": 4.5,
+     "size": 16,
+     "text": "94",
+     "cls": "display",
+     "disabled": false
+    },
+    {
+     "ratio": 1.07,
+     "need": 4.5,
+     "size": 16,
+     "text": "273",
+     "cls": "display",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 70,
+   "distinct": 70,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "button|135: Đã gửi, Vừa quay|1652|547"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "free",
+  "interactive": 55,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 135,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 3.29,
+     "need": 4.5,
+     "size": 14,
+     "text": "Bước 2/2: Gửi tiền",
+     "cls": "truncate",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 51,
+   "distinct": 45,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "send",
+  "interactive": 21,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 44,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 1.82,
+     "need": 4.5,
+     "size": 14,
+     "text": "Xem lại và xác nhận",
+     "cls": "btn-primary",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "input|send-amount|392|976"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "shared",
+  "interactive": 17,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 37,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 13,
+   "distinct": 13,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "group",
+  "interactive": 20,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": [
+    {
+     "ratio": 3.69,
+     "need": 4.5,
+     "size": 13,
+     "text": "Mở",
+     "cls": "btn-ghost",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 2,
+   "noVisibleFocusSamples": [
+    "input|Số quỹ|244|975",
+    "input|Mã mời|300|975"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "rank",
+  "interactive": 24,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 17,
+   "distinct": 17,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "dark",
+  "page": "settings",
+  "interactive": 36,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 63,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 30,
+   "distinct": 29,
+   "trapped": false,
+   "noVisibleFocus": 4,
+   "noVisibleFocusSamples": [
+    "input||853|975",
+    "input||853|975#24",
+    "input||853|975",
+    "input||853|975#26"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "savings",
+  "interactive": 152,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 226,
+   "failN": 8,
+   "worst": [
+    {
+     "ratio": 3.83,
+     "need": 4.5,
+     "size": 12,
+     "text": "Đã gửi",
+     "cls": "hist-chip-label",
+     "disabled": false
+    },
+    {
+     "ratio": 4.31,
+     "need": 4.5,
+     "size": 14,
+     "text": "365",
+     "cls": "tabular-nums",
+     "disabled": false
+    },
+    {
+     "ratio": 4.31,
+     "need": 4.5,
+     "size": 14,
+     "text": "33",
+     "cls": "tabular-nums",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "135",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "137",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.35,
+     "need": 4.5,
+     "size": 17.9897,
+     "text": "185",
+     "cls": "",
+     "disabled": false
+    },
+    {
+     "ratio": 4.43,
+     "need": 4.5,
+     "size": 12,
+     "text": "Đã gửi",
+     "cls": "hist-chip-label",
+     "disabled": false
+    },
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "VÍ",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 70,
+   "distinct": 70,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "button|135: Đã gửi, Vừa quay|1652|547"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "free",
+  "interactive": 55,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 135,
+   "failN": 9,
+   "worst": [
+    {
+     "ratio": 4.01,
+     "need": 4.5,
+     "size": 12,
+     "text": "Rút ra",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.05,
+     "need": 4.5,
+     "size": 12,
+     "text": "Rút ra",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.17,
+     "need": 4.5,
+     "size": 12,
+     "text": "Rút ra",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.37,
+     "need": 4.5,
+     "size": 12,
+     "text": "Gửi vào",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.41,
+     "need": 4.5,
+     "size": 12,
+     "text": "Gửi vào",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.42,
+     "need": 4.5,
+     "size": 12,
+     "text": "Gửi vào",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.43,
+     "need": 4.5,
+     "size": 12,
+     "text": "Thành công",
+     "cls": "inline-flex",
+     "disabled": false
+    },
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "VÍ",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 51,
+   "distinct": 45,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "send",
+  "interactive": 21,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 44,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "VÍ",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": [
+    {
+     "ratio": 2.57,
+     "need": 4.5,
+     "size": 14,
+     "text": "Xem lại và xác nhận",
+     "cls": "btn-primary",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 1,
+   "noVisibleFocusSamples": [
+    "input|send-amount|392|976"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "shared",
+  "interactive": 17,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 37,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "VÍ",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 13,
+   "distinct": 13,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "group",
+  "interactive": 20,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.44,
+     "need": 4.5,
+     "size": 12,
+     "text": "VÍ",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": [
+    {
+     "ratio": 2.41,
+     "need": 4.5,
+     "size": 13,
+     "text": "Mở",
+     "cls": "btn-ghost",
+     "disabled": true
+    }
+   ]
+  },
+  "keyboard": {
+   "stops": 14,
+   "distinct": 14,
+   "trapped": false,
+   "noVisibleFocus": 2,
+   "noVisibleFocusSamples": [
+    "input|Số quỹ|244|975",
+    "input|Mã mời|300|975"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "rank",
+  "interactive": 24,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 38,
+   "failN": 1,
+   "worst": [
+    {
+     "ratio": 4.4,
+     "need": 4.5,
+     "size": 12,
+     "text": "CỘNG ĐỒNG",
+     "cls": "text-xs",
+     "disabled": false
+    }
+   ],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 17,
+   "distinct": 17,
+   "trapped": false,
+   "noVisibleFocus": 0,
+   "noVisibleFocusSamples": [],
+   "offscreen": 0
+  },
+  "langOk": true
+ },
+ {
+  "lang": "vi",
+  "theme": "light",
+  "page": "settings",
+  "interactive": 36,
+  "unnamed": [],
+  "unnamedN": 0,
+  "inputsNoLabel": [],
+  "inputsNoLabelN": 0,
+  "imgsNoAlt": 0,
+  "dupIds": [],
+  "h1": 1,
+  "headingJumps": 0,
+  "htmlLang": "vi",
+  "title": "365 Lucky",
+  "contrast": {
+   "checked": 63,
+   "failN": 0,
+   "worst": [],
+   "disabledBelow": []
+  },
+  "keyboard": {
+   "stops": 30,
+   "distinct": 29,
+   "trapped": false,
+   "noVisibleFocus": 4,
+   "noVisibleFocusSamples": [
+    "input||853|975",
+    "input||853|975#24",
+    "input||853|975",
+    "input||853|975#26"
+   ],
+   "offscreen": 0
+  },
+  "langOk": true
+ }
+]

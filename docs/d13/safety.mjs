@@ -2,20 +2,20 @@
 // the wallet refuses, rejects, hangs, or returns a made-up hash that never reaches the chain; every signing request is counted.
 // Usage: PLAYWRIGHT_CORE=... CHROME=... BASE_URL=http://127.0.0.1:4180 bun docs/d13/safety.mjs     Options: ONLY=a,b (section names)
 import { execSync } from 'node:child_process'
-import { open, goTo, snap, PAGES, ACCOUNT, EMPTY_ACCOUNT, browser, L } from './lib.mjs'
+import { open, goTo, snap, PAGES, ACCOUNT, EMPTY_ACCOUNT, browser } from './lib.mjs'
 
 let pass = 0
 let fail = 0
 const check = (ok, what) => {
   console.log(ok ? 'PASS' : 'FAIL', what)
-  ok ? pass++ : fail++
+  if (ok) pass++
+  else fail++
 }
 const only = (process.env.ONLY ?? '').split(',').filter(Boolean)
 const run = (name) => only.length === 0 || only.includes(name)
 // Errors that are expected when the stand-in network is cut off or the wallet refuses.
 const real = (page) => page.errors.filter((e) => !/Failed to load resource|ERR_|net::|Failed to fetch|rejected|never signs|NetworkError/i.test(e))
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-const setMode = (page, mode) => page.evaluate((m) => (window.__mode = m), mode)
+const setMode = (page, mode) => page.evaluate((m) => { window.__mode = m; window.__delay = m === 'reject' ? 900 : 0 }, mode)
 const primary = (page) => page.locator('.splurge-action button.btn-primary:visible').last()
 const RECIPIENT = '0x1111111111111111111111111111111111111111'
 
@@ -71,9 +71,15 @@ if (run('tx')) {
     if (mode === 'ok') check(s.sent === 1, `send, wallet returns a hash that never confirms: 3 quick presses gave ${s.sent} signing request; the button is ${stillEnabled ? 'enabled' : 'disabled while processing'}`)
     if (mode === 'reject') {
       check(s.sent === 1 && stillEnabled, `send, wallet rejects: ${s.sent} signing request, the button is enabled again (${stillEnabled})`)
+      // After a rejection the page goes back to the form step ("Review transfer"); the person reviews again, then signs again.
+      const back = (await primary(page).innerText().catch(() => '')).replace(/\s+/g, ' ').trim()
       await primary(page).click().catch(() => {})
       await page.waitForTimeout(1500)
-      check((await snap(page)).sent === 2, 'send, after a rejection: pressing again asks the wallet again (2 requests in all)')
+      const mid = (await snap(page)).sent
+      const again = (await primary(page).innerText().catch(() => '')).replace(/\s+/g, ' ').trim()
+      await primary(page).click().catch(() => {})
+      await page.waitForTimeout(1800)
+      check(mid === 1 && (await snap(page)).sent === 2, `send, after a rejection: the page returns to "${back}" and sends nothing by itself (${mid} request); reviewing again and pressing "${again}" asks the wallet once more (2 requests in all)`)
     }
     check(real(page).length === 0, `send (${mode}): no page error ${real(page).join(' | ').slice(0, 120)}`)
     await context.close()
@@ -94,7 +100,7 @@ if (run('tx')) {
     const s = await snap(page)
     const enabled = await primary(page).isEnabled().catch(() => false)
     if (mode === 'hang') check(s.sent === 1, `splurge deposit, wallet never answers: 3 quick presses on "${label}" gave ${s.sent} signing request; button ${enabled ? 'enabled' : 'disabled'}`)
-    else check(s.sent === 1 && enabled, `splurge deposit, wallet rejects: ${s.sent} request, button enabled again (${enabled}), "${/rejected|declined|cancel/i.test(s.text) ? 'a rejected notice is shown' : 'no rejected notice found'}"`)
+    else check(s.sent === 1 && enabled, `splurge deposit, wallet rejects: ${s.sent} request, button enabled again (${enabled}), "${/rejected|declined|cancel|stopped in your wallet|you stopped/i.test(s.text) ? 'a rejected notice is shown' : 'no rejected notice found'}"`)
     check(real(context.pages()[0]).length === 0, `splurge (${mode}): no page error`)
     await context.close()
   }
@@ -120,7 +126,7 @@ if (run('storage')) {
   console.log('\n== Broken data in browser storage')
   const keys = [...new Set(execSync("grep -rhoE \"lucky365-[a-z0-9-]+\" src | sort -u", { encoding: 'utf8' }).split('\n').filter(Boolean))].filter((k) => !/^lucky365-(lang|theme|tour-seen)$/.test(k))
   console.log(`   ${keys.length} storage keys found in the code`)
-  const variants = { 'not json {{{': 'text that is not JSON', '{"v":999,"draws":"x","goals":7}': 'JSON of the wrong shape', '[1,"a",null]': 'an array of junk', 'null': 'null', '9'.repeat(40): 'a huge number' }
+  const variants = { 'not json {{{': 'text that is not JSON', '{"v":999,"draws":"x","goals":7}': 'JSON of the wrong shape', '[1,"a",null]': 'an array of junk', 'null': 'null', ['9'.repeat(40)]: 'a huge number' }
   for (const [value, what] of Object.entries(variants)) {
     const seed = {}
     for (const k of keys) { seed[k] = value; seed[`${k}:${ACCOUNT}`] = value; seed[`${k}:${ACCOUNT.toLowerCase()}`] = value }

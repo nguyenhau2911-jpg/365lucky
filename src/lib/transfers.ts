@@ -52,11 +52,25 @@ export const MAX_TRANSFER_NOTE = 200
 const MAX_RECORDS = 100
 const key = (user: string) => `lucky365-transfers:${user.toLowerCase()}`
 
+/** One saved transfer, or null when the saved data was damaged or edited (so the history shows nothing wrong instead of failing). */
+function cleanTransfer(item: unknown): TransferRecord | null {
+  if (!item || typeof item !== 'object') return null
+  const r = item as Record<string, unknown>
+  if (typeof r.hash !== 'string' || !/^0x[0-9a-fA-F]{64}$/.test(r.hash)) return null
+  if (typeof r.to !== 'string' || !/^0x[0-9a-fA-F]{40}$/.test(r.to)) return null
+  if (typeof r.amount !== 'string' || !/^\d{1,40}$/.test(r.amount)) return null
+  if (typeof r.at !== 'number' || !Number.isFinite(r.at)) return null
+  if (typeof r.ok !== 'boolean') return null
+  const clean: TransferRecord = { hash: r.hash as Hex, to: r.to as Address, amount: r.amount, at: r.at, ok: r.ok }
+  if (typeof r.note === 'string') clean.note = r.note
+  return clean
+}
+
 export function loadTransfers(user: string | undefined): TransferRecord[] {
   if (!user) return []
   try {
     const parsed: unknown = JSON.parse(localStorage.getItem(key(user)) ?? '[]')
-    return Array.isArray(parsed) ? (parsed as TransferRecord[]) : []
+    return Array.isArray(parsed) ? parsed.flatMap((item) => cleanTransfer(item) ?? []) : []
   } catch {
     return []
   }

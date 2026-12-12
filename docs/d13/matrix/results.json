@@ -16,7 +16,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2701
+  "textLen": 2667
  },
  {
   "lang": "vi",
@@ -32,12 +32,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3531
  },
@@ -112,10 +108,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|bây giờ"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1238
  },
@@ -136,7 +130,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1513
+  "textLen": 1499
  },
  {
   "lang": "vi",
@@ -155,7 +149,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2701
+  "textLen": 2667
  },
  {
   "lang": "vi",
@@ -171,14 +165,10 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 3545
+  "textLen": 3531
  },
  {
   "lang": "vi",
@@ -216,7 +206,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 793
+  "textLen": 825
  },
  {
   "lang": "vi",
@@ -235,7 +225,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1019
+  "textLen": 1045
  },
  {
   "lang": "vi",
@@ -254,7 +244,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1285
+  "textLen": 1238
  },
  {
   "lang": "vi",
@@ -292,7 +282,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2695
+  "textLen": 2661
  },
  {
   "lang": "vi",
@@ -308,12 +298,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3531
  },
@@ -388,10 +374,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|bây giờ"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1238
  },
@@ -431,7 +415,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1370
+  "textLen": 2535
  },
  {
   "lang": "vi",
@@ -450,7 +434,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1085
+  "textLen": 3348
  },
  {
   "lang": "vi",
@@ -469,7 +453,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 795
+  "textLen": 816
  },
  {
   "lang": "vi",
@@ -488,7 +472,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 693
+  "textLen": 694
  },
  {
   "lang": "vi",
@@ -526,7 +510,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1139
+  "textLen": 1106
  },
  {
   "lang": "vi",
@@ -545,7 +529,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1381
+  "textLen": 1367
  },
  {
   "lang": "vi",
@@ -564,7 +548,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1275
+  "textLen": 1241
  },
  {
   "lang": "vi",
@@ -580,10 +564,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3348
  },
@@ -601,10 +583,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 816
  },
@@ -622,12 +602,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 607
+  "textLen": 693
  },
  {
   "lang": "vi",
@@ -643,12 +621,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 887
+  "textLen": 849
  },
  {
   "lang": "vi",
@@ -664,10 +640,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1153
  },
@@ -685,10 +659,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1367
  },
@@ -709,7 +681,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2464
+  "textLen": 2667
  },
  {
   "lang": "vi",
@@ -725,12 +697,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3531
  },
@@ -805,10 +773,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|bây giờ"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1238
  },
@@ -848,7 +814,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2701
+  "textLen": 2681
  },
  {
   "lang": "vi",
@@ -864,14 +830,10 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 3531
+  "textLen": 1241
  },
  {
   "lang": "vi",
@@ -890,7 +852,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 948
+  "textLen": 962
  },
  {
   "lang": "vi",
@@ -909,7 +871,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 779
+  "textLen": 825
  },
  {
   "lang": "vi",
@@ -928,7 +890,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1019
+  "textLen": 1045
  },
  {
   "lang": "vi",
@@ -947,7 +909,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1247
+  "textLen": 1238
  },
  {
   "lang": "vi",
@@ -966,7 +928,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1513
+  "textLen": 1499
  },
  {
   "lang": "vi",
@@ -985,7 +947,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2695
+  "textLen": 2661
  },
  {
   "lang": "vi",
@@ -1001,12 +963,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3531
  },
@@ -1084,7 +1042,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1271
+  "textLen": 1238
  },
  {
   "lang": "vi",
@@ -1122,7 +1080,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1370
+  "textLen": 2535
  },
  {
   "lang": "vi",
@@ -1138,14 +1096,10 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer",
-   "a.inline-flex|Xem ví trên explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 3336
+  "textLen": 3348
  },
  {
   "lang": "vi",
@@ -1202,7 +1156,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 927
+  "textLen": 913
  },
  {
   "lang": "vi",
@@ -1218,10 +1172,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|bây giờ"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1106
  },
@@ -1242,7 +1194,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1381
+  "textLen": 1367
  },
  {
   "lang": "vi",
@@ -1261,7 +1213,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 539
+  "textLen": 1241
  },
  {
   "lang": "vi",
@@ -1277,12 +1229,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 1085
+  "textLen": 3348
  },
  {
   "lang": "vi",
@@ -1298,12 +1248,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 795
+  "textLen": 816
  },
  {
   "lang": "vi",
@@ -1319,12 +1267,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 635
+  "textLen": 693
  },
  {
   "lang": "vi",
@@ -1340,12 +1286,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 875
+  "textLen": 913
  },
  {
   "lang": "vi",
@@ -1361,12 +1305,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 1127
+  "textLen": 1106
  },
  {
   "lang": "vi",
@@ -1382,12 +1324,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Menu chính"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 1343
+  "textLen": 1367
  },
  {
   "lang": "en",
@@ -1406,7 +1346,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2656
+  "textLen": 2624
  },
  {
   "lang": "en",
@@ -1422,12 +1362,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3433
  },
@@ -1505,7 +1441,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1251
+  "textLen": 1216
  },
  {
   "lang": "en",
@@ -1524,7 +1460,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1585
+  "textLen": 1576
  },
  {
   "lang": "en",
@@ -1543,7 +1479,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1476
+  "textLen": 2624
  },
  {
   "lang": "en",
@@ -1562,7 +1498,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1151
+  "textLen": 3433
  },
  {
   "lang": "en",
@@ -1581,7 +1517,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 995
+  "textLen": 1016
  },
  {
   "lang": "en",
@@ -1635,12 +1571,10 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|now"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 1225
+  "textLen": 1216
  },
  {
   "lang": "en",
@@ -1678,7 +1612,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2650
+  "textLen": 2618
  },
  {
   "lang": "en",
@@ -1697,7 +1631,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1276
+  "textLen": 3433
  },
  {
   "lang": "en",
@@ -1735,7 +1669,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 884
+  "textLen": 910
  },
  {
   "lang": "en",
@@ -1754,7 +1688,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1093
+  "textLen": 1117
  },
  {
   "lang": "en",
@@ -1773,7 +1707,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1260
+  "textLen": 1216
  },
  {
   "lang": "en",
@@ -1811,7 +1745,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2499
+  "textLen": 2467
  },
  {
   "lang": "en",
@@ -1827,12 +1761,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3226
  },
@@ -1891,7 +1821,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 969
+  "textLen": 960
  },
  {
   "lang": "en",
@@ -1910,7 +1840,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1103
+  "textLen": 1059
  },
  {
   "lang": "en",
@@ -1944,11 +1874,13 @@
   "clipped": [],
   "clippedN": 0,
   "ellipsisN": 2,
-  "overlaps": [],
+  "overlaps": [
+   "button.inline-flex|Hide balances x button.btn-primary|Reset secret code"
+  ],
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 510
+  "textLen": 1218
  },
  {
   "lang": "en",
@@ -1964,12 +1896,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 994
+  "textLen": 3226
  },
  {
   "lang": "en",
@@ -1985,12 +1915,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 838
+  "textLen": 859
  },
  {
   "lang": "en",
@@ -2006,10 +1934,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 753
  },
@@ -2027,10 +1953,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 960
  },
@@ -2048,11 +1972,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 2,
-  "tiny": [
-   "button.btn-ghost|Main menu",
-   "button.inline-flex|now"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1068
  },
@@ -2070,10 +1991,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1419
  },
@@ -2094,7 +2013,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2656
+  "textLen": 2624
  },
  {
   "lang": "en",
@@ -2110,12 +2029,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3433
  },
@@ -2155,7 +2070,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 823
+  "textLen": 910
  },
  {
   "lang": "en",
@@ -2174,7 +2089,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1093
+  "textLen": 1117
  },
  {
   "lang": "en",
@@ -2193,7 +2108,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1260
+  "textLen": 1216
  },
  {
   "lang": "en",
@@ -2231,7 +2146,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2410
+  "textLen": 2624
  },
  {
   "lang": "en",
@@ -2247,12 +2162,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3433
  },
@@ -2327,10 +2238,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.inline-flex|now"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1216
  },
@@ -2370,7 +2279,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1476
+  "textLen": 2618
  },
  {
   "lang": "en",
@@ -2389,7 +2298,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1151
+  "textLen": 3433
  },
  {
   "lang": "en",
@@ -2408,7 +2317,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 995
+  "textLen": 1016
  },
  {
   "lang": "en",
@@ -2427,7 +2336,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 863
+  "textLen": 910
  },
  {
   "lang": "en",
@@ -2446,7 +2355,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1081
+  "textLen": 1117
  },
  {
   "lang": "en",
@@ -2465,7 +2374,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1251
+  "textLen": 1216
  },
  {
   "lang": "en",
@@ -2484,7 +2393,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1585
+  "textLen": 1576
  },
  {
   "lang": "en",
@@ -2503,7 +2412,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 2499
+  "textLen": 2467
  },
  {
   "lang": "en",
@@ -2519,12 +2428,8 @@
   "clippedN": 0,
   "ellipsisN": 0,
   "overlaps": [],
-  "tinyN": 25,
-  "tiny": [
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer",
-   "a.inline-flex|View wallet on explorer"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 3226
  },
@@ -2602,7 +2507,7 @@
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 1103
+  "textLen": 1059
  },
  {
   "lang": "en",
@@ -2636,11 +2541,13 @@
   "clipped": [],
   "clippedN": 0,
   "ellipsisN": 2,
-  "overlaps": [],
+  "overlaps": [
+   "button.inline-flex|Hide balances x button.btn-primary|Reset secret code"
+  ],
   "tinyN": 0,
   "tiny": [],
   "broken": [],
-  "textLen": 510
+  "textLen": 1218
  },
  {
   "lang": "en",
@@ -2656,12 +2563,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 1006
+  "textLen": 3226
  },
  {
   "lang": "en",
@@ -2677,12 +2582,10 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
-  "textLen": 868
+  "textLen": 859
  },
  {
   "lang": "en",
@@ -2698,10 +2601,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 753
  },
@@ -2719,10 +2620,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 960
  },
@@ -2740,11 +2639,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 2,
-  "tiny": [
-   "button.btn-ghost|Main menu",
-   "button.inline-flex|now"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1059
  },
@@ -2762,10 +2658,8 @@
   "clippedN": 0,
   "ellipsisN": 1,
   "overlaps": [],
-  "tinyN": 1,
-  "tiny": [
-   "button.btn-ghost|Main menu"
-  ],
+  "tinyN": 0,
+  "tiny": [],
   "broken": [],
   "textLen": 1419
  }
