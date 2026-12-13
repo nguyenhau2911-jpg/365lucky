@@ -167,3 +167,14 @@ Run in a window you can resize. Check dark and light.
 - Chart: about 5 to 4 wide (a wide card is never flatter than about 3 to 1). With a long plan (many days with a deposit) the days show as small marks along the bottom instead of dots on the line; every day is still there and still readable by hover or the arrow keys.
 - Badges: one line each (icon, name, bar and "3/7", or the share button); two columns once the card has room (about 1920px).
 - Check everything: `CHECK=1 bun docs/d4/page-check.mjs` (rows, chart, badges; add `PAGE_LANG=en` for English), `CHECK=1 bun docs/d3/board-history-check.mjs`, `CHECK=1 bun docs/d2/refine-check.mjs`, and `bun docs/d5/audit.mjs` (small text, contrast, touch targets, keyboard focus, the platform label, both themes, both languages).
+
+## Group fund: deposit history
+
+Open a fund (Quỹ nhóm), tab Tổng quan.
+
+- The "Lịch sử nạp tiền / Deposit history" card is below the numbers (balance) card and the members card; on a phone it sits right after the members.
+- Each deposit shows: the member (name if they share one, otherwise the shortened address), the amount in USDC, the date and time (13/12/2026 02:04), the status (Thành công / Đang chờ / Thất bại, with a check, a clock or a cross) and the transaction hash as a link to the Arc Testnet explorer.
+- Deposits that went through are read from the chain (everyone's, including the first deposit when joining or creating a fund). Waiting and failed ones appear only for deposits you sent from this browser: deposit 1 USDC and approve, then look at the card while the wallet is open (nothing yet), after confirming (success), and reject or revert one (a rejected prompt leaves no transaction, so no row; a reverted one shows as failed).
+- 10 rows at first, "Xem thêm (n)" for more. Desktop: a table with column titles. Phone: one card per deposit, no sideways scroll.
+- If the chain history cannot be read (public RPC busy) the card says so and offers "Thử lại".
+- Automatic check: `CHECK=1 bun docs/dh/history-check.mjs` (real browser, desktop and phone, both themes, both languages). Pictures of waiting, failed, many and empty cases: `bun docs/dh/lab-shots.mjs` (needs the dev server; lab in `docs/dh/lab`).

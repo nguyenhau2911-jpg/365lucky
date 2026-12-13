@@ -21,3 +21,22 @@ describe('transaction errors', () => {
     expect(parseTxError(new Error('something odd'), t).message).toBe('err.generic')
   })
 })
+
+describe('errors the app does not recognise', () => {
+  test('keep the wallet words, short and on one line', () => {
+    const t = ((key: string) => key) as never
+    const long = new Error(`Internal JSON-RPC error.\n${'x'.repeat(500)}`)
+    const parsed = parseTxError(long, t)
+    expect(parsed.kind).toBe('other')
+    expect(parsed.detail).toBeDefined()
+    expect(parsed.detail!.includes('\n')).toBe(false)
+    expect(parsed.detail!.length).toBeLessThanOrEqual(320)
+    expect(parsed.detail!.startsWith('Internal JSON-RPC error.')).toBe(true)
+  })
+
+  test('known errors carry no detail', () => {
+    const t = ((key: string) => key) as never
+    expect(parseTxError(new Error('User rejected the request.'), t).detail).toBeUndefined()
+    expect(parseTxError(new Error('insufficient funds for gas'), t).detail).toBeUndefined()
+  })
+})

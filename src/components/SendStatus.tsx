@@ -1,4 +1,5 @@
 import { CheckCircle2, ExternalLink, Loader2, RotateCcw, X, XCircle } from 'lucide-react'
+import { TxDetail } from '@/components/TxDetail'
 import { ShortHex } from '@/components/ShortHex'
 import type { TxStatus } from '@/hooks/useTxRunner'
 import { useI18n } from '@/i18n'
@@ -55,6 +56,7 @@ export function SendStatus({ tx, onRetry, onClose }: Props) {
               {body}
             </p>
           )}
+          <TxDetail tx={tx} />
           {tx.hash && (
             <div className="mt-1 flex flex-wrap items-center gap-x-3 text-xs" style={{ color: 'var(--muted)' }}>
               <ShortHex value={tx.hash} kind="tx" />

@@ -20,6 +20,8 @@ export interface TxStatus {
   cancelled?: boolean
   /** False for rule errors where trying the same thing again cannot help. */
   retryable?: boolean
+  /** The wallet's own words for an error the app does not recognise. */
+  detail?: string
 }
 
 const IDLE: TxStatus = { phase: 'idle', label: '' }
@@ -87,6 +89,7 @@ export function useTxRunner(
           kind: parsed.kind,
           cancelled: parsed.cancelled,
           retryable: parsed.retryable,
+          detail: parsed.detail,
         }))
         return false
       }

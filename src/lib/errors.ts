@@ -14,6 +14,24 @@ export interface ParsedError {
   hint?: string
   /** Trying the same thing again can help (false for rule errors such as "already drawn today"). */
   retryable: boolean
+  /** For an error the app does not recognise: the wallet's own words, kept short, so the cause can be read and reported. */
+  detail?: string
+}
+
+/** The wallet's or node's own message for an error, on one line and short. Never includes the transaction data. */
+export function errorDetail(error: unknown): string {
+  const parts: string[] = []
+  if (error instanceof BaseError) {
+    parts.push(error.shortMessage)
+    const inner = error.walk()
+    if (inner instanceof Error && inner.message && inner.message !== error.shortMessage) parts.push(inner.message)
+  } else if (error instanceof Error) {
+    parts.push(error.message)
+  } else {
+    parts.push(String(error))
+  }
+  const one = parts.join(' | ').replace(/\s+/g, ' ').trim()
+  return one.length > 320 ? `${one.slice(0, 317)}...` : one
 }
 
 const CONTRACT_ERRORS = new Set([
@@ -105,5 +123,7 @@ export function parseTxError(error: unknown, t: TFunction): ParsedError {
   if (text.includes('network') || text.includes('timeout') || text.includes('fetch')) {
     return { cancelled: false, kind: 'network', message: t('err.network'), hint: t('errhint.network'), retryable: true }
   }
-  return { cancelled: false, kind: 'other', message: t('err.generic'), hint: t('errhint.other'), retryable: true }
+  // Unknown to the app: keep what the wallet said, and write it to the browser console too.
+  console.error('[transaction error]', error)
+  return { cancelled: false, kind: 'other', message: t('err.generic'), hint: t('errhint.other'), retryable: true, detail: errorDetail(error) }
 }

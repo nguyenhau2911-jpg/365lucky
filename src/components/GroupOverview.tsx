@@ -3,12 +3,13 @@ import { AlertTriangle, ArrowDownToLine, Check, Crown, Eye, Gavel, Link2, LogOut
 import { useReadContracts } from 'wagmi'
 import { AmountField } from '@/components/AmountField'
 import { copyInviteLink } from '@/components/GroupFundCreate'
+import { GroupDepositHistory } from '@/components/GroupDepositHistory'
 import { GroupIdentityCard } from '@/components/GroupIdentityCard'
 import { GroupStat, GroupTitle, pctText } from '@/components/GroupUi'
 import { MemberIdentity } from '@/components/MemberIdentity'
 import { NameReportButton } from '@/components/NameReportButton'
 import { groupFundAbi } from '@/abi/groupFund'
-import { GROUP_ADDRESS } from '@/hooks/useGroupEvents'
+import { GROUP_ADDRESS, type GroupEvents } from '@/hooks/useGroupEvents'
 import { useGroupIdentities } from '@/hooks/useGroupIdentity'
 import type { GroupFundData, GroupWallet } from '@/hooks/useGroupFund'
 import { useMoney } from '@/hooks/useMoney'
@@ -26,12 +27,13 @@ interface Props {
   data: GroupFundData
   wallet: GroupWallet
   texts: FundTexts
+  events: GroupEvents
 }
 
 const ZERO_HASH = '0x0000000000000000000000000000000000000000000000000000000000000000' as const
 
 /** The fund at a glance: totals, members, deposits, leaving, and the admin's tools. */
-export function GroupOverview({ fundId, data, wallet, texts }: Props) {
+export function GroupOverview({ fundId, data, wallet, texts, events }: Props) {
   const { t, locale } = useI18n()
   const money = useMoney()
   const { hidden } = useHideBalance()
@@ -351,6 +353,8 @@ export function GroupOverview({ fundId, data, wallet, texts }: Props) {
           </section>
         )}
       </div>
+
+      <GroupDepositHistory fundId={Number(fundId)} me={wallet.address} events={events} />
     </div>
   )
 }

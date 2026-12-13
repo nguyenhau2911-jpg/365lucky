@@ -1,8 +1,9 @@
 import { useCallback, useMemo } from 'react'
 import { keepPreviousData, useQueryClient } from '@tanstack/react-query'
 import { erc20Abi, type ContractFunctionReturnType } from 'viem'
-import { useAccount, useReadContract, useReadContracts, useWriteContract } from 'wagmi'
+import { useAccount, usePublicClient, useReadContract, useReadContracts, useWriteContract } from 'wagmi'
 import { groupFundAbi } from '@/abi/groupFund'
+import { settleDeposit, trackDeposit } from '@/hooks/useDepositAttempts'
 import { GROUP_ADDRESS } from '@/hooks/useGroupEvents'
 import { useTxRunner } from '@/hooks/useTxRunner'
 import { useI18n } from '@/i18n'
@@ -70,10 +71,34 @@ export function useGroupWallet() {
   // The calls below are built from names and argument lists, so the typed signature is relaxed once here.
   const rawWrite = writeContractAsync as unknown as (request: Record<string, unknown>) => Promise<`0x${string}`>
 
+  const publicClient = usePublicClient({ chainId: CHAIN_ID })
+
+  /**
+   * Sends one transaction. For a deposit, `track` also remembers it in this browser so the fund's deposit history can show it
+   * as waiting and then as done or failed (the chain only lists the ones that went through).
+   */
   const send = useCallback(
-    (label: MessageKey, functionName: string, args: readonly unknown[]) =>
-      exec(t(label), () => rawWrite({ ...base, functionName, args })),
-    [exec, rawWrite, t],
+    async (label: MessageKey, functionName: string, args: readonly unknown[], track?: { fundId: bigint; amount: bigint }) => {
+      let sent: `0x${string}` | undefined
+      const ok = await exec(t(label), async () => {
+        const hash = await rawWrite({ ...base, functionName, args })
+        if (track && address && track.amount > 0n) {
+          sent = hash
+          trackDeposit(address, { fundId: Number(track.fundId), hash, member: address.toLowerCase(), amount: track.amount.toString(), at: Date.now(), status: 'pending' })
+        }
+        return hash
+      })
+      if (sent && address) {
+        if (ok) settleDeposit(address, sent, 'success')
+        else {
+          // It was sent but did not succeed: ask the chain whether it reverted or is still on its way.
+          const receipt = await publicClient?.getTransactionReceipt({ hash: sent }).catch(() => undefined)
+          if (receipt) settleDeposit(address, sent, receipt.status === 'success' ? 'success' : 'failed')
+        }
+      }
+      return ok
+    },
+    [exec, rawWrite, t, address, publicClient],
   )
 
   const actions = useMemo(
@@ -81,9 +106,9 @@ export function useGroupWallet() {
       approveUsdc: (amount: bigint) =>
         exec(t('gf.label.approveUsdc'), () => writeContractAsync({ address: USDC_ADDRESS, abi: erc20Abi, chainId: CHAIN_ID, functionName: 'approve', args: [GROUP_ADDRESS, amount] })),
       createFund: (p: CreateParams, rules: RuleInput[], invitees: `0x${string}`[], amount: bigint) => send('gf.label.create', 'createFund', [p, rules, invitees, amount]),
-      join: (id: bigint, rulesHash: `0x${string}`, amount: bigint) => send('gf.label.join', 'join', [id, rulesHash, amount]),
-      joinWithCode: (id: bigint, code: `0x${string}`, rulesHash: `0x${string}`, amount: bigint) => send('gf.label.join', 'joinWithCode', [id, code, rulesHash, amount]),
-      deposit: (id: bigint, amount: bigint) => send('gf.label.deposit', 'deposit', [id, amount]),
+      join: (id: bigint, rulesHash: `0x${string}`, amount: bigint) => send('gf.label.join', 'join', [id, rulesHash, amount], { fundId: id, amount }),
+      joinWithCode: (id: bigint, code: `0x${string}`, rulesHash: `0x${string}`, amount: bigint) => send('gf.label.join', 'joinWithCode', [id, code, rulesHash, amount], { fundId: id, amount }),
+      deposit: (id: bigint, amount: bigint) => send('gf.label.deposit', 'deposit', [id, amount], { fundId: id, amount }),
       leave: (id: bigint) => send('gf.label.leave', 'leave', [id]),
       kick: (id: bigint, who: `0x${string}`) => send('gf.label.kick', 'kick', [id, who]),
       closeFund: (id: bigint) => send('gf.label.close', 'closeFund', [id]),

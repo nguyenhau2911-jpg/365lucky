@@ -905,6 +905,73 @@ body {
  */
 @layer components {
   .sw-grid {
+  /* The deposit history of a group fund: a card per deposit on a phone, one table row each when the card is wide. */
+  .dh-shell {
+    container-type: inline-size;
+    container-name: dh;
+  }
+  .dh-head {
+    display: none;
+  }
+  .dh-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 6px 12px;
+  }
+  .dh-member {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .dh-amount {
+    grid-column: 1;
+    grid-row: 2;
+    text-align: left;
+  }
+  .dh-status {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: end;
+  }
+  .dh-time {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+  .dh-tx {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+  @container dh (min-width: 680px) {
+    .dh-head,
+    .dh-row {
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.9fr) minmax(0, 1.1fr) minmax(0, 0.9fr) minmax(0, 1.2fr);
+      gap: 12px;
+    }
+    .dh-head {
+      display: grid;
+      padding: 0 14px;
+    }
+    .dh-row {
+      padding: 10px 14px;
+    }
+    .dh-member,
+    .dh-amount,
+    .dh-time,
+    .dh-status,
+    .dh-tx {
+      grid-column: auto;
+      grid-row: auto;
+      justify-self: auto;
+    }
+    .dh-amount {
+      text-align: right;
+      padding-right: 8px;
+    }
+    .dh-time {
+      padding-left: 8px;
+    }
+  }
+
     display: grid;
     gap: 1.25rem;
     align-items: start;

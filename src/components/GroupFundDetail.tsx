@@ -170,7 +170,7 @@ export function GroupFundDetail({ id, wallet, events, onBack }: Props) {
           </div>
         ) : (
           <>
-            {tab === 'overview' && <GroupOverview fundId={fundId} data={data} wallet={wallet} texts={texts} />}
+            {tab === 'overview' && <GroupOverview fundId={fundId} data={data} wallet={wallet} texts={texts} events={events} />}
             {tab === 'rules' && <GroupRules fundId={fundId} data={data} wallet={wallet} texts={texts} />}
             {tab === 'cases' && <GroupCases fundId={fundId} data={data} wallet={wallet} texts={texts} onGoSpin={() => setTab('spin')} />}
             {tab === 'spin' && <GroupSpin fundId={fundId} data={data} wallet={wallet} texts={texts} />}

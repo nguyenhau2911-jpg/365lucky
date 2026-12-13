@@ -7,6 +7,7 @@ import type { FreeStep } from '@/hooks/useFreeToasts'
 import type { TxStatus } from '@/hooks/useTxRunner'
 import { useI18n } from '@/i18n'
 import type { MessageKey } from '@/i18n/en'
+import { TxDetail } from '@/components/TxDetail'
 import { MASKED, useHideBalance, useLongToasts } from '@/lib/prefs'
 import { CHAIN_ID } from '@/lib/savings'
 import { buildTxExplorerUrl } from '@/onchain-facts'
@@ -210,6 +211,7 @@ export function FreeTxStatus({ tx, step, amount, onRetry, onClose }: StatusProps
               {tx.hint}
             </p>
           )}
+          {tone === 'danger' && <TxDetail tx={tx} />}
           {(explorer || (tone === 'danger' && tx.retryable !== false)) && (
             <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
               {tone === 'danger' && tx.retryable !== false && (
