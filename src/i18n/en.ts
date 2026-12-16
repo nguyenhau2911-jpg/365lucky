@@ -1195,7 +1195,7 @@ export const en = {
   'freeStats.weekly': 'By week',
   'freeStats.weekShort': 'W{n}',
   'freeStats.weekAria': 'Week {n} (days {from} to {to}): {amount}',
-  'freeStats.fun': 'This month you saved about {n} bubble teas ({price} each).',
+  'freeStats.fun': 'You have saved {amount}. Use it to enjoy the things you love.',
   'freeStats.funNone': 'Save {need} more to cover your first bubble tea ({price} each).',
   'freeStats.partial': 'Stats only cover the latest entries loaded, so last month may be incomplete.',
   'freeStats.monthFilter': 'Filter by month',

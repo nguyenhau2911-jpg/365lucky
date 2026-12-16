@@ -1002,6 +1002,10 @@ body {
   .sw-o6 {
     order: 6;
   }
+  /* Once you have wallets or funds, "Your wallets" / "Your funds" comes first on the page, before the overview and the how-it-works card. */
+  .sw-mine-first > .sw-mine {
+    order: 0;
+  }
   @container page (min-width: 944px) {
     .sw-grid {
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -1020,6 +1024,13 @@ body {
     }
     .sw-row2 {
       grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    .sw-mine-first > .sw-mine {
+      grid-column: 1 / -1;
+      grid-row: 1;
+    }
+    .sw-mine-first > .sw-col {
       grid-row: 2;
     }
     .sw-row3 {

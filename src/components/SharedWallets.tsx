@@ -138,7 +138,7 @@ export function SharedWallets({ connected, connectPrompt }: { connected: boolean
   return (
     <div className="space-y-5">
       {status}
-      <div className="sw-grid">
+      <div className={`sw-grid${wallets.isLoading || wallets.vaultIds.length > 0 ? ' sw-mine-first' : ''}`}>
         <div className="sw-col sw-left">
           <div className="sw-o1">
             <SharedOverview ids={wallets.vaultIds} loading={wallets.isLoading} onCreate={() => setView('new')} />
@@ -150,7 +150,7 @@ export function SharedWallets({ connected, connectPrompt }: { connected: boolean
           </div>
         </div>
 
-        <section className="card sw-o3 sw-row2 p-5 sm:p-6" aria-label={t('sv.mine')}>
+        <section className="card sw-mine sw-o3 sw-row2 p-5 sm:p-6" aria-label={t('sv.mine')}>
           <h2 className="label mb-4">{t('sv.mine')}</h2>
           {wallets.isLoading ? (
             <div className="sw-cards-shell">

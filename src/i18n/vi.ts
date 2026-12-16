@@ -1196,7 +1196,7 @@ export const vi: Record<MessageKey, string> = {
   'freeStats.weekly': 'Theo tuần',
   'freeStats.weekShort': 'T{n}',
   'freeStats.weekAria': 'Tuần {n} (ngày {from} đến {to}): {amount}',
-  'freeStats.fun': 'Tháng này bạn tiết kiệm được khoảng {n} ly trà sữa (tính {price} mỗi ly).',
+  'freeStats.fun': 'Bạn đã tiết kiệm được {amount}. Hãy sử dụng nó để tận hưởng những điều mà bạn yêu thích.',
   'freeStats.funNone': 'Tiết kiệm thêm {need} nữa là đủ ly trà sữa đầu tiên (tính {price} mỗi ly).',
   'freeStats.partial': 'Thống kê chỉ tính trên các lần gần nhất đã tải, nên tháng trước có thể chưa đầy đủ.',
   'freeStats.monthFilter': 'Lọc theo tháng',

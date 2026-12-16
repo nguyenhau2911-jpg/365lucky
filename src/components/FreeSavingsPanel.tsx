@@ -215,7 +215,7 @@ export function FreeSavingsPanel() {
         </div>
 
         <div className="splurge-stats">
-          <FreeStats entries={free.entries} totalCount={Number(free.count)} now={new Date(nowMs)} />
+          <FreeStats entries={free.entries} totalCount={Number(free.count)} now={new Date(nowMs)} balance={free.balance} />
         </div>
       </div>
 

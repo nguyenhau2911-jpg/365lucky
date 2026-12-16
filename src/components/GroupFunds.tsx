@@ -319,7 +319,7 @@ export function GroupFunds({ connected, connectPrompt }: { connected: boolean; c
   return (
     <div className="space-y-5">
       {status}
-      <div className="sw-grid">
+      <div className={`sw-grid${wallet.isLoading || wallet.fundIds.length > 0 ? ' sw-mine-first' : ''}`}>
         <div className="sw-col sw-left">
           <div className="sw-o1">
             <FundsOverview ids={wallet.fundIds} loading={wallet.isLoading} onCreate={() => setView({ kind: 'new' })} />
@@ -346,7 +346,7 @@ export function GroupFunds({ connected, connectPrompt }: { connected: boolean; c
           </div>
         </div>
 
-        <section className="card sw-o2 sw-row2 p-5 sm:p-6" aria-label={t('gf.mine')}>
+        <section className="card sw-mine sw-o2 sw-row2 p-5 sm:p-6" aria-label={t('gf.mine')}>
           <h2 className="label mb-4">{t('gf.mine')}</h2>
           {wallet.isLoading ? (
             <div className="sw-cards-shell">

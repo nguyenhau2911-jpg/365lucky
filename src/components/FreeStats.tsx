@@ -1,28 +1,29 @@
-import { CupSoda, Minus, PiggyBank, ReceiptText, TrendingDown, TrendingUp } from 'lucide-react'
+import { Minus, PiggyBank, ReceiptText, Sparkles, TrendingDown, TrendingUp } from 'lucide-react'
 import { useMoney } from '@/hooks/useMoney'
 import { useI18n } from '@/i18n'
-import { computeMonthStats, TEA_CUP_VND, type FreeEntry } from '@/lib/freeStats'
-import { usdcToVnd } from '@/lib/savings'
+import { computeMonthStats, type FreeEntry } from '@/lib/freeStats'
+import { MASKED, useHideBalance } from '@/lib/prefs'
 
 interface Props {
   entries: readonly FreeEntry[]
   /** Total number of entries, including ones not loaded. */
   totalCount: number
   now: Date
+  /** What is in the splurge wallet right now. Undefined while it is still loading. */
+  balance: bigint | undefined
 }
 
 /** This month in the splurge wallet: total and count as small cards, weekly bars and a fun comparison. */
-export function FreeStats({ entries, totalCount, now }: Props) {
+export function FreeStats({ entries, totalCount, now, balance }: Props) {
   const { t, locale } = useI18n()
   const money = useMoney()
-  const rate = money.rate
+  const { hidden } = useHideBalance()
 
   const stats = computeMonthStats(entries, now, totalCount)
-  const totalVnd = rate !== undefined ? usdcToVnd(stats.total, rate) : null
   const maxWeek = stats.weeks.reduce((a, b) => (b > a ? b : a), 0n)
   const monthName = now.toLocaleDateString(locale, { month: 'long', year: 'numeric' })
   const daysInMonth = new Date(now.getFullYear(), now.getMonth() + 1, 0).getDate()
-  const cups = totalVnd !== null ? Math.floor(totalVnd / TEA_CUP_VND) : 0
+  const saved = balance === undefined ? '...' : hidden ? `${MASKED} USDC` : money.both(balance)
 
   const diff = stats.total - stats.lastTotal
   const TrendIcon = stats.lastTotal === 0n ? Minus : diff > 0n ? TrendingUp : diff < 0n ? TrendingDown : Minus
@@ -117,13 +118,11 @@ export function FreeStats({ entries, totalCount, now }: Props) {
         </ul>
       </div>
 
-      {/* Fun comparison */}
+      {/* What is in the splurge wallet, with an invitation to enjoy it */}
       <p className="inner mt-3 flex items-start gap-3 px-3.5 py-3 text-sm" style={{ color: 'var(--ink-2)' }}>
-        <CupSoda className="mt-0.5 size-5 shrink-0" style={{ color: 'var(--accent)' }} aria-hidden />
+        <Sparkles className="mt-0.5 size-5 shrink-0" style={{ color: 'var(--accent)' }} aria-hidden />
         <span className="min-w-0 text-pretty">
-          {cups >= 1
-            ? t('freeStats.fun', { n: cups, price: money.fromVnd(TEA_CUP_VND) })
-            : t('freeStats.funNone', { need: money.fromVnd(Math.max(0, TEA_CUP_VND - (totalVnd ?? 0))), price: money.fromVnd(TEA_CUP_VND) })}
+          {t('freeStats.fun', { amount: saved })}
         </span>
       </p>
 
