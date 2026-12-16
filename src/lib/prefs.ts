@@ -338,14 +338,14 @@ export interface MascotPrefs {
 }
 
 const MASCOT_KEY = 'lucky365-mascot-prefs'
-const MASCOT_DEFAULT: MascotPrefs = { enabled: true, tone: 'fun', frequency: 'normal' }
+const MASCOT_DEFAULT: MascotPrefs = { enabled: false, tone: 'fun', frequency: 'normal' }
 
 function readMascot(): MascotPrefs {
   try {
     const raw = JSON.parse(localStorage.getItem(MASCOT_KEY) ?? 'null') as Partial<MascotPrefs> | null
     if (!raw || typeof raw !== 'object') return MASCOT_DEFAULT
     return {
-      enabled: raw.enabled !== false,
+      enabled: raw.enabled === true,
       tone: MASCOT_TONES.includes(raw.tone as MascotTone) ? (raw.tone as MascotTone) : MASCOT_DEFAULT.tone,
       frequency: MASCOT_FREQUENCIES.includes(raw.frequency as MascotFrequency) ? (raw.frequency as MascotFrequency) : MASCOT_DEFAULT.frequency,
     }
@@ -366,7 +366,7 @@ export function setMascotPrefs(patch: Partial<MascotPrefs>): void {
   for (const listener of listeners) listener()
 }
 
-/** The mascot's switch, tone and how often it speaks. On by default; "off" turns it off completely. */
+/** The mascot's switch, tone and how often it speaks. Off by default: it only appears once the user turns it on in Settings. */
 export function useMascotPrefs(): MascotPrefs & { set: (patch: Partial<MascotPrefs>) => void } {
   const value = useSyncExternalStore(subscribe, () => mascotPrefs)
   return { ...value, set: setMascotPrefs }
